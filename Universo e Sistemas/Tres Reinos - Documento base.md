@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 7, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 8, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -62,7 +62,7 @@ As tabelas de consumo, preço e marcha ganham um documento próprio, com fontes 
 - A narração não julga. As consequências, sim.
 
 ### 2.5 Idade
-André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. Todo par romântico ou sexual tem 18 anos ou mais na data da cena. Quando o romance dá a uma personagem menos que isso, como faz com Diao Chan, a nossa versão a escreve adulta. Lembranças de André antes de 189 não têm romance nem sexo.
+André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. Todo par romântico ou sexual tem 18 anos ou mais na data da cena. Quando o romance dá a uma personagem menos que isso, como faz com Diao Chan, a nossa versão a escreve adulta. Lembranças de André antes de 189 não têm romance nem sexo: a fama de libertino nasce em 189, já com 18 anos.
 
 ---
 
@@ -80,8 +80,9 @@ André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. 
 
 ### 3.3 A embaixada de 166
 - **O fato histórico:** as crônicas Han registram a chegada, em 166, de enviados de "Andun, rei de Daqin", nome dado a Marco Aurélio. Vieram pelo sul, por Rinan (atual Vietnã), com marfim, chifre de rinoceronte e casco de tartaruga. O cronista desconfiou, porque os presentes não tinham nada de raro. Nenhuma fonte romana menciona a missão.
-- **[PROPOSTA] A nossa explicação:** os presentes de verdade afundaram no caminho. O general comprou o que havia no porto para não chegar de mãos vazias, e a corte nunca teve certeza de que ele era quem dizia ser. Em Roma, a missão foi dada como perdida.
-- Sem navio, sem ordem e sem resposta, eles ficaram. Viraram uma curiosidade respeitada da corte por 23 anos.
+- **A nossa versão:** a comitiva chegou rica. Trouxe ouro, pedras preciosas, armas de qualidade, presentes exóticos e comidas dos lugares por onde passou, em navios de construção bem diferente da chinesa. A corte ficou impressionada, e a família viveu rica em Luoyang.
+- **[PROPOSTA] Por que a crônica conta outra coisa:** os eunucos ficaram com os melhores presentes e mandaram registrar só o resto. O registro verdadeiro queimou com Luoyang, em 190.
+- **[PROPOSTA] Por que ficaram:** os navios voltaram com a resposta do imperador e nunca mais foram vistos. Roma deu a missão como perdida, e a família virou uma presença respeitada da corte por 23 anos.
 
 ### 3.4 Quem conhecia os Silverseal
 Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos de vista. Muitos reconheceriam André pelo rosto.
@@ -278,7 +279,7 @@ Vale o protocolo geral de narração. Só para este universo:
 
 ## 10. Capítulo 1 [PROPOSTA de roteiro]
 
-1. **O mar e a corte (166).** O general chega com os presentes errados diante do imperador Huan. Corte para 189: o filho dele treina com a lança no pátio enquanto o palácio pega fogo.
+1. **O mar e a corte (166).** O general e os navios romanos chegam com ouro, pedras, armas e presentes que ninguém na corte do imperador Huan tinha visto. Corte para 189: o filho dele treina com a lança no pátio enquanto o palácio pega fogo.
 2. **A noite.** Semanas depois do incêndio, com Dong Zhuo já dono da corte e Cao Cao recém-fugido: a recusa do general, a morte do casal, a fuga de André com a espada, Ishtar deixada para trás.
 3. **A estrada.** Dois homens cercados por soldados; um rapaz sai do mato. A fogueira, a história e o silêncio de Cao Cao.
 

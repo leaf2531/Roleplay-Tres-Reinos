@@ -62,3 +62,21 @@ General, sedutor, escritor, ambicioso, clemente quando convinha. André admira a
 
 ### Fé
 Só em si mesmo. Não reza, não teme presságio e usa a fé dos outros quando ela serve. Se um dia o chamarem de escolhido do Céu, vai ver nisso uma ferramenta.
+
+## VII. A vida em Luoyang
+### O pai
+Titus era o mestre e o melhor amigo dele. Conversavam de igual para igual, com humor. Não havia nada mal resolvido entre os dois, e é por isso que a morte dele não tem consolo.
+
+### A fama
+- O estrangeiro encantador: convidado para tudo.
+- Aos 18 anos, já conhecido como libertino. Gosta de mulheres, vinho, riqueza e vida boa, e não esconde.
+- Cresceu rico. A fuga é a primeira vez na vida em que não tem nada.
+
+### Amigos
+- Cao Ang, Yuan Tan e Sun Ce.
+- O amigo mais próximo: **a decidir**.
+
+### O que leva na fuga
+- A espada do pai.
+- **Quatro códices romanos encadernados.** Cada um trata de um assunto. Ele não terminou de ler nenhum.
+- **A filosofia dele sobre o conhecimento:** a detalhar.
