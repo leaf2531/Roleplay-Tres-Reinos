@@ -2,21 +2,28 @@
 *Estilo fotorrealista. Outono de 189. O que a ficha não dizia e foi proposto aqui: roupas e altura de Ishtar, Titus e Helena, e os cenários.*
 
 ## André
-*Segue a imagem padrão dele, que deve ir anexada. Cabelo preto, olhos castanhos, barba feita, roupa em três camadas.*
+*Usar a imagem padrão dele (versão cyberpunk) anexada. O rosto é o mais importante.*
 ```
-Anime illustration, clean sharp lineart, rich cel shading, dramatic lamplight, vertical 2:3 format.
+Use the attached image as the identity reference. The man in the new image must be the same person, instantly recognizable.
 
-The same man as in the attached image, with the same face, the same strong eyebrows, the same calm and confident look and the same tousled short hairstyle, now living in Han dynasty China in the year 189. He is a young adult, 18 years old, 1.85 meters tall, broad-shouldered, strong and athletic, but light on his feet.
+FACE, the top priority: copy his face exactly from the attached image. Same head shape and proportions, same strong jawline and chin, same thick, dark, low straight eyebrows, same eye shape with slightly heavy eyelids, same straight nose, same mouth and lips, same ears, same skin tone. Keep the same head angle, the chin slightly raised, and the same calm, confident look straight at the viewer. Do not beautify, slim, soften or change the ethnicity of the face. He is a European man living in China.
 
-HAIR AND FACE: jet-black short tousled hair, carefully groomed. Clean-shaven, smooth face with no mustache and no beard. Warm dark brown eyes. European features. A faint, charming half smile, chin slightly raised, looking down at the viewer like a man who has never lost a fight in this city.
+ONLY THREE CHANGES ON THE HEAD:
+1. Clean-shaven: no mustache, no stubble, smooth skin.
+2. Hair in deep black, with the same thick texture and the same fringe over the forehead, but shorter and neatly trimmed in the Roman style, with the ears and the neck visible.
+3. He is a young adult of 18, so the skin is a little fresher. The bone structure stays the same.
 
-CLOTHES, in three visible layers: first, dark wool trousers tucked into black leather boots; over them, a Han dynasty nobleman's robe in black silk with a high crossed collar and wide sleeves, trimmed with fine gold embroidery of tigers and clouds; on top, a sleeveless Roman tunic of deep crimson wool with a thin gold border, reaching to mid-thigh, open enough at the neck to show the Chinese collar. A wide black leather belt with a bronze buckle and a jade ornament.
+EYES: dark brown.
 
-WEAPON: his right hand rests on the hilt of a long straight Roman cavalry sword in a worn scabbard at his hip. The hilt is simple, old and well used.
+BODY AND POSE: the same standing pose and the same framing as the attached image. 1.85 meters tall, broad shoulders, strong and athletic. In place of the pistol, his right hand holds a long straight Roman cavalry sword, a spatha, pointing down beside his leg.
 
-SETTING: a dark lacquered hall in Luoyang at night, deep red silk curtains, bronze oil lamps, a round lattice window with the full moon behind it.
+CLOTHES, in three layers, year 189: dark wool trousers and leather boots; over them, a Han dynasty nobleman's robe in deep midnight blue silk with a crossed collar, wide sleeves and fine silver cloud embroidery on the edges; on top, a sleeveless Roman tunic of crimson wool that reaches the knees, held by a wide worn leather belt with a silver buckle and the empty sword scabbard.
 
-Avoid: brown hair, beard, mustache, stubble, long hair, topknot, suit, tie, gun, modern clothes, fantasy armor, katana, Japanese clothes, European candelabra, text.
+SETTING: the colonnaded courtyard of a Roman house in Luoyang at dusk, white stone columns, bronze oil lamps, grey roofs of Han dynasty mansions behind the wall, a deep blue sky.
+
+STYLE: anime illustration, clean sharp lineart, rich cel shading, warm lamplight, vertical 2:3 format.
+
+Avoid: a different face, beard, mustache, stubble, brown hair, long hair, topknot, Asian features, blue eyes, suit, tie, gun, fantasy armor, Japanese clothes, text.
 ```
 
 ## Ishtar
