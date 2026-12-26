@@ -138,6 +138,24 @@ SETTING: a dark lacquered hall in Luoyang at night, purple silk curtains, bronze
 Avoid: coat, cape, cloak, lipstick, silver or white hair, grey or purple eyes, European candelabra, cleavage, bare legs, slit skirt, European gown, lace, corset, choker, glowing magic chains, Japanese kimono, text.
 ```
 
+### Ishtar, retrato no jogo de weiqi
+*Anexar a imagem oficial dela.*
+```
+The attached image shows the main character. Create a new portrait of the SAME woman: same face, same half-closed dark brown eyes, same small confident smirk, same thin arched eyebrows, same jet-black hair, extremely long, in a high ponytail tied with a deep purple silk ribbon, same heavy bangs and loose strands, same art style.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, warm lamplight against a dark blue night. Vertical 2:3 format. ONE woman only.
+
+SUBJECT: a Roman noblewoman raised in China, 23 years old, 1.74 meters tall, mature and statuesque, in Luoyang, Han dynasty China, year 189. Seen from the knees up, facing the viewer. Natural lips.
+
+POSE: she stands beside a small table with a Chinese board game in progress, black and white round stones on a wooden grid. Between two fingers she holds one black stone, raised to the height of her chin, about to place it. She is not looking at the board. She is looking at the viewer, because the game is already won.
+
+CLOTHES: an elegant, fully covering Han dynasty noblewoman's robe in deep purple silk, crossed collar closed high at the neck, long wide sleeves, a skirt that reaches the floor, fine gold embroidery of clouds and phoenixes along the borders. A thin white inner layer at the collar and cuffs. A wide black and gold sash with a jade ornament and thin gold chains with small amethyst drops. A gold and amethyst hairpin, long amethyst earrings.
+
+SETTING: the colonnaded courtyard of a Roman house at night, white stone columns, bronze oil lamps reflected on a wet stone floor, a round fountain. Across the courtyard, one lit window. Above the wall, the straight grey tiled roofs of Luoyang.
+
+Avoid: coat, cape, lipstick, silver or white hair, purple eyes, cleavage, bare shoulders, bare legs, slit skirt, European gown, lace, corset, choker, chess pieces, glowing magic, Japanese kimono, red paper lanterns, text.
+```
+
 ### Ishtar, cena 1: os pedidos de casamento
 ```
 Anime illustration, clean sharp lineart, rich cel shading, warm afternoon light through lattice windows, horizontal 3:2 format.

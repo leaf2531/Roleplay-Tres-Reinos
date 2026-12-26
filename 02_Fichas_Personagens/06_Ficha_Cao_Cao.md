@@ -13,7 +13,7 @@
 - **Filho mais velho:** Cao Ang, criado pela esposa principal, a senhora Ding.
 - **Onde mora:** a casa a oeste de Daqin Di.
 - **Saúde:** as dores de cabeça graves são dos últimos anos, por volta dos 65, como no romance. Em 189 ele é saudável. *(O romance mostra uma dor passageira antes de Guandu, quando ele tem uns 45 anos: lê o insulto de Yuan Shao, salta da cama e a dor some.)*
-- **Aparência:** 1,68 m **[PROPOSTA]**, largo e sólido, olhos estreitos e vivos, barba cheia e escura, cabelo preto num coque com mechas soltas. O sorriso é de tio favorito, e os olhos não acompanham a piada. Em casa e entre amigos, manto preto com forro vinho e bordas de bronze, e uma bolsinha de couro no cinto. A presença tem como referência o Cao Cao da série de 2010, o favorito do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
+- **Aparência:** 1,68 m, largo e sólido, olhos estreitos e vivos, barba cheia e escura, cabelo preto num coque com mechas soltas. O sorriso é de tio favorito, e os olhos não acompanham a piada. Em casa e entre amigos, manto preto com forro vinho e bordas de bronze, e uma bolsinha de couro no cinto. A presença tem como referência o Cao Cao da série de 2010, o favorito do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
 
 ## II. O que cada um vê nele
 | Quem | O que vê |

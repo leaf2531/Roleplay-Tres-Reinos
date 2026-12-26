@@ -30,7 +30,7 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 
 ## IV. Diao Chan
 - **Amiga de Ishtar desde a infância.** É a filha de criação de Wang Yun, e Ishtar cresceu frequentando aquela casa.
-- **[PROPOSTA] Idade:** 21 anos em 189, dois a menos que Ishtar. No plano contra Dong Zhuo, em 192, tem 24.
+- **Idade:** 21 anos em 189, dois a menos que Ishtar. No plano contra Dong Zhuo, em 192, tem 24.
 - **O que ela é para Ishtar:** uma amiga útil. Ishtar gosta da companhia dela e nunca deixou de saber para que ela serve: a beleza, a casa de Wang Yun, a lealdade.
 - **O que Ishtar não enxerga:** Diao Chan foi a única menina da corte que ficou do lado dela, e ficou de graça. É o defeito de Ishtar em pessoa.
 - **O peso disso:** o plano que derruba Dong Zhuo passa por ela. Para Ishtar, em 189, usá-la não seria traição, e sim a razão de tê-la por perto.
@@ -73,8 +73,8 @@ Desde que os dois são amantes, em 189, o que acontece com uma mulher que se env
 
 É o lado mais feio dela, e segue o preço que ela dá a cada pessoa. A mesma Ishtar que cuida dos seus como quem serve não conta como gente quem está fora da conta.
 
-- **Até o Capítulo 1, mandou matar uma:** Tao Ying, 22 anos, cantora de uma casa de vinho **[PROPOSTA: nome e ofício]**.
-- **Quem faz:** Quintus Naevius **[PROPOSTA: nome]**, soldado da guarda, 31 anos. Bastou um pouco mais de ouro e escolher alguém que não gosta de chineses.
+- **Até o Capítulo 1, mandou matar uma:** Tao Ying, 22 anos, cantora de uma casa de vinho.
+- **Quem faz:** Quintus Naevius, soldado da guarda, 31 anos. Bastou um pouco mais de ouro e escolher alguém que não gosta de chineses.
 - **André não suspeita.** Alguém próximo dele, sim: Guo Jia **[PROPOSTA]**. Sabe e não conta ao melhor amigo.
 
 ### O grampo de prata
@@ -166,7 +166,7 @@ Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, ci
 - Helena apoia o romance dos dois.
 
 ## XI. O que ela não sabe
-- **Que não envelhece.** Não faz ideia. Tem 23 anos, aparenta 20 e acha que puxou à mãe, que aos 45 aparenta 30 **[PROPOSTA]**.
+- **Que não envelhece.** Não faz ideia. Tem 23 anos, aparenta 20 e acha que puxou à mãe, que aos 45 aparenta 30.
 - **Que Helena já reparou,** vê nisso um sinal de grandeza e não lhe contou.
 
 ## XII. Os homens poderosos

@@ -8,7 +8,7 @@
 - Domingo de manhã. André é acordado cedo, ao lado de uma mulher.
 - **Quem o acorda é Titus.** Os servos não tiveram coragem: André reage mal quando o acordam cedo.
 - **Por que tão cedo:** a família vai à corte entregar os presentes do Império Romano, e André ainda precisa ser preparado para a noite, quando vêm as famílias com os pedidos de casamento.
-- **A mulher [PROPOSTA]:** Yuan Zhen, 22 anos, viúva, prima de Yuan Shu. O nome quer dizer "casta". **Naquela mesma noite, Yuan Shu a oferece em casamento a André,** com toda a solenidade, sem saber de nada.
+- **A mulher:** Yuan Zhen, 22 anos, viúva, prima de Yuan Shu. O nome quer dizer "casta". **Naquela mesma noite, Yuan Shu a oferece em casamento a André,** com toda a solenidade, sem saber de nada.
 
 ## O domingo
 | Momento | O que acontece | Situação |

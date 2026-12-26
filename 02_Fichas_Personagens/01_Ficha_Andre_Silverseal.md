@@ -132,7 +132,7 @@ André nunca o venceu, e quer encontrá-lo para resolver isso. Zhao Yun (Zilong)
 | **Yuan Tan**, filho de Yuan Shao | Conhecido da corte |
 | **Sun Ce**, 14 anos, filho de Sun Jian | Conhecido das visitas do pai à capital |
 
-**[PROPOSTA]** Pela história, Zhang Liao só chega à capital perto de 189. Na nossa versão, vem um ano antes, para a amizade ter tempo de existir.
+Pela história, Zhang Liao só chega à capital perto de 189. Na nossa versão, vem um ano antes, para a amizade ter tempo de existir.
 
 ### Histórias de 189 e de pouco antes
 - **Guo Jia e o vinho.** Os dois entraram numa disputa de bebida que ninguém venceu. Ao amanhecer, eram os únicos de pé, discutindo Alexandre e Sun Tzu. São amigos desde então.

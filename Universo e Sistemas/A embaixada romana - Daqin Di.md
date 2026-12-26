@@ -20,7 +20,7 @@ Cerca de 200 pessoas.
 
 - **Lucius Valerius Corvus, o centurião:** veterano de Dunhuang, quase tomou a cidade ao lado de Titus. Treinou André na espada.
 - **Gan Xu, o intérprete da paz:** neto de Gan Ying, o enviado chinês que tentou chegar a Roma no ano 97. Um chinês velho e irônico, o maior amigo de Titus na China. Foi quem levou a oferta de paz em 163. Vive na embaixada e ensinou chinês a André e a Ishtar.
-- **Gaius Valerius Brocchus:** o legionário que cuida da casa. Ele e Corvus têm o mesmo nome de família; são primos **[PROPOSTA]**.
+- **Gaius Valerius Brocchus:** o legionário que cuida da casa. Ele e Corvus têm o mesmo nome de família; são primos.
 - **O espião:** um servo a mando dos eunucos. A família sabe quem é, e Helena o alimenta com mentiras. Quando os eunucos morrem, em 189, ele fica sem dono, e Dong Zhuo o compra.
 
 ## 3. A escravidão na casa
@@ -60,7 +60,7 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
   - Fala de barcos, rios e guerra, e trata o pedido como negócio.
   - Sabe que o papel dela, como mulher, é casar, e aceita isso. Para ela, é mais que uma honra casar com um homem cujo legado atravessa outro império, muito maior.
   - **O que o pai quer:** o ouro romano. Tem exército e falta dinheiro para alimentá-lo.
-  - **[PROPOSTA]** Sun Jian tem 38 anos aqui, em vez dos 34 das fontes, para ter uma filha dessa idade.
+  - Sun Jian tem 38 anos aqui, em vez dos 34 das fontes, para ter uma filha dessa idade.
 - **As outras famílias,** com moças inventadas, todas adultas:
   - **Ma Teng,** da fronteira oeste: uma filha que cavalga melhor que os guardas. O pai conhece Dong Zhuo e avisa Titus em voz baixa.
   - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.

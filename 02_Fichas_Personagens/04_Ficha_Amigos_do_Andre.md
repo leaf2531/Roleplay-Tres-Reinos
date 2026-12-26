@@ -10,7 +10,7 @@
 ### Quem é em 189
 - **Idade:** 19 anos. De Yangzhai, em Yingchuan.
 - **O que faz:** oficialmente, nada. Recusa cargos, e todos os segredos da cidade passam por ele.
-- **Como vive:** de favor do André, que paga a comida, o vinho e o teto sem nunca fazer conta. Quem faz as contas é Ishtar, e ela sabe o quanto ele custa **[PROPOSTA]**.
+- **Como vive:** de favor do André, que paga a comida, o vinho e o teto sem nunca fazer conta. Quem faz as contas é Ishtar, e ela sabe o quanto ele custa.
 - **Saúde:** ainda é saudável.
 - **Aparência:** bonito e magro, rosto anguloso, sobrancelhas grossas, olhos castanhos intensos, sem barba. Cabelo escuro preso num coque sob uma touca azul de letrado, sempre com fios soltos na testa. Manto azul de mangas largas, com bordas marrons e nuvens douradas, e quase sempre um rolo debaixo do braço.
 

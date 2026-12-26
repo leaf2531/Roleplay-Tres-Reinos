@@ -39,7 +39,7 @@ Avoid: smile, long hair, beard, golden parade armor, bare muscular chest, fantas
 ![Brocchus](Imagens/Brocchus.png)
 *Brocchus em 189, com 66 anos.*
 
-- Primo de Corvus **[PROPOSTA]**. *Brocchus* é apelido de quem tem dentes salientes.
+- Primo de Corvus. *Brocchus* é apelido de quem tem dentes salientes.
 - Viu André nascer e cuida da casa. Ranzinza.
 - **Para André:** o cúmplice. Abre o portão para ele escapar à noite e cobra em vinho.
 - **É o primeiro a morrer,** antes que André veja os pais caírem. A única vez em que não abre o portão.

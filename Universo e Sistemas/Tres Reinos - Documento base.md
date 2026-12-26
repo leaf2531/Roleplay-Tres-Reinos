@@ -78,7 +78,7 @@ André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. 
 ### 3.2 A mãe
 **Helena.** O nome é o mesmo das mães de André nos outros universos, uma coincidência que atravessa todos os roleplays. Nenhum personagem sabe disso, e a narração não comenta.
 Profundamente aristocrática. Educou os dois filhos para a alta sociedade: modos, charme, política e cuidado com o povo.
-**[PROPOSTA]** Grega, de uma família nobre de Alexandria. Isso explica o nome do filho, que vem do grego *Andreas*.
+Grega, de uma família nobre de Alexandria. Isso explica o nome do filho, que vem do grego *Andreas*.
 
 ### 3.3 A embaixada de 166
 - Chega a Luoyang em 166, como garantia do tratado entre Roma e a China. Traz ouro, pedras preciosas, armas de qualidade, presentes exóticos e comidas dos lugares por onde passou.
@@ -101,9 +101,9 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 **Base**
 - Irmã mais velha de André. No Fairy Tail, têm mães diferentes e só se conhecem adultos; **aqui, os dois são filhos de Helena e cresceram juntos**.
 - É a mesma Ishtar: sagaz, ardilosa, ambiciosa, paciente. Não é vilã nem vítima.
-- **[PROPOSTA] Nascimento:** em 166, no caminho para a China, cinco anos antes dele. Tem 23 anos em 189. O nome é o da deusa da Mesopotâmia, terra que o pai tinha acabado de atravessar em guerra.
+- **Nascimento:** em 166, no caminho para a China, cinco anos antes dele. Tem 23 anos em 189. O nome é o da deusa da Mesopotâmia, terra que o pai tinha acabado de atravessar em guerra.
 - **Aparência:** cabelo preto e olhos castanhos, como André.
-- Também não envelhece. **[PROPOSTA]** Parou aos 20, em 186: quando a história começa, já faz três anos. Ela não faz ideia; só Helena reparou, e guarda segredo.
+- Também não envelhece. Parou aos 20, em 186: quando a história começa, já faz três anos. Ela não faz ideia; só Helena reparou, e guarda segredo.
 
 **No palácio**
 - Convence André a fugir e fica para proteger os pais. Ele sabe que ela está viva; ela sustenta para todos que ele morreu, pelas mãos de Zhang Liao.

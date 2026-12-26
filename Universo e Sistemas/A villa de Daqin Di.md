@@ -9,7 +9,7 @@
 ## 1. A ideia da casa
 - 80 por 100 metros, com a entrada ao sul, como nas casas nobres chinesas.
 - **Frente chinesa, fundo romano.** O visitante entra na China e, a cada pátio, chega mais perto de Roma. Quanto mais fundo, mais íntimo.
-- A posição exata de cada cômodo na planta é **[PROPOSTA]**. As medidas servem para simular a noite da queda.
+- As medidas servem para simular a noite da queda.
 
 ## 2. A defesa
 - **O muro:** alto, com caminho para sentinelas em toda a volta.
