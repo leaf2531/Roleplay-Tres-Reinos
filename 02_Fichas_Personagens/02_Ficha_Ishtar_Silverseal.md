@@ -73,6 +73,89 @@ Desde que os dois são amantes, em 189, o que acontece com uma mulher que se env
 
 É o lado mais feio dela, e segue o preço que ela dá a cada pessoa. A mesma Ishtar que cuida dos seus como quem serve não conta como gente quem está fora da conta.
 
+- **Até o Capítulo 1, mandou matar uma:** Tao Ying, 22 anos, cantora de uma casa de vinho **[PROPOSTA: nome e ofício]**.
+- **Quem faz:** Quintus Naevius **[PROPOSTA: nome]**, soldado da guarda, 31 anos. Bastou um pouco mais de ouro e escolher alguém que não gosta de chineses.
+- **André não suspeita.** Alguém próximo dele, sim: Guo Jia **[PROPOSTA]**. Sabe e não conta ao melhor amigo.
+
+### O grampo de prata
+*Fim do verão de 189, poucas semanas antes do Capítulo 1.*
+
+Faltava um grampo de prata.
+
+Ishtar refez a conta duas vezes. O lote de Alexandria tinha chegado com doze, e na caixa havia onze. Do outro lado do pátio, em cima do telhado, André cantava, um pouco bêbado, enquanto Guo Jia marcava o ritmo numa jarra. Quando bebia, o irmão cantava em latim. Naquela noite, cantava em chinês.
+
+(Essa eu não conheço.)
+
+Ela conhecia todas as canções dele. Pousou o pincel e escutou até o fim a história de uma mulher que esperava um barco. Ele recomeçou do início e, na segunda vez, acertou a nota que tinha errado na primeira.
+
+(Alguém ensinou isso a ele com muita paciência.)
+
+Mandou chamar o soldado na tarde seguinte, para o jardim das oliveiras, onde a mãe só vinha de manhã. Quintus Naevius tinha trinta e um anos, mãos grandes e o elmo debaixo do braço. Parou a quatro passos do banco e não soube para onde olhar.
+
+— Pode respirar, Naevius. Se eu quisesse castigá-lo, teria mandado Corvus. Ele gosta mais disso do que eu.
+
+— Senhora.
+
+— Três brigas no mercado desde a primavera. Um peixeiro, um carregador e um homem que, pelo que li, só estava no caminho. — Ela correu o dedo pela tabuinha de cera que tinha no colo. — Sou eu quem paga as multas. Você me custa mais do que os cavalos, e eles puxam carroças.
+
+O soldado engoliu em seco.
+
+— Não gosto dessa gente, senhora.
+
+— Não me diga.
+
+— Meu pai morreu em Dunhuang. Jogaram óleo quente da muralha. Levou dois dias.
+
+— Eu sei, está no registro da centúria. Foi por isso que chamei você, e não um soldado melhor.
+
+Ele demorou a entender que não era um insulto, ou que não era só isso. Ishtar deixou que demorasse.
+
+— Há uma moça que canta numa casa de vinho, perto da ponte do rio Luo — disse ela. — Tao Ying, vinte e dois anos. Usa no cabelo um grampo de prata com uma cabeça de íbis. É meu.
+
+— Ela roubou?
+
+— Ganhou.
+
+Naevius abriu a boca. Ela viu o momento em que ele entendeu quem andava dando prata a cantoras, e viu também que ele decidiu não ter entendido.
+
+(Serve.)
+
+— A senhora quer o grampo de volta — disse ele, devagar.
+
+— Quero. E ela sentiria muita falta dele. Prefiro que não sinta falta de nada.
+
+Uma escrava atravessou o corredor com um cesto de roupa. Os dois esperaram os passos dela sumirem. Ishtar pôs cinco moedas de ouro no banco, uma ao lado da outra.
+
+— Cinco meses do seu soldo por uma noite. É mais do que lhe deram pelo seu pai.
+
+Ele olhou para o ouro por um bom tempo.
+
+— Tem de parecer assalto?
+
+— Tem de parecer Luoyang. Tiram gente daquele rio toda semana.
+
+Naevius recolheu as moedas. Já tinha se virado para sair quando ela arrancou uma folha seca do galho mais baixo e falou de novo, sem ironia nenhuma.
+
+— Dizem que ela canta muito bem. Quero que pare de cantar antes de parar de respirar. E não tenha pressa entre uma coisa e outra.
+
+O homem que odiava aquela gente ficou parado com o ouro na mão.
+
+— Sim, senhora.
+
+— Ela mora com a mãe. Mande entregar um saco de arroz por mês naquela casa, durante um ano. Não diga de quem vem.
+
+— Por quê? — escapou dele.
+
+— Porque a mãe não me fez nada.
+
+Duas manhãs depois, o grampo estava ao lado das contas, dobrado num pedaço de linho. Naevius o tinha lavado, mas mal: restava um risco escuro no bico do íbis. Ishtar o limpou com vinagre, secou e guardou na caixa.
+
+(Doze.)
+
+À noite, André cantou outra vez a canção do barco. Errou a mesma nota, tentou de novo e tornou a errar. Dessa vez, Guo Jia não marcava o ritmo.
+
+Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, cinco moedas de ouro*. A conta fechou.
+
 ## X. A mãe
 - Cúmplices que competem um pouco. Helena ensinou, Ishtar passou à frente, e as duas sabem.
 - Helena apoia o romance dos dois.
@@ -93,3 +176,9 @@ Desde que os dois são amantes, em 189, o que acontece com uma mulher que se env
 - Criados que ouvem tudo.
 - As esposas dos nobres, amigas de Helena.
 - **Wang Yun**, que a conhece desde menina por causa de Diao Chan.
+
+## XV. O dia a dia em Daqin Di
+- **As contas da embaixada** passam por ela. Já governa a casa sem o título e sabe quem deve a quem na cidade.
+- **As esposas dos nobres:** recebe-as com chá, música e perguntas que não parecem perguntas.
+- **Weiqi,** o jogo de tabuleiro dos nobres: quase ninguém a vence.
+- **Lê** e aprecia o jardim das oliveiras.
