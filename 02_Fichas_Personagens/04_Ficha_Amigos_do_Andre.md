@@ -78,8 +78,10 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 1. Juntou-se a Dong Zhuo acreditando numa mentira, inventada por Li Ru: a de que Titus envenenou o imperador.
 2. Vai a Daqin Di com os soldados para **prender** a família, não para matar. Quem lidera é Lu Bu. A coisa sai do controle.
 3. Ele e André lutam. É a briga do tigre outra vez, agora a sério.
-4. André o convence de que o pai é inocente. Zhang Liao, envergonhado, deixa o amigo ir.
-5. **Não deserta.** Seria trair o senhor que ele escolheu.
+4. Um dos soldados dele tenta agarrar Ishtar à força, e ele mesmo o mata.
+5. André o convence de que o pai é inocente. Zhang Liao, envergonhado, deixa os dois irem. Ishtar fica, e o faz **jurar que matou André** e levá-la prisioneira.
+6. Para o mundo, ele é o homem que matou o próprio irmão de armas.
+7. **Não deserta.** Seria trair o senhor que ele escolheu.
 
 ### O que ele vê em André
 - O único homem que o faz lutar com tudo. Com os outros ele se segura; com André, não precisa. A amizade deles é isso.

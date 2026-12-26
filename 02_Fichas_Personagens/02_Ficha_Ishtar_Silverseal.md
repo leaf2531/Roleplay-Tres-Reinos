@@ -156,6 +156,11 @@ Duas manhãs depois, o grampo estava ao lado das contas, dobrado num pedaço de 
 
 Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, cinco moedas de ouro*. A conta fechou.
 
+## IX-B. Na noite da queda
+- Podia fugir com André. Entende que, fugindo, perde qualquer chance de proteger os pais, e escolhe ficar.
+- Convence o irmão a partir, faz Zhang Liao jurar que o matou e se deixa levar prisioneira.
+- Sustenta a mentira da morte dele diante de Dong Zhuo e Li Ru. Chora um irmão vivo, em público, e ninguém pode desconfiar.
+
 ## X. A mãe
 - Cúmplices que competem um pouco. Helena ensinou, Ishtar passou à frente, e as duas sabem.
 - Helena apoia o romance dos dois.

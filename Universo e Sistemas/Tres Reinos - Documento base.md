@@ -133,7 +133,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 
 - Dong Zhuo exige que o general o sirva. Ele recusa.
 - **O pretexto:** Dong Zhuo acusa Titus de ter envenenado o imperador Liu Hong. É mentira, e muita gente acredita. Quem a inventou foi **Li Ru**, o conselheiro dele.
-- **A ordem é prender a família, não matar.** Lu Bu lidera a tropa, e Zhang Liao está nela. A prisão sai do controle, e a casa pega fogo. André vê os pais caírem e foge com a espada do pai. Ishtar fica.
+- **A ordem é prender a família, não matar.** Lu Bu lidera a tropa, e Zhang Liao está nela. A prisão sai do controle, e a casa pega fogo. André foge com a espada do pai, e Ishtar fica. O passo a passo está em `A noite da queda.md`.
 - **O motivo da mentira:** antes do Capítulo 1, como no romance, Li Ru já envenenou o jovem imperador deposto, Liu Bian, e a cidade cochicha. O povo procura um envenenador, e ele lhe dá um estrangeiro. (Na história real, o crime foi em 190.)
 - **[PROPOSTA] Por que a mentira cola:** Titus esteve com o imperador dois dias antes da morte, à noite, levando vinho escondido debaixo do manto, contra a ordem dos médicos. O eunuco da porta viu a jarra. A cena de amizade do "último encontro" vira a prova do crime.
 - **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo vai atrás de todos os que julga cúmplices, e a recusa do general sela a sentença. O veneno é a acusação pública.

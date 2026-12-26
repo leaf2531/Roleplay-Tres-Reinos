@@ -16,6 +16,8 @@
 - Em Hulao, luta contra Zhang Fei por uns cinquenta choques de arma, depois contra Zhang Fei e Guan Yu juntos, e só recua quando Liu Bei entra também.
 - **Diante de André, em 189:** iguais em técnica. Lu Bu tem mais força, fôlego e guerra vivida.
 
+- **Voz:** pouca e orgulhosa, em frases de quem espera ser admirado. Responde a uma ofensa com o próprio nome.
+
 ## III. O homem, em doze traços do romance
 | Traço | Cena |
 |---|---|
@@ -36,7 +38,7 @@
 
 ## IV. Com André
 - Nunca se viram antes da noite da queda.
-- **Lu Bu lidera o ataque a Daqin Di.** A rivalidade dos dois começa ali.
+- **Lu Bu lidera o ataque a Daqin Di.** Titus se recusa a ajoelhar, e ele não aceita ser ignorado. Enfrenta os soldados romanos e Corvus. A rivalidade com André começa ali.
 - Zhang Liao está nessa tropa, sob o comando dele.
 
 ## V. O fim no romance
