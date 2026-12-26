@@ -18,9 +18,9 @@ Cerca de 200 pessoas.
 | Pessoas livres: escribas, médico, ferreiro, famílias | cerca de 25 |
 | Escravos e servos | cerca de 90 |
 
-- **O centurião:** veterano de Dunhuang, quase tomou a cidade ao lado de Titus. Treinou André na espada.
-- **O intérprete da paz:** um chinês velho e irônico, o maior amigo de Titus na China. Foi quem levou a oferta de paz em 163. Vive na embaixada e ensinou chinês a André e a Ishtar.
-- **Gaius Valerius Brocchus:** o legionário que cuida da casa.
+- **Lucius Valerius Corvus, o centurião:** veterano de Dunhuang, quase tomou a cidade ao lado de Titus. Treinou André na espada.
+- **Gan Xu, o intérprete da paz:** neto de Gan Ying, o enviado chinês que tentou chegar a Roma no ano 97. Um chinês velho e irônico, o maior amigo de Titus na China. Foi quem levou a oferta de paz em 163. Vive na embaixada e ensinou chinês a André e a Ishtar.
+- **Gaius Valerius Brocchus:** o legionário que cuida da casa. Ele e Corvus têm o mesmo nome de família; são primos **[PROPOSTA]**.
 - **O espião:** um servo a mando dos eunucos. A família sabe quem é, e Helena o alimenta com mentiras. Quando os eunucos morrem, em 189, ele fica sem dono, e Dong Zhuo o compra.
 
 ## 3. A escravidão na casa
@@ -28,3 +28,13 @@ Cerca de 200 pessoas.
 - **André e as mulheres da casa:** aos 18 anos, em 189, ele se deita com escravas jovens da casa, todas adultas, com 18 anos ou mais. Mostra a luxúria e o privilégio dele.
 - **O ponto cego:** ele é gentil, dá presentes, sabe o nome de todas e acha que são amantes. Uma escrava não pode recusar o filho do senhor, e ele nunca pensou nisso. Alguém vai dizer isso a ele um dia **[PROPOSTA]**.
 - **Na narração:** isso aparece como fato da casa e com esse peso. As cenas de sexo explícitas são com pessoas livres, que escolhem estar ali.
+
+## 4. O dinheiro
+- Titus já era rico como general, e Helena tem a própria fortuna.
+- **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan, junto com presentes para o imperador.
+- As terras que o imperador deu a Titus.
+- **[PROPOSTA] Depois da queda:** enquanto Roma acreditar que o embaixador vive, o ouro continua chegando, e quem o recebe é Dong Zhuo. É mais um motivo para manter a mentira.
+
+## 5. O anel de Alexandre
+- Está sempre com Helena. É a prova física da linhagem.
+- Ela pode dá-lo a Ishtar.
