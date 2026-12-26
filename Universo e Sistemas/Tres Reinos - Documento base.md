@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 18, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 19. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -106,7 +106,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 - Também não envelhece. **[PROPOSTA]** Parou aos 20, em 186: quando a história começa, já faz três anos. Ela não faz ideia; só Helena reparou, e guarda segredo.
 
 **No palácio**
-- Manda André fugir e fica. Ele sabe que ela está viva e teve de deixá-la.
+- Convence André a fugir e fica para proteger os pais. Ele sabe que ela está viva; ela sustenta para todos que ele morreu, pelas mãos de Zhang Liao.
 - Negocia a própria vida com Dong Zhuo e vira conselheira dele.
 - Sabe o segredo de Cao Cao (3.7).
 
@@ -299,18 +299,17 @@ Vale o protocolo geral de narração. Só para este universo:
 
 *Ordem dos fatos: incêndio do palácio → Dong Zhuo toma Luoyang → Cao Cao tenta matá-lo e foge → a noite da queda → André encontra Cao Cao.*
 
-**Fichas necessárias antes do Capítulo 1:** Titus, Helena, Ishtar, Guo Jia, Zhang Liao, Cao Cao, Chen Gong e Dong Zhuo.
+**Fichas do Capítulo 1:** todas prontas. O roteiro do fim do capítulo está em `A noite da queda.md`.
 
 ---
 
 ## 11. O que falta decidir
 
 1. Aprovar ou mudar cada **[PROPOSTA]** que resta.
-2. Os detalhes de Ishtar (3.6).
-3. Causa e limites do não envelhecer (5.4).
-4. Estribos e armas famosas. O romance dá a Lu Bu e a Guan Yu armas de séculos depois. Sugestão: manter as do romance.
+2. Causa e limites do não envelhecer (5.4).
+3. Estribos e armas famosas. O romance dá a Lu Bu e a Guan Yu armas de séculos depois. Sugestão: manter as do romance.
 
-**Próximas fichas:** os pais, Ishtar, Guo Jia, Zhang Liao, Tong Yuan, Cao Cao, Lu Bu, Dong Zhuo e Chen Gong.
+**Próximas fichas, quando aparecerem na história:** Wang Yun, Diao Chan, Tong Yuan, Zhao Yun, Yuan Shao e Sun Jian.
 
 ---
 

@@ -263,6 +263,7 @@ Abandonar os próprios homens. Já deixou alguém para trás uma vez. A outra é
 | Cao Cao era amigo dos pais | Sabe |
 | A fuga de Cao Cao ajudou a condenar os pais | **Não sabe** |
 | Ishtar está viva e ficou no palácio | Sabe |
+| O mundo acredita que ele morreu, pelas mãos de Zhang Liao | Sabe |
 | Onde está Tong Yuan | **Não sabe** |
 | Tong Yuan tem outro aluno, Zhao Yun | **Não sabe** |
 | Ele e Ishtar não envelhecem | **Não sabe** |

@@ -43,7 +43,7 @@ Avoid: smile, long hair, beard, golden parade armor, bare muscular chest, fantas
 - Viu André nascer e cuida da casa. Ranzinza.
 - **Para André:** o cúmplice. Abre o portão para ele escapar à noite e cobra em vinho.
 - **É o primeiro a morrer,** antes que André veja os pais caírem. A única vez em que não abre o portão.
-- **A dívida:** risca a conta do vinho na parede, atrás do portão lateral. São anos de riscos. Na noite da queda, André passa por aquela parede.
+- **A dívida:** risca a conta do vinho na parede, atrás do portão lateral. São anos de riscos: as fugas de menino eram para o mercado, os telhados e os amigos, e as de festa começam em 189, com 18 anos. Na noite da queda, André passa por aquela parede.
 - **Aparência:** 66 anos, 1,66 m, atarracado, careca, dentes da frente para fora, nariz vermelho, olhos travessos, um molho de chaves no cinto.
 
 ```
