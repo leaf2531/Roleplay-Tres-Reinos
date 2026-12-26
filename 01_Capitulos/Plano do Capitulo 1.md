@@ -24,11 +24,25 @@
 | **Manhã seguinte** | A estrada, os dez soldados, a fogueira | O mesmo documento, parte 8 |
 
 ## Em paralelo: Cao Cao
-*Terceira pessoa, com os pensamentos dele entre parênteses.*
-- Já é foragido. A família dele está num porão da própria casa, ao lado de Daqin Di.
-- Tenta sair por um portão disfarçado de carroceiro, é pego e preso.
-- Chen Gong é o oficial responsável. Os dois juram irmandade e escapam juntos.
+*Terceira pessoa, com os pensamentos dele entre parênteses. O jogador quer narrar a história inteira dele, desde o plano, em paralelo com a rotina de André.*
+
+**O que o romance diz do tempo:** o banquete é à noite, e o atentado vem logo depois. Ele foge na mesma hora. O texto não conta os dias até a prisão. Preso, é interrogado por volta da meia-noite, e ele e Chen Gong partem juntos.
+
+**Calendário [PROPOSTA]: seis dias do plano à fuga, cinco desde o atentado.**
+
+| Dia | Cao Cao | André |
+|---|---|---|
+| **Terça, à noite** | O banquete de Wang Yun. Todos choram, ele ri, pede a espada das sete joias | Rotina |
+| **Quarta** | O atentado, o espelho, a fuga a cavalo. Os portões se fecham antes de ele sair | A notícia se espalha; Ishtar fica furiosa por não ter previsto |
+| **Quinta e sexta** | Escondido na cidade. Retratos dele nas esquinas | A casa ao lado é revistada. A família Cao já está no porão |
+| **Sábado** | Prepara o disfarce de carroceiro | Rotina |
+| **Domingo** | De manhã, é pego no portão. Fica preso o dia inteiro | De manhã, a corte; à noite, as famílias |
+| **Domingo, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. **O clarão de Daqin Di tira os guardas do portão** | A queda |
+| **Segunda, ao amanhecer** | A patrulha os alcança | Sai do mato e mata os dez |
+
+- **O que isso cria [PROPOSTA]:** a fuga de Cao Cao ajudou a condenar os Silverseal, e o fogo dos Silverseal o salva.
 - **Na fogueira:** ele pergunta a André o que faria com um amigo que o traiu, já sabendo que é esse amigo. A resposta é do jogador.
+- **Em aberto:** se a rotina de André acompanha os seis dias ou se ele continua no domingo.
 
 ## O que não pode faltar
 - André e Zhang Liao treinando, com a briga do tigre.
