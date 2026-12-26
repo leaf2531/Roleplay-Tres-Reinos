@@ -1,0 +1,309 @@
+# O FILHO DE DAQIN
+### Roleplay Três Reinos — documento base
+
+*Versão 6, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+
+**Como ler:**
+- Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
+- **[PROPOSTA]**: ideia minha. Só vale se você aprovar.
+- **[EM ABERTO]**: ainda precisa de decisão sua.
+
+---
+
+## 1. O universo em uma página
+
+A dinastia Han está morrendo. Em 189, o general He Jin é assassinado pelos eunucos, Yuan Shao invade o palácio e os massacra, e Dong Zhuo entra em Luoyang com o exército da fronteira e toma o imperador como refém.
+
+No meio disso, um rapaz de 18 anos perde os pais numa noite e deixa a irmã para trás, no palácio. É filho de um general romano que veio como embaixador e nunca voltou. Sabe latim, sabe como Roma faz guerra e luta com a lança de um mestre chinês. Quer matar Dong Zhuo com as próprias mãos.
+
+O primeiro homem que lhe estende a mão é Cao Cao.
+
+**O que diferencia este universo dos outros**
+- **Vaal:** lá, André nunca teve nada e não se apega. Aqui, ele tinha tudo, perdeu e não perdoa.
+- **BattleTech:** lá, ele foi fabricado para a guerra. Aqui, foi amado, educado e escolheu a guerra.
+- **Fairy Tail:** lá, ele quebra as regras do mundo. Aqui, é o melhor entre mortais e pode morrer de uma flecha.
+
+---
+
+## 2. Regras do mundo
+
+### 2.1 Cânone
+- **Fonte principal:** *Romance dos Três Reinos*, de Luo Guanzhong.
+- **Fonte de apoio:** as crônicas de Chen Shou, para geografia, cargos, exércitos, datas e logística.
+- **Quando as duas divergem:** acontecimentos e personagens seguem o romance; números, distâncias e datas seguem a história.
+- **O que André e Ishtar não tocam acontece como no romance.** O que eles tocam muda de verdade, com efeito em cadeia.
+- Toda mudança de cânone é anotada no registro do capítulo, com a consequência provável.
+
+### 2.2 Guerreiros: lendários, mas mortais
+- Um grande guerreiro abre uma linha, mata dezenas e muda a moral dos dois lados.
+- Ele cansa, sangra, adoece e perde o cavalo. Cercado e sem apoio, cai.
+- **O duelo decide a moral. O exército decide a guerra.**
+- Não existe magia, energia nem golpe sobrenatural. Presságios, sonhos e taoistas existem como as pessoas da época os viviam, e a narração não confirma se são reais.
+
+**André e Lu Bu em 189:** iguais em técnica. Lu Bu tem mais força, fôlego e guerra vivida. Com 18 anos e mais dois de treino, a distância é menor do que seria aos 16, mas existe. A igualdade completa vem por volta dos 20 anos de André, em 191.
+
+### 2.3 Logística e economia
+Simulação completa, calculada por dentro e escondida na narrativa. O registro no fim de cada capítulo traz:
+- data, estação, clima e lugar
+- estado físico de André e dos principais
+- homens, cavalos, armas, soldo e moral
+- grão em estoque, consumo e dias de comida
+- doença, feridos e deserção
+- dinheiro, dívidas e favores
+- quem sabe o quê
+- mudanças em relação ao romance
+
+As tabelas de consumo, preço e marcha ganham um documento próprio, com fontes conferidas, antes do primeiro comando de André.
+
+### 2.4 Violência, atrocidade e reputação
+- A violência é gráfica quando a cena pede, como nas outras crônicas.
+- André é capaz de atrocidades. O mundo lembra: cidades fecham os portões ou se rendem por medo, sobreviventes voltam, aliados se afastam.
+- A narração não julga. As consequências, sim.
+
+### 2.5 Idade
+André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. Todo par romântico ou sexual tem 18 anos ou mais na data da cena. Quando o romance dá a uma personagem menos que isso, como faz com Diao Chan, a nossa versão a escreve adulta. Lembranças de André antes de 189 não têm romance nem sexo.
+
+---
+
+## 3. A família
+
+### 3.1 O pai
+- **Titus Flavius Silverseal**, general romano de origem bretã. *Titus Flavius* vem de Vespasiano, o imperador que deu a cidadania à família e que, décadas antes, tinha comandado a Segunda Legião na Britânia.
+- **A origem do nome Silverseal:** família das minas de prata e chumbo do sudoeste da Britânia (atual Mendip), exploradas por Roma desde cerca de 49 e controladas de início pelo exército, com a Segunda Legião.
+  - **[PROPOSTA]** Os antepassados marcavam a prata com o próprio selo. O nome bretão foi traduzido para o latim, e a narração o apresenta como *Silverseal*. É a mesma lógica dos outros universos: alguém daquele mundo deu o nome, por um motivo dele.
+- **[PROPOSTA] A carreira:** subiu por mérito na guerra contra a Pártia (161 a 166). Um bretão no alto comando é raro, e muitos senadores o queriam longe. Mandá-lo para o outro lado do mundo foi uma honra e uma forma de se livrar dele.
+
+### 3.2 A mãe
+**Helena.** O nome é o mesmo das mães de André nos outros universos, uma coincidência que atravessa todos os roleplays. Nenhum personagem sabe disso, e a narração não comenta.
+**[PROPOSTA]** Grega de Alexandria, filha de comerciantes do Mar Vermelho. Isso explica o nome do filho (André vem do grego *Andreas*), a rota por mar e a cultura dele.
+
+### 3.3 A embaixada de 166
+- **O fato histórico:** as crônicas Han registram a chegada, em 166, de enviados de "Andun, rei de Daqin", nome dado a Marco Aurélio. Vieram pelo sul, por Rinan (atual Vietnã), com marfim, chifre de rinoceronte e casco de tartaruga. O cronista desconfiou, porque os presentes não tinham nada de raro. Nenhuma fonte romana menciona a missão.
+- **[PROPOSTA] A nossa explicação:** os presentes de verdade afundaram no caminho. O general comprou o que havia no porto para não chegar de mãos vazias, e a corte nunca teve certeza de que ele era quem dizia ser. Em Roma, a missão foi dada como perdida.
+- Sem navio, sem ordem e sem resposta, eles ficaram. Viraram uma curiosidade respeitada da corte por 23 anos.
+
+### 3.4 Quem conhecia os Silverseal
+Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos de vista. Muitos reconheceriam André pelo rosto.
+
+### 3.5 O mestre marcial: Tong Yuan
+- Mestre de lança. Não aparece no romance: vem de histórias populares posteriores, que fazem dele o mestre de Zhao Yun.
+- **Está vivo.** Ensinou André desde pequeno, deixou o palácio, e André ainda se lembra dele. Substitui a versão anterior, em que o mestre morria contra os Turbantes Amarelos.
+- **Por que saiu (aprovado):** foi lutar contra os Turbantes Amarelos, em 184, viu o massacre dos camponeses, enojou-se da corte e não quis voltar. André tinha 13 anos. **[PROPOSTA]** Depois disso, foi para o norte.
+- Os cinco anos seguintes de André foram de treino sozinho e de estudo com o pai.
+- **[PROPOSTA]** Zhao Yun é o aluno que veio depois. Os dois têm a mesma escola de lança sem saber um do outro, e se reconhecem no primeiro cruzar de armas.
+- André não sabe onde ele está. O mestre pode reaparecer, e pode não gostar do homem que o aluno se tornou.
+
+### 3.6 Ishtar, a irmã
+**Base**
+- Irmã mais velha de André. No Fairy Tail, têm mães diferentes e só se conhecem adultos; **aqui, os dois são filhos de Helena e cresceram juntos**.
+- É a mesma Ishtar: sagaz, ardilosa, ambiciosa, paciente. Não é vilã nem vítima.
+- **[PROPOSTA] Nascimento:** em 166, no caminho para a China, cinco anos antes dele. Tem 23 anos em 189. O nome é o da deusa da Mesopotâmia, terra que o pai tinha acabado de atravessar em guerra.
+- **[PROPOSTA] Aparência:** a do Fairy Tail, sem nada de mágico. O cabelo é de um loiro tão claro que parece prata, e a corte o trata como presságio.
+- Também não envelhece. **[PROPOSTA]** Parou aos 20, em 186: quando a história começa, já faz três anos, e só ela reparou.
+
+**No palácio**
+- Manda André fugir e fica. Ele sabe que ela está viva e teve de deixá-la.
+- Negocia a própria vida com Dong Zhuo e vira conselheira dele.
+- Sabe o segredo de Cao Cao (3.7).
+
+**Rumo pretendido, a acontecer na narrativa**
+- Ishtar é uma das causas principais da queda de Dong Zhuo. O plano que o romance atribui a Wang Yun nasce dela: ela o leva até Wang Yun, que usa a própria filha, Diao Chan, e é ela quem convence Lu Bu a matar Dong Zhuo.
+- Depois da morte dele, mantém a ordem, assume Chang'an e fica com a custódia do imperador.
+- **A caçada a Lu Bu:** Ishtar sabe que ele não é confiável, porque já matou dois homens a quem devia lealdade de filho. Morto Dong Zhuo, ela tenta eliminá-lo. Ele escapa e foge de Chang'an.
+  - Com isso, o caminho dele no romance continua possível: Yuan Shu, Yuan Shao, Yan, Xu e Xiapi. Muda o motivo da fuga: não é Li Jue quem o expulsa, é ela.
+  - **[PROPOSTA]** Lu Bu foge sabendo quem o convenceu a matar Dong Zhuo. É a testemunha viva do plano, e isso é mais uma razão para ela o querer morto.
+- **Como governa [PROPOSTA]:** uma mulher estrangeira não recebe cargo na corte dos Han. Ela governa por trás de Wang Yun e do imperador, que tem onze anos em 192.
+- **O obstáculo:** no romance, Wang Yun nega o perdão aos generais de Dong Zhuo, e Li Jue e Guo Si tomam Chang'an. Para manter a cidade, ela precisa resolver isso.
+
+**André e Ishtar**
+- Rivais e inimigos que se amam, os dois ambiciosos, como no Fairy Tail. Se vier à tona, é um escândalo capaz de derrubar os dois.
+- **O romance começa quando se reencontram, já adultos e em lados opostos.** Antes de 189 eram só irmãos, e nenhuma lembrança da infância ou da adolescência tem outro sentido.
+- **O choque natural:** no romance, Cao Cao toma a custódia do imperador em 196. Se o imperador estiver com Ishtar, o pai adotivo de André e a irmã dele querem a mesma coisa.
+- **A vingança roubada:** Lu Bu mata Dong Zhuo, mas foi Ishtar quem pôs a arma na mão dele.
+
+### 3.7 A morte dos pais (189)
+- Dong Zhuo exige que o general o sirva. Ele recusa. Os soldados matam o casal. André foge do palácio com a espada do pai, e Ishtar fica.
+- **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo manda matar todos os que ele julga cúmplices, e a recusa do general sela a sentença.
+  - Na fogueira, ouvindo a história de André, Cao Cao entende que foi a própria fuga que matou aqueles pais. Não conta a André, e semanas depois o adota. Ishtar também sabe, e guarda.
+  - A adoção passa a ter culpa e cálculo ao mesmo tempo. Chen Gong estava lá e também pode ter entendido.
+
+---
+
+## 4. André Silverseal (resumo; a ficha completa vem depois)
+
+| | |
+|---|---|
+| **Nome** | André. Os chineses o chamam de An De, e ele sempre corrige |
+| **Nascimento** | 171, em Luoyang, cinco anos depois da embaixada |
+| **Aparência** | O mesmo rosto dos outros universos; traços ocidentais que chamam atenção em qualquer lugar |
+| **Línguas** | Chinês de corte, latim e grego |
+| **Armas** | A lança do mestre, a cavalo; a espada longa romana do pai (*spatha*), a pé |
+
+**Índole**
+- Encantador, educado, divertido. Lê as pessoas e faz com que queiram ajudá-lo.
+- Ambicioso. Vê Cao Cao como uma escada, sem esconder isso de si mesmo.
+- Vingativo. Dentro da raiva existe um rapaz que não chorou.
+- Gosta da guerra e tem um lado sádico. A moral pesa pouco.
+- **O limite dele:** não mata quem o adotou. É o que o separa de Lu Bu.
+
+**Romano até os ossos**
+- Acha Roma superior, mas compara, pesa e fica com o melhor dos dois mundos.
+- Aprendeu com o pai: acampamento fortificado, estrada, disciplina, formação, revezamento de linhas, suprimento e engenharia.
+- **O limite:** é teoria e treino de casa. Ele precisa testar, errar e formar homens.
+
+| Roma | China dos Han |
+|---|---|
+| Infantaria pesada profissional | Bestas potentes e em grande número |
+| Acampamento fortificado a cada parada | Grande cavalaria e tropas da fronteira |
+| Oficiais de baixa patente que mantêm a linha de pé | Celeiros do Estado e burocracia que alcança cada aldeia |
+| Pontes, cercos e estradas | Ferro em grande escala |
+
+**[PROPOSTA] O selo de prata:** na China dos Han, o material do selo e a cor da fita mostravam a posição do funcionário. Os altos cargos, no nível de governador, usavam fita azul e, pela tradição, selo de prata. Quando André receber o dele, o nome da família e o cargo viram a mesma coisa.
+
+---
+
+## 5. Os que não envelhecem
+
+São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina.
+
+### 5.1 Como o mundo percebe
+
+| Ano | Idade real | Aparência | O que as pessoas pensam |
+|---|---|---|---|
+| 191 | 20 | 20 | Nada |
+| 200 | 29 | 20 | "Rosto de menino" |
+| 208 | 37 | 20 | Piadas, inveja, a primeira pergunta séria |
+| 213 | 42 | 20 | Rumores; taoistas pedem audiência |
+| 220 | 49 | 20 | Ninguém mais finge que é normal |
+| 221 | 50 | 20 | "O Céu o escolheu" |
+| 234 | 63 | 20 | Netos dos seus soldados servem sob ele |
+
+### 5.2 Uma cara, quatro leituras
+- **O povo:** o Mandato do Céu escolheu um novo imperador.
+- **Os taoistas:** um imortal. Querem saber o segredo, ou o sangue.
+- **Os letrados confucianos:** um presságio, que pode ser bom ou terrível.
+- **Os inimigos:** um demônio estrangeiro.
+
+### 5.3 O preço
+- Ele enterra todo mundo: Cao Cao, os irmãos de armas, a mulher que amar e os filhos, menos a primeira.
+- **[PROPOSTA] Cao Cao:** envelhece com dores de cabeça terríveis ao lado de um filho que não muda. No romance, ele cruza com o taoista Zuo Ci e com o médico Hua Tuo. Inveja, orgulho e medo cabem na mesma cena.
+- **O aviso de Yuan Shu:** ele se declara imperador em 197 e acaba sozinho contra todos. Quem reivindica o Céu cedo demais morre disso.
+
+### 5.4 [EM ABERTO]
+- **A causa.** Sugestão: nunca explicar neste universo. É o eco do sangue Silverseal, e só faz sentido para quem conhece os outros mundos.
+- **A cura.** Sugestão: ele não se regenera. Cicatriz fica, doença mata, flecha mata. Só o tempo não o toca.
+
+### 5.5 Katarina Silverseal
+- Primeira filha de André e **a única dos filhos que herda o não envelhecer**. Os outros envelhecem e morrem.
+- A mãe dela não está decidida; cabe à narrativa.
+- **[PROPOSTA]** Ela cresce normalmente e para aos 20 anos, como o pai. Quando os dois parecerem ter a mesma idade, ninguém mais poderá chamar aquilo de sorte.
+- Uma filha que não envelhece e irmãos que envelhecem viram um problema de sucessão.
+
+---
+
+## 6. Relações centrais
+
+- **Cao Cao (Mengde; nome de leite: Aman).** Pai por conveniência, escada, talvez pai de verdade. Só quem o conheceu criança pode dizer *Aman*, e usar esse nome diante de outros é insulto: no romance, Xu You morre por essa intimidade.
+- **Chen Gong.** Vê André lutar e ouve a história dele na fogueira. Vai embora por causa do que Cao Cao faz na casa de Lü Boshe. André fica.
+- **Lu Bu (Fengxian).** O espelho: os dois do mesmo nível, os dois filhos adotivos. Primeiro, respeito. Em 192, ele mata Dong Zhuo e rouba a vingança de André, e o respeito vira ódio. Foge de Chang'an caçado por Ishtar.
+- **Ishtar.** A irmã, a rival e a mulher que ele não pode ter em público (3.6).
+- **Lü Lingqi.** Filha de Lu Bu. No romance ela existe sem nome; este vem da ficção moderna. Um possível amor de André, já com os dois adultos.
+- **Cao Ang.** Filho mais velho de Cao Cao, alguns anos mais novo que André **[PROPOSTA]**. No romance, morre em 197 salvando o pai.
+- **Sun Ce.** Quatro anos mais novo. Conheceu André nas visitas de Sun Jian à capital.
+- **Yuan Tan.** Filho de Yuan Shao, conhecido da corte.
+- **Zhao Yun.** Do norte. Os dois se conhecem na guerra, como iguais, e com a mesma escola de lança.
+- **Tong Yuan.** O mestre, a última pessoa viva que ajudou a criar André.
+
+### 6.1 A adoção aos 18 anos
+- Adotar um homem feito é costume romano: Otaviano tinha 18 anos quando o testamento de Júlio César o fez filho e herdeiro. André conhece essa história de cor, e pode se ver nela.
+- **O nome de cortesia (aprovado):** na China dos Han, o rapaz recebe o barrete de adulto e o nome de cortesia aos 20 anos, contados a partir de 1 no nascimento. Para André, isso cai em 190, logo depois da adoção. Quem dá o nome é o pai, ou seja, Cao Cao. O rapaz que corrige todos que o chamam de An De **aceita por interesse**: usa o nome na política e, por dentro, continua André. O nome escolhido fica para a ficha dele.
+
+**Servir Lu Bu é uma possibilidade, não um plano.** Quem decide é a narrativa.
+
+---
+
+## 7. Roma
+
+- A notícia da morte do general leva de dois a três anos para chegar e encontra o império em guerra civil: Cômodo é assassinado em 31 de dezembro de 192, no mesmo ano em que Dong Zhuo morre.
+- Um exército não atravessa a Pártia. Podem chegar um enviado, ouro, engenheiros, veteranos e perguntas.
+- Sétimo Severo vence a guerra civil e, entre 197 e 198, toma Ctesifonte, a capital parta. É a janela mais plausível para Roma olhar para o leste.
+- **A pergunta que Roma traz:** André se orgulha de ser romano. Roma o considera romano?
+
+---
+
+## 8. Linha do tempo de referência
+
+*O que acontece se André e Ishtar não interferirem. O rumo pretendido para Ishtar (3.6) muda Chang'an e a custódia do imperador de 192 em diante. Lu Bu foge do mesmo jeito, mas caçado por ela.*
+
+| Ano | Idade | Acontecimento |
+|---|---|---|
+| 166 | — | A embaixada romana chega |
+| 171 | 0 | Nasce André |
+| 184 | 13 | Turbantes Amarelos; Tong Yuan deixa o palácio |
+| 189 | 18 | Morte de He Jin, massacre dos eunucos, Dong Zhuo em Luoyang; Cao Cao tenta matá-lo e foge |
+| 190 | 19 | Coalizão contra Dong Zhuo; Passo de Hulao |
+| 191 | 20 | A coalizão se desfaz; André para de envelhecer |
+| 192 | 21 | Wang Yun, Diao Chan e Lu Bu; morte de Dong Zhuo |
+| 193 | 22 | Cao Cao ataca Xu; massacre |
+| 194 | 23 | Chen Gong entrega Yan a Lu Bu |
+| 195 | 24 | Lu Bu foge para Xu |
+| 196 | 25 | Cao Cao toma a custódia do imperador |
+| 197 | 26 | Yuan Shu se declara imperador; morre Cao Ang |
+| 198–199 | 27–28 | Cerco de Xiapi; execução de Lu Bu e Chen Gong |
+| 200 | 29 | Guandu |
+| 208 | 37 | Penhascos Vermelhos |
+| 220 | 49 | Morre Cao Cao; Cao Pi toma o trono, fim dos Han |
+
+---
+
+## 9. Escrita
+
+Vale o protocolo geral de narração. Só para este universo:
+
+- **Narração:** André em primeira pessoa; terceira pessoa nas cenas sem ele. Pensamentos entre parênteses.
+- **Registro:** fala antiga e natural, sem arcaísmo forçado, sem gíria moderna e sem nada que lembre o Brasil.
+- **Nomes chineses:** sobrenome antes do nome, em pinyin sem acentos de tom, mantendo o trema (Lü Boshe). Exceção: Lu Bu, já consagrado assim nas nossas conversas.
+- **Como cada um é chamado:**
+  - A narração usa sempre o nome (Cao Cao, Lu Bu).
+  - Amigos e iguais usam o nome de cortesia (Mengde, Fengxian).
+  - Subordinados usam o título.
+  - Chamar alguém pelo nome, na cara dele, é ofensa.
+  - O nome de leite é para a família e os amigos de infância.
+- **Termos romanos** (*spatha*, legião, centurião) aparecem na cabeça e na boca de André. Os chineses não os entendem.
+- **Capítulos:** três partes contínuas, sem rótulos, com o registro só no fim da terceira.
+
+---
+
+## 10. Capítulo 1 [PROPOSTA de roteiro]
+
+1. **O mar e a corte (166).** O general chega com os presentes errados diante do imperador Huan. Corte para 189: o filho dele treina com a lança no pátio enquanto o palácio pega fogo.
+2. **A noite.** Semanas depois do incêndio, com Dong Zhuo já dono da corte e Cao Cao recém-fugido: a recusa do general, a morte do casal, a fuga de André com a espada, Ishtar deixada para trás.
+3. **A estrada.** Dois homens cercados por soldados; um rapaz sai do mato. A fogueira, a história e o silêncio de Cao Cao.
+
+*Ordem dos fatos: incêndio do palácio → Dong Zhuo toma Luoyang → Cao Cao tenta matá-lo e foge → morte dos pais → André encontra Cao Cao. O incêndio e a morte dos pais não cabem na mesma noite.*
+
+A casa de Lü Boshe abre o Capítulo 2.
+
+---
+
+## 11. O que falta decidir
+
+1. Aprovar ou mudar cada **[PROPOSTA]** que resta.
+2. Os detalhes de Ishtar (3.6).
+3. Causa e limites do não envelhecer (5.4).
+4. Estribos e armas famosas. O romance dá a Lu Bu e a Guan Yu armas de séculos depois. Sugestão: manter as do romance.
+
+**Próximas fichas:** André, Ishtar, os pais, Tong Yuan, Cao Cao, Lu Bu, Dong Zhuo e Chen Gong.
+
+---
+
+## 12. Fontes conferidas
+
+- Embaixada de 166: [Ancient World Magazine](https://ancientworldmagazine.com/articles/marcus-aurelius-mysterious-embassy-china) · [History is Now](https://www.historyisnowmagazine.com/blog/2025/12/10/the-166-roman-envoy-mission-to-china)
+- Romance, capítulos 3, 4, 5 e 9: [Chinese Text Project](https://ctext.org/sanguo-yanyi/ch4/zhs)
+- O que é ficção no romance: [Wikipedia](https://www.wikiwand.com/en/articles/Battle_of_Hulao_Gate)
+- Xu You e o nome de infância de Cao Cao: [Wikipedia](https://en.wikipedia.org/wiki/Xu_You_(Han_dynasty))
+- Lu Bu e Xiapi: [Wikipedia](https://en.wikipedia.com/wiki/Lu_Bu)
+- Minas de prata da Britânia: [Roman Britain](https://www.roman-britain.co.uk/places/charterhouse)
+- Cômodo e os Cinco Imperadores: [Wikipedia](https://www.Wikipedia.com/wiki/Year_of_the_Five_Emperors)
+- Selos e fitas dos Han: [estudo sobre a tabela de cargos do Livro de Han](https://osu.repo.nii.ac.jp/record/1105/files/KJ00007664839.pdf). Confirma os três metais (ouro, prata, cobre) e a fita azul dos altos cargos. A ligação exata entre a prata e esse nível vem do meu conhecimento geral; conferir antes de usar em cena.
