@@ -2,9 +2,12 @@
 ### Ficha de personagem — O Filho de Daqin
 *Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
+![Chen Gong](Imagens/Chen%20Gong.png)
+*Chen Gong em 189, com 35 anos.*
+
 ## I. Quem é em 189
 - **Idade:** 35 anos, um a mais que Cao Cao.
-- **Aparência [PROPOSTA]:** 1,75 m, magro, costas muito retas. Rosto sério, maçãs do rosto altas, um vinco entre as sobrancelhas, barba curta e bem aparada. Manto cinza de magistrado com bordas pretas, remendado com cuidado num punho.
+- **Aparência:** 1,75 m, magro, costas muito retas. Rosto sério, maçãs do rosto altas, um vinco entre as sobrancelhas, barba curta e bem aparada. Manto cinza de magistrado com bordas pretas, remendado com cuidado num punho.
 - **O defeito:** decide a vida numa noite, por emoção. Entrega o cargo em uma conversa e vai embora em uma madrugada. É um homem medido que toma as maiores decisões sem medir.
 - **Voz:** medida e moral. Fala como quem interroga, e a pergunta principal vem sempre por último.
 - Magistrado de Zhongmu, na estrada a leste de Luoyang.
