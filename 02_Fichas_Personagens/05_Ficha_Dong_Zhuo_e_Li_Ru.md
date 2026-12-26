@@ -9,12 +9,15 @@
 - **Família:** a mãe, muito idosa, ainda vive. Um irmão, Dong Min. Genros: Li Ru e Niu Fu. Lu Bu é filho adotivo.
 - **Corpo no romance:** muito gordo. Precisa deitar-se durante o dia e não consegue correr atrás de ninguém. Debaixo disso está um homem de força enorme, que jovem atirava com arco dos dois lados do cavalo.
 - **Roma:** esteve na muralha de Dunhuang em 163, jovem oficial, contra Titus. Respeita-o como a ninguém mais.
+- **A dívida:** em Dunhuang, frente a frente na muralha, Titus podia matá-lo e o deixou viver. Dong Zhuo deve a vida ao homem que vai destruir.
+- **Voz:** alta e direta, de acampamento, entre a risada e a ameaça. Um soldado velho num palácio, que diz o que os outros só insinuam.
 
 ## II. Quem ele foi
 - Rapaz da fronteira, forte, valente e generoso. Fez amigos entre os chefes Qiang.
 - **O boi:** quando esses chefes o visitaram, matou o próprio boi de arado para lhes dar de comer. Comovidos, mandaram-lhe mais de mil cabeças de gado.
 - **A represa:** cercado e sem comida, fingiu que represava um rio para pescar, passou com o exército por baixo da represa e soltou a água sobre a perseguição.
 - É por isso que os soldados o amam. O monstro foi, um dia, o melhor homem da fronteira.
+- **Em 189, vale o que o romance mostra (decisão do jogador):** o que resta daquela generosidade são os presentes a quem lhe serve e o carinho pela mãe. O resto é tirania.
 
 ## III. O tirano, em doze traços do romance
 | Traço | Cena |
@@ -49,7 +52,8 @@
 ## II. O que já fez até o Capítulo 1
 - **Lu Bu e o Red Hare:** foi dele a ideia de comprar Lu Bu com o cavalo. Li Su levou o presente e convenceu Lu Bu a trair Ding Yuan.
 - **O imperador trocado:** insistiu até Dong Zhuo depor Liu Bian e pôr o irmão mais novo, Liu Xie, no trono. Leu ele mesmo o decreto.
-- **A mentira do veneno:** acusa Titus de ter matado o imperador Liu Hong.
+- **O veneno de verdade:** matou o imperador deposto, Liu Bian, e a mãe dele. Aconteceu antes do Capítulo 1, como no romance, e a cidade cochicha.
+- **A mentira do veneno:** acusa Titus de ter matado o imperador Liu Hong. O povo já procura um envenenador, e Li Ru lhe dá um estrangeiro.
 
 ## III. O homem, em dez traços do romance
 | Traço | Cena |

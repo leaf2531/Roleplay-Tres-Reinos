@@ -39,6 +39,7 @@
 - **Os defeitos:**
   - **Confia demais na palavra dos homens.** Vem de uma origem nobre: foi confiando na boa vontade de Roma que povos conquistados, como a família dele, chegaram a cidadãos. Para ele, a palavra dada sempre funcionou. Um tratado o fez parar em Dunhuang, e um tratado o faz ficar em Luoyang.
   - **Orgulho de soldado.** Se uma ameaça aparece, ele não foge.
+- **Dunhuang, 163:** teve a vida do jovem Dong Zhuo nas mãos, na muralha, e o deixou viver.
 - **A recusa a Dong Zhuo:** Titus só serve a Roma. Dong Zhuo, como regente de fato, exige que a embaixada entregue tudo o que tem e o sirva. A autonomia dela tinha sido garantida pelo imperador que morreu.
 
 ## III. Helena
