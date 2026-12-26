@@ -4,6 +4,8 @@
 
 ## I. Guo Jia (Fengxiao)
 
+![Guo Jia](Imagens/Guo%20Jia.png)
+
 ### Quem é em 189
 - **Idade:** 19 anos. De Yangzhai, em Yingchuan.
 - **O que faz:** oficialmente, nada. Recusa cargos, e todos os segredos da cidade passam por ele.
@@ -39,7 +41,7 @@ Resumo dos *Registros dos Três Reinos* (Chen Shou) e das notas deles, para mant
 - Adoeceu depois de uma campanha no norte, em 207, e morreu com menos de 40 anos. *(Referência. O destino aqui fica para a narrativa.)*
 
 ### Prompt de aparência
-*Anexar a imagem de referência do jogador.*
+*Usado para a imagem oficial acima, com a referência do jogador anexada.*
 ```
 Redraw the man in the attached image in a new art style. Change only the style. Keep the man exactly as he is: same face, same hair, same clothes, same pose, same gesture, same expression.
 
@@ -57,3 +59,11 @@ SETTING: a wine house in Luoyang at night, year 189, dark wooden pillars, bronze
 
 Avoid: realistic oil painting, photorealism, 3D render, a different face, beard, mustache, childish proportions, oversized eyes, Japanese clothes, armor, weapons, text.
 ```
+
+## II. Zhang Liao (Wenyuan)
+
+### O que as fontes contam
+- Nasceu em 169, em Mayi, na comandância de Yanmen, a fronteira norte. Ainda jovem, lutou em escaramuças contra os povos da estepe.
+- A família se chamava Nie. Trocou o nome para Zhang para fugir da vergonha de um antepassado, Nie Yi.
+- Ding Yuan o contratou e o mandou à capital para servir He Jin, que o enviou ao norte para recrutar mais de mil homens.
+- Com He Jin morto e Dong Zhuo no poder, os soldados dele passaram para o exército de Dong Zhuo.
