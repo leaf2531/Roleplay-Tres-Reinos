@@ -15,16 +15,19 @@ Avoid: long hair, beard, blue eyes, fantasy armor, modern haircut, anime or pain
 ```
 
 ## Ishtar
+*Segue a imagem padrão dela no Fairy Tail, que deve ir anexada. Cabelo preto, olhos castanhos, roupa chinesa e mais discreta.*
 ```
-Photorealistic portrait photograph, natural light, realistic skin texture, vertical 2:3 format.
+Anime illustration, clean sharp lineart, rich cel shading, dramatic candlelight, vertical 2:3 format.
 
-An adult woman, 23 years old who looks about twenty, 1.74 meters tall, elegant and straight-backed. Greek features inherited from her mother: high cheekbones, fine straight nose, full lips painted in dark plum. Very long, glossy black hair, partly pinned up with a gold hairpin, the rest falling down her back. Dark brown eyes with heavy, calm eyelids. Her expression is polite and patient, with a faint smile at one corner of the mouth: she is listening to someone and has already decided what to do with him.
+The same woman as in the attached image, with the same face, the same expression and the same hairstyle, now living in Han dynasty China in the year 189. She is an adult, 23 years old, 1.74 meters tall, with a mature, statuesque figure.
 
-CLOTHES: a long Greek dress of deep purple wool with golden borders, covered by an open Han dynasty silk robe in black with a fine wave pattern. Gold earrings, a thin gold chain. No weapon.
+HAIR AND FACE: jet-black glossy hair, extremely long, in a high ponytail tied with a deep purple silk ribbon, with heavy bangs and loose strands framing the face. Dark brown eyes, half closed, calm and superior. Thin arched eyebrows, deep purple lips, a small confident smirk. Chin slightly raised, looking down at the viewer as if she had already won.
 
-SETTING: a candlelit reception hall in Luoyang, China, year 189, dark lacquered wooden columns behind her, a Roman mosaic floor out of focus.
+CLOTHES: an elegant, fully covering Han dynasty noblewoman's robe in deep purple silk, with a crossed collar closed high at the neck, long wide sleeves and a skirt that reaches the floor. Fine gold embroidery of clouds and phoenixes along the collar, sleeves and hem. A wide black and gold sash at the waist with a jade ornament and thin gold chains with small amethyst drops. Over the robe, a long black silk outer coat with a dark red lining, resting on her shoulders, with gold embroidery on the shoulders. A gold and amethyst hairpin, long amethyst earrings.
 
-Avoid: revealing clothes, silver or white hair, purple eyes, crown, fantasy armor, anime or painted look, text.
+SETTING: a dark lacquered hall in Luoyang at night, purple silk curtains, bronze oil lamps, a round lattice window with the full moon behind it.
+
+Avoid: silver or white hair, grey or purple eyes, cleavage, bare legs, slit skirt, European gown, lace, corset, choker, glowing magic chains, Japanese kimono, text.
 ```
 
 ## Titus
