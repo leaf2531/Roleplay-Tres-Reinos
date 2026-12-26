@@ -48,6 +48,10 @@
 ## I. Quem é em 189
 - Conselheiro de Dong Zhuo e genro dele.
 - **O maior adversário de Ishtar no começo.** Ocupa o lugar que ela precisa tomar.
+- **Leal até o fim.** Nunca trai Dong Zhuo e lhe diz o que ele não quer ouvir. É justamente a lealdade em que Ishtar não acredita: ela vai procurar o preço dele e não vai achar.
+- **Voz:** baixa e cortês, com uma história antiga para cada conselho. Propõe um assassinato no tom de quem serve chá, e termina com um rei de outro tempo.
+- **A fraqueza:** só existe enquanto Dong Zhuo o escuta.
+- **O que sabe de Ishtar antes da queda:** nada. Para ele, é só uma filha para casar. O homem que deduz tudo não olhou para ela duas vezes, e é por essa porta que ela entra.
 
 ## II. O que já fez até o Capítulo 1
 - **Lu Bu e o Red Hare:** foi dele a ideia de comprar Lu Bu com o cavalo. Li Su levou o presente e convenceu Lu Bu a trair Ding Yuan.
@@ -71,7 +75,7 @@
 
 ## IV. Por que ele é perigoso para Ishtar
 - Os dois fazem a mesma coisa: pensam por um homem que não pensa. Só há uma cadeira ao lado de Dong Zhuo.
-- **[PROPOSTA]** O perigo não é ele ser mais esperto que ela. É ele ser ouvido.
+- O perigo não é ele ser mais esperto que ela. É ele ser ouvido.
 - Quem fala por último a Dong Zhuo governa. A disputa dos dois é por essa última palavra.
 
 ## V. O fim no romance
