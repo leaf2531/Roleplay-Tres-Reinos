@@ -41,6 +41,26 @@ Resumo dos *Registros dos Três Reinos* (Chen Shou) e das notas deles, para mant
 - Entendia as intenções de Cao Cao melhor que qualquer outro.
 - Adoeceu depois de uma campanha no norte, em 207, e morreu com menos de 40 anos. *(Referência. O destino aqui fica para a narrativa.)*
 
+### Prompt novo, no estilo atual
+*Anexar a imagem oficial dele.*
+```
+The attached image shows the main character. Create a new portrait of the SAME man: same lean handsome face, same thick dark eyebrows, same intense brown eyes, same dark hair tied in a topknot under a blue cloth scholar's cap with loose messy strands on the forehead, same blue silk robe with a faint leaf pattern and broad dark brown borders with golden cloud scrolls.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, warm lamplight against a dark blue night. Vertical 2:3 format. ONE man only.
+
+SUBJECT: a Chinese scholar without any office, 19 years old, clearly a young adult, slim, 1.74 meters tall, clean-shaven, in Luoyang, Han dynasty China, year 189.
+
+EXPRESSION: calm, direct and completely sure of himself, mouth slightly open in the middle of a sentence, one eyebrow raised. He is a little drunk and still the smartest person awake in the city.
+
+POSE: seen from head to knees, he sits at night on the edge of a terracotta tiled roof, one knee up, relaxed. His right hand is raised with three fingers up, counting reasons. His left hand rests on a clay wine jar beside him, next to two bronze cups: his own, half empty, and another, full, waiting for a friend. A rolled bamboo scroll sticks out of his wide sleeve.
+
+CLOTHES: the expensive blue robe is a gift, and he treats it badly: wrinkled, the collar loose, a small wine stain on one border. A charcoal grey inner robe and a white collar underneath.
+
+SETTING: the roof of a Roman house in Luoyang, red Roman tiles under him, below him a courtyard with white columns and oil lamps, and behind him a sea of straight grey tiled roofs, watch fires of soldiers on the street corners and the dark towers of the imperial palace under a clear night sky.
+
+Avoid: beard, mustache, child or teenage look, armor, weapons, angry shouting face, neat posture, red paper lanterns, Ming or Qing dynasty buildings, Japanese clothes, text.
+```
+
 ### Prompt de aparência
 *Usado para a imagem oficial acima, com a referência do jogador anexada.*
 ```
@@ -74,14 +94,37 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 - **O nome:** a família trocou Nie por Zhang, por vergonha. André sabe, e é o único. O homem que tem orgulho do próprio nome guarda a vergonha do outro.
 - **Servir Dong Zhuo:** tem vergonha, mas mais de mil homens dependem dele, e com Dong Zhuo eles comem.
 
+### Prompt novo, no estilo atual
+*Anexar a imagem oficial dele.*
+```
+The attached image shows the main character. Create a new portrait of the SAME man: same serious handsome face, same thick dark eyebrows, same brown eyes, same black hair in a high ponytail held by a silver ring, same loose bangs over a blue-green headband, same dark iron plate armor with brown leather borders, same worn black cloak pinned with a silver brooch, same wine-red sash.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, the last blue light of dusk and warm campfire light from one side. Vertical 2:3 format. ONE man and his horse.
+
+SUBJECT: a Chinese frontier officer, 20 years old, 1.80 meters tall, strong and lean, clean-shaven, in a military camp outside Luoyang, Han dynasty China, year 189.
+
+EXPRESSION: quiet, honest and severe, mouth closed, looking straight at the viewer as if someone had just called him. Only with the horse is he gentle, and the gentleness has not left his eyes yet.
+
+POSE: seen from the knees up, he stands beside his warhorse. His left hand rests flat on the neck of the animal. His right hand holds a Chinese halberd upright: a dark wooden shaft, 2.5 meters long, a straight spear point, one short crescent blade on the side, a worn red tassel. Realistic size and weight.
+
+HORSE: a full-sized dark bay warhorse with a black mane, 1.52 meters tall at the shoulder, strong and well cared for, a simple leather bridle, a plain saddle with no stirrups. It leans its head toward his shoulder.
+
+ARMOR: used and carefully repaired, with scratches, dust and one replaced plate of a different shade. No gold, no ornaments. A plain straight saber at the hip.
+
+SETTING: rows of simple tents, a wooden palisade and a watchtower. Behind him, out of focus, a dozen soldiers sit around a fire eating from the same pot, one empty place left for him.
+
+Avoid: beard, mustache, shouting face, golden armor, animal faces on the armor, giant shoulder pads, oversized weapon, tiny horse, stirrups, samurai armor, blood, red paper lanterns, text.
+```
+
 ### Na noite da queda
 1. **É ingênuo.** Não mente, e não percebe quando lhe mentem. Juntou-se a Dong Zhuo acreditando numa mentira que o resto da corte engole só por medo, inventada por Li Ru: a de que Titus envenenou o imperador.
 2. Vai a Daqin Di com os soldados para **prender** a família, não para matar. Quem lidera é Lu Bu. A coisa sai do controle.
 3. Ele e André lutam. É a briga do tigre outra vez, agora a sério.
 4. Um dos soldados dele tenta agarrar Ishtar à força, e ele mesmo o mata.
 5. André o convence de que o pai é inocente. Zhang Liao, envergonhado, deixa os dois irem. Ishtar fica, e o faz **jurar que matou André** e levá-la prisioneira.
-6. Para o mundo, ele é o homem que matou o próprio irmão de armas.
-7. **Não deserta.** Seria trair o senhor que ele escolheu.
+6. Os homens que viram tudo morrem naquela noite, contra a centúria. Eram os que comiam com ele.
+7. Para o mundo, ele é o homem que matou o próprio irmão de armas.
+8. **Não deserta.** Seria trair o senhor que ele escolheu.
 
 ### O que ele vê em André
 - O único homem que o faz lutar com tudo. Com os outros ele se segura; com André, não precisa. A amizade deles é isso.

@@ -35,7 +35,7 @@
 ## 7. O que isso muda
 - **André é um homem morto para todo mundo.** O rapaz que corrige quem erra o nome dele não pode dizer o próprio nome.
 - **Zhang Liao** passa a ser conhecido como o homem que matou o próprio irmão de armas. Guarda a verdade e a fama ao mesmo tempo.
-- **Só Ishtar, Zhang Liao e os soldados dele** sabem que André vive. São os homens que comem com ele, e nenhum vai falar **[PROPOSTA]**.
+- **Só Ishtar e Zhang Liao** sabem que André vive. Os soldados que viram a cena morrem naquela mesma noite, na luta com a centúria.
 - **Guo Jia** chega tarde e acredita que Zhang Liao matou André. Amava os dois e perde os dois.
 - **Cao Ang e os outros amigos** também acreditam na morte dele **[PROPOSTA]**.
 
