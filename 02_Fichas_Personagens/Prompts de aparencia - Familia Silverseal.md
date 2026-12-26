@@ -2,28 +2,28 @@
 *Estilo fotorrealista. Outono de 189. O que a ficha não dizia e foi proposto aqui: roupas e altura de Ishtar, Titus e Helena, e os cenários.*
 
 ## André
-*Usar a imagem padrão dele (versão cyberpunk) anexada. O rosto é o mais importante.*
+*Usar a folha de rosto dele (oito ângulos e expressões) anexada. O rosto é o mais importante.*
 ```
-Use the attached image as the identity reference. The man in the new image must be the same person, instantly recognizable.
+The attached image is a character sheet: eight views of the SAME man, from different angles and with different expressions. Use it only to learn his face. Create ONE single new illustration with ONE man in it. Do not make a grid, a sheet or several panels.
 
-FACE, the top priority: copy his face exactly from the attached image. Same head shape and proportions, same strong jawline and chin, same thick, dark, low straight eyebrows, same eye shape with slightly heavy eyelids, same straight nose, same mouth and lips, same ears, same skin tone. Keep the same head angle, the chin slightly raised, and the same calm, confident look straight at the viewer. Do not beautify, slim, soften or change the ethnicity of the face. He is a European man living in China.
+FACE, the top priority: he must be instantly recognizable as the man in the sheet. Same head shape and proportions, same strong jawline and chin, same thick, dark, straight eyebrows, same almond-shaped eyes with slightly heavy eyelids, same straight nose with the same tip, same mouth and lips, same ears, same warm skin tone. Do not beautify, slim, soften or change the ethnicity of the face. He is a European man living in China. Expression: the relaxed, crooked half smile of the second view in the bottom row.
 
 ONLY THREE CHANGES ON THE HEAD:
-1. Clean-shaven: no mustache, no stubble, smooth skin.
-2. Hair in deep black, with the same thick texture and the same fringe over the forehead, but shorter and neatly trimmed in the Roman style, with the ears and the neck visible.
+1. Clean-shaven: no mustache, no goatee, no stubble, smooth skin.
+2. Hair in deep black, with the same thick texture and the same loose fringe over the forehead, but shorter and neatly trimmed in the Roman style, with the ears and the neck visible.
 3. He is a young adult of 18, so the skin is a little fresher. The bone structure stays the same.
 
-EYES: dark brown.
+EYES: dark brown, as in the sheet.
 
-BODY AND POSE: the same standing pose and the same framing as the attached image. 1.85 meters tall, broad shoulders, strong and athletic. In place of the pistol, his right hand holds a long straight Roman cavalry sword, a spatha, pointing down beside his leg.
+BODY AND POSE: seen from the knees up, turned slightly to one side, looking straight at the viewer. 1.85 meters tall, broad shoulders, strong and athletic, relaxed and sure of himself. His left hand rests on the pommel of a long straight Roman cavalry sword at his hip, his right hand holds a bronze wine cup.
 
-CLOTHES, in three layers, year 189: dark wool trousers and leather boots; over them, a Han dynasty nobleman's robe in deep midnight blue silk with a crossed collar, wide sleeves and fine silver cloud embroidery on the edges; on top, a sleeveless Roman tunic of crimson wool that reaches the knees, held by a wide worn leather belt with a silver buckle and the empty sword scabbard.
+CLOTHES, in three layers, year 189: dark wool trousers and leather boots; over them, a Han dynasty nobleman's robe in deep midnight blue silk with a crossed collar, wide sleeves and fine silver cloud embroidery on the edges; on top, a sleeveless Roman tunic of crimson wool that reaches the knees, held by a wide worn leather belt with a silver buckle.
 
 SETTING: the colonnaded courtyard of a Roman house in Luoyang at dusk, white stone columns, bronze oil lamps, grey roofs of Han dynasty mansions behind the wall, a deep blue sky.
 
 STYLE: anime illustration, clean sharp lineart, rich cel shading, warm lamplight, vertical 2:3 format.
 
-Avoid: a different face, beard, mustache, stubble, brown hair, long hair, topknot, Asian features, blue eyes, suit, tie, gun, fantasy armor, Japanese clothes, text.
+Avoid: several people, grid, panels, a different face, beard, mustache, stubble, brown hair, long hair, topknot, Asian features, t-shirt, modern clothes, fantasy armor, Japanese clothes, text.
 ```
 
 ## Ishtar
