@@ -100,6 +100,26 @@ SETTING: a wide cavalry training field of dry grass outside the city, straw targ
 Avoid: beard, mustache, long hair, topknot, East Asian features, helmet, stirrups, tiny horse, red horse, white horse, samurai armor, medieval European plate armor, dragon-shaped fantasy armor, giant shoulder pads, wings, glowing weapon, corpses, gore, readable text.
 ```
 
+### André a pé, com a spatha e o elmo de legionário
+*Anexar a imagem dele de armadura romana.*
+```
+The attached image shows the main character in his Roman armor. Create a new illustration of the SAME man in the SAME armor: same face, same thick eyebrows, same dark brown eyes, same silvered iron scale armor, same dark lamellar shoulder guards with blue cord, same leather strips over a crimson tunic, same crimson cloak and silver eagle belt, same art style. Now he is on foot, in the middle of a sword fight, wearing a helmet.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, dynamic action composition. Vertical 2:3 format. ONE main figure, full body visible from head to boots.
+
+SUBJECT: a young Roman nobleman, 18 years old, 1.85 meters tall, broad shoulders, strong and athletic, clean-shaven, year 189. European features.
+
+HELMET, worn on his head: the helmet of a Roman legionary of the 2nd century, plain polished iron with small dents, a rounded bowl with two crossed iron reinforcing bars, a thick brow guard over the forehead, a wide flared neck guard at the back, large hinged cheek guards tied under the chin with a leather cord. No crest and no plume. The face is completely open and well lit: eyes, nose, mouth and chin clearly visible, a few strands of dark hair on the forehead.
+
+EXPRESSION: focused and alive, eyes locked on an opponent outside the picture, a fierce half smile with the teeth barely showing. He is enjoying the fight.
+
+POSE: a low, wide, stable fighting stance on the sand, knees bent, left foot forward, the weight ready to spring. His right hand holds a Roman spatha, a straight double-edged steel sword with a blade 80 centimeters long, drawn back at shoulder height with the point aimed forward, about to thrust. His left arm is extended in front of him for balance, the crimson cloak wrapped around the forearm as an improvised shield. Sand flies from under his boots.
+
+SETTING: the sandy training yard of a Roman embassy in Luoyang at sunset, long shadows, a rack of spears and red rectangular shields, wooden training posts full of cuts. In the background, out of focus, Roman legionaries stand in a circle watching, and beyond the wall the straight grey tiled roofs of the Chinese city.
+
+Avoid: crest or plume on the helmet, closed visor, helmet with a metal face mask, Greek or Corinthian helmet, medieval helmet, beard, mustache, shield in his hand, two swords, curved sword, oversized sword, bare legs, bare chest, muscle-shaped breastplate, horse, blood, childish face, text.
+```
+
 ## Ishtar
 *Segue a imagem padrão dela no Fairy Tail, que deve ir anexada. Cabelo preto, olhos castanhos, roupa chinesa e mais discreta.*
 ```
