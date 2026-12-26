@@ -1,6 +1,6 @@
 # DONG ZHUO E LI RU
 ### Os senhores de Luoyang — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
+*Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
 
 # PARTE 1. DONG ZHUO (Zhongying)
 
@@ -10,6 +10,7 @@
 - **Corpo no romance:** muito gordo. Precisa deitar-se durante o dia e não consegue correr atrás de ninguém. Debaixo disso está um homem de força enorme, que jovem atirava com arco dos dois lados do cavalo.
 - **Roma:** esteve na muralha de Dunhuang em 163, jovem oficial, contra Titus. Respeita-o como a ninguém mais.
 - **A dívida:** em Dunhuang, frente a frente na muralha, Titus podia matá-lo e o deixou viver. Dong Zhuo deve a vida ao homem que vai destruir.
+- **Aparência [PROPOSTA]:** 1,82 m, enorme, rosto queimado de vento, olhos pequenos e brilhantes, barba preta e desgrenhada. Um manto imperial roubado, apertado demais, por cima da armadura gasta, e uma pele de lobo nos ombros.
 - **Voz:** alta e direta, de acampamento, entre a risada e a ameaça. Um soldado velho num palácio, que diz o que os outros só insinuam.
 
 ## II. Quem ele foi
@@ -46,8 +47,11 @@
 # PARTE 2. LI RU (Wenyou)
 
 ## I. Quem é em 189
-- Conselheiro de Dong Zhuo e genro dele.
+- **Idade:** 40 anos. Conselheiro de Dong Zhuo e genro dele.
+- **Aparência [PROPOSTA]:** 1,74 m, muito magro e pálido, rosto comprido, barba fina e bem penteada, sorriso educado. Veste seda branca, a cor do luto, sem uma dobra e sem uma mancha.
 - **O maior adversário de Ishtar no começo.** Ocupa o lugar que ela precisa tomar.
+- **Por que é leal:** Dong Zhuo foi o primeiro a escutá-lo. A corte ria do letrado sem família importante, e um general grosseiro perguntou o que ele achava.
+- **Lu Bu, para ele,** é uma arma cara, tratada com respeito e cuidado. Comprou o homem e sabe que ele pode ser comprado de novo.
 - **Leal até o fim.** Nunca trai Dong Zhuo e lhe diz o que ele não quer ouvir. É justamente a lealdade em que Ishtar não acredita: ela vai procurar o preço dele e não vai achar.
 - **Voz:** baixa e cortês, com uma história antiga para cada conselho. Propõe um assassinato no tom de quem serve chá, e termina com um rei de outro tempo.
 - **A fraqueza:** só existe enquanto Dong Zhuo o escuta.
@@ -80,3 +84,65 @@
 
 ## V. O fim no romance
 *Referência. Na nossa história, a narrativa decide.* Um escravo da casa o entrega amarrado, e Wang Yun manda executá-lo no mercado.
+
+# PARTE 3. PROMPTS DE APARÊNCIA
+
+## Dong Zhuo
+```
+Anime illustration, clean sharp lineart, rich cel shading, heavy shadows, torchlight. Vertical 2:3 format.
+
+SUBJECT: a Chinese frontier general, 50 years old, who has just made himself master of the capital, Han dynasty China, year 189. He sits sprawled on a wide low throne-like seat that was not made for him, seen from the front, the whole body visible.
+
+FACE: broad, heavy and weathered by wind, thick neck, flushed cheeks, strong jaw under the fat, flat nose, bushy black eyebrows. Small, bright, greedy eyes that miss nothing. A thick, wild black beard with some grey. He is laughing with his whole mouth open, and the laugh could turn into a death sentence in one second.
+
+HAIR: black with grey streaks, tied in a rough topknot under a plain iron band.
+
+BODY: 1.82 meters tall and enormously fat, with a huge belly and massive shoulders and forearms. Under the fat there is still the strength of a man who fought all his life. Scarred hands with thick fingers.
+
+POSE: legs apart, one muddy riding boot on the polished floor, one elbow on the armrest. His right hand holds a roasted leg of lamb. His left hand rests on a drawn broad sword lying across his knees.
+
+CLOTHES: a stolen imperial robe of black silk with gold embroidery, too narrow for him and open over his chest, thrown on top of worn dark iron lamellar armor. Over the shoulders, a thick brown wolf fur from the northwestern frontier. A wide leather belt with a bronze buckle.
+
+SETTING: a banquet hall in the imperial palace of Luoyang at night, huge dark red lacquered columns, bronze lamps, overturned cups, half-eaten dishes. In the dark behind him, two frontier soldiers in iron armor stand guard, each 1.75 meters tall.
+
+Avoid: slim or handsome body, heroic look, clean elegant posture, blood, corpses, women, red paper lanterns, Ming or Qing dynasty clothes, Japanese armor, text.
+```
+
+## Li Ru
+```
+Anime illustration, clean sharp lineart, rich cel shading, cold and quiet light from a single bronze lamp. Vertical 2:3 format.
+
+SUBJECT: a Chinese scholar and adviser, 40 years old, Han dynasty China, year 189. He stands alone in a dim corridor of the imperial palace, seen from the knees up, slightly bowed toward the viewer in perfect courtesy.
+
+FACE: long, thin and very pale, smooth forehead, hollow cheeks, thin straight nose. Calm, half-lowered dark eyes, attentive and gentle, like a physician beside a sickbed. A long thin mustache and a narrow, perfectly combed beard. A small, polite, closed smile. Nothing in his face is cruel, and that is what frightens.
+
+HAIR: black with the first grey threads at the temples, flawless, tied in a topknot under a tall black gauze scholar's cap.
+
+BODY AND POSE: 1.74 meters tall, very slim, narrow shoulders. With both hands, long clean fingers, he offers a small black and red lacquered cup of wine on a round tray, exactly as one serves an honored guest.
+
+CLOTHES: an immaculate Han dynasty robe of bone-white silk, the color of mourning in China, with wide sleeves and thin black borders at the collar and cuffs, a black sash, a single pendant of dark jade. Not one crease, not one stain.
+
+SETTING: a long palace corridor at night, dark lacquered columns fading into blackness, a closed door behind him with a thin line of light underneath.
+
+Avoid: evil grin, glowing eyes, weapons, armor, blood, skulls, green poison smoke, old man, muscular body, red paper lanterns, Japanese clothes, text.
+```
+
+## Os dois, diante do trono
+*Anexar as duas imagens anteriores, depois de aprovadas.*
+```
+Anime illustration, clean sharp lineart, rich cel shading, cinematic composition, torchlight and deep shadows. Horizontal 3:2 format.
+
+The two attached images are the two adult characters of this scene: the enormous fat general and the thin pale adviser in white. Keep their faces, bodies, hair and clothes.
+
+SCENE: the throne hall of the imperial palace of Luoyang, Han dynasty China, year 189, seen from the floor of the hall, as if by a minister on his knees.
+
+IN FRONT, the largest figure: the general stands in front of the throne with his back to it, blocking half of it with his body. 1.82 meters tall and enormously fat, wolf fur over iron armor, booted, a sword at his belt. His thumbs are hooked in the belt, his chin is raised, and he looks down at the hall. He has stopped smiling: he is listening.
+
+BESIDE HIM: the thin adviser in bone-white silk stands at his shoulder, half bowed, his hands joined in front of his body inside the wide sleeves. His face is close to the general's ear and his lips are barely open, almost whispering. His eyes are lowered. He is the only calm person in the hall.
+
+BEHIND THEM, small and in shadow: the child emperor, an 8-year-old boy, sits very straight on a huge black and gold throne, far too large for him. His feet do not reach the floor. He wears a heavy black imperial robe with dark red borders and a flat-topped imperial crown with strings of beads that hide part of his face. His small hands grip his knees. He is frightened and tries not to show it.
+
+SETTING: gigantic dark red lacquered columns, bronze braziers, a high ceiling lost in darkness. At the edges of the picture, out of focus, two rows of ministers kneel with their foreheads near the floor, and frontier soldiers in iron armor stand behind them.
+
+Avoid: blood, corpses, the general sitting on the throne, the child smiling, the adviser touching the child, red paper lanterns, Ming or Qing dynasty clothes, Japanese armor, text.
+```
