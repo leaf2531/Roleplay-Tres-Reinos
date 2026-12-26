@@ -72,6 +72,34 @@ SETTING: the sandy training yard inside a Roman embassy at dawn, breath visible 
 Avoid: beard, mustache, stubble, long hair, topknot, helmet on the head, bare arms or bare chest, muscle-shaped breastplate, medieval plate armor, samurai armor, giant shoulder pads, oversized sword, childish face, blood, red paper lanterns, text.
 ```
 
+### André de armadura chinesa, a cavalo
+*Para 190 em diante, com 19 anos. Anexar a imagem oficial dele.*
+```
+The attached image shows the main character. Create a new illustration of the SAME man: same face, same thick eyebrows, same dark brown eyes, same short messy hair, very dark, almost black, same light skin and European features, same art style. Now he fights as a Chinese cavalry commander, mounted on a warhorse, with a long spear.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, stormy grey sky with a low orange sunset behind him, dust in the air. Vertical 2:3 format. ONE main figure on ONE horse, filling most of the picture.
+
+SUBJECT: a young Roman nobleman, 19 years old, 1.85 meters tall, broad shoulders, clean-shaven, in northern China, Han dynasty, year 190. The same crooked half smile, but colder: this time the eyes are not smiling.
+
+ARMOR, Han dynasty Chinese style, black and dark crimson, used, scratched and dusty:
+- Torso: a long lamellar coat of small rectangular blackened iron plates laced with dark crimson silk cord, split at the sides for riding and covering the thighs.
+- Two round polished iron plates on the chest, joined by leather straps.
+- Shoulders and upper arms: layered lamellar guards in the same black iron, with dark leather borders.
+- Neck: a high protective iron collar, open at the front, over a midnight blue silk scarf.
+- Forearms: black leather bracers with small iron plates. Midnight blue silk sleeves with silver cloud embroidery show underneath.
+- Waist: a wide dark leather belt with a bronze buckle in the shape of a tiger's head.
+- A torn crimson cloak flying behind him.
+- At his left hip, the only Roman thing he still has: a long straight Roman cavalry sword in a worn brown leather scabbard.
+
+WEAPON: a Chinese cavalry spear 3.2 meters long, dark wooden shaft, a long leaf-shaped steel blade with a red horsehair tassel below it. He holds it in his right hand, the point low and forward, ready to charge. His left hand holds the reins.
+
+HORSE: a powerful full-sized dappled grey warhorse with a black mane, 1.55 meters tall at the shoulder, correct proportions to the rider, front leg raised, breath steaming, a leather bridle with small bronze plates, dark red tassels on the chest strap and a simple Han saddle. His legs hang free, because stirrups do not exist yet.
+
+SETTING: a muddy battlefield plain in late autumn, broken carts and torn banners. Behind him, out of focus, a line of Chinese cavalry with spears waits for his signal, each man slightly smaller than him.
+
+Avoid: beard, mustache, long hair, topknot, East Asian features, helmet, stirrups, tiny horse, red horse, white horse, samurai armor, medieval European plate armor, dragon-shaped fantasy armor, giant shoulder pads, wings, glowing weapon, corpses, gore, readable text.
+```
+
 ## Ishtar
 *Segue a imagem padrão dela no Fairy Tail, que deve ir anexada. Cabelo preto, olhos castanhos, roupa chinesa e mais discreta.*
 ```

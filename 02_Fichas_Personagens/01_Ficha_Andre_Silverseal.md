@@ -15,6 +15,7 @@
 - Cabelo preto curto, à romana, barba feita, olhos castanhos, traços ocidentais.
 - 1,85 m, forte e rápido. Destaca-se em qualquer sala, e ainda olha para cima diante de Lu Bu.
 - **Roupa, em camadas:** calças por baixo, herança bretã da família; por cima, a roupa de um nobre chinês; e uma túnica romana sobre tudo. Os três povos dele, um em cima do outro.
+- **Armadura romana:** escamas de ferro prateado, ombros chineses, capa carmesim. É a do tempo da embaixada, e fica para trás na queda. ([imagem](Imagens/Andre%20-%20armadura%20romana.png))
 - **Presença:** quando ele entra, a sala fica mais alegre. Por isso assusta tanto o dia em que ela fica muda.
 
 | Cicatriz | Onde | De quem |
