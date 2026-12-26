@@ -9,9 +9,19 @@
 - **O que garante o tratado:** é solo romano, com guarda própria.
 
 ## 2. Quem vive ali
-- **A família Silverseal.**
-- **A guarda:** uma centúria, cerca de 80 soldados romanos.
-- **Os civis:** servos e escravos romanos.
+Cerca de 200 pessoas.
+
+| Grupo | Quantos |
+|---|---|
+| Família Silverseal | 4 |
+| Guarda: uma centúria romana | 80 |
+| Pessoas livres: escribas, médico, ferreiro, famílias | cerca de 25 |
+| Escravos e servos | cerca de 90 |
+
+- **O centurião:** veterano de Dunhuang, quase tomou a cidade ao lado de Titus. Treinou André na espada.
+- **O intérprete da paz:** um chinês velho e irônico, o maior amigo de Titus na China. Foi quem levou a oferta de paz em 163. Vive na embaixada e ensinou chinês a André e a Ishtar.
+- **Gaius Valerius Brocchus:** o legionário que cuida da casa.
+- **O espião:** um servo a mando dos eunucos. A família sabe quem é, e Helena o alimenta com mentiras. Quando os eunucos morrem, em 189, ele fica sem dono, e Dong Zhuo o compra.
 
 ## 3. A escravidão na casa
 - Existe e é tratada como normal, como em Roma. Titus e Helena tratam bem os escravos, e ninguém ali pergunta se eles queriam estar ali.
