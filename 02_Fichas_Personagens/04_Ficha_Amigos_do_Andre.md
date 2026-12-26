@@ -62,6 +62,24 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 
 ## II. Zhang Liao (Wenyuan)
 
+### Quem é em 189
+- **Idade:** 20 anos. Homem da fronteira norte.
+- **O que é para André:** irmão de armas. Sabe exatamente o quanto ele é habilidoso.
+- **Voz:** pouca, seca e honesta. Frases curtas, sem rodeio de corte.
+- **O nome:** a família trocou Nie por Zhang, por vergonha. André sabe, e é o único. O homem que tem orgulho do próprio nome guarda a vergonha do outro.
+- **Servir Dong Zhuo:** tem vergonha, mas mais de mil homens dependem dele, e com Dong Zhuo eles comem.
+
+### Na noite da queda
+1. Juntou-se a Dong Zhuo acreditando numa mentira: a de que Titus envenenou o imperador.
+2. Vai a Daqin Di com os soldados para **prender** a família, não para matar. A coisa sai do controle.
+3. Ele e André lutam. É a briga do tigre outra vez, agora a sério.
+4. André o convence de que o pai é inocente. Zhang Liao, envergonhado, deixa o amigo ir.
+5. **Não deserta.** Seria trair o senhor que ele escolheu.
+
+### A regra dele
+- Não trai o senhor que escolheu, mesmo quando se arrepende da escolha.
+- **Direção pretendida pelo jogador:** um dia ele escolhe Lu Bu, e não vai trair Lu Bu. O peso disso cai sobre André.
+
 ### O que as fontes contam
 - Nasceu em 169, em Mayi, na comandância de Yanmen, a fronteira norte. Ainda jovem, lutou em escaramuças contra os povos da estepe.
 - A família se chamava Nie. Trocou o nome para Zhang para fugir da vergonha de um antepassado, Nie Yi.

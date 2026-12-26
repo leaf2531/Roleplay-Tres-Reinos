@@ -131,8 +131,11 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 >
 > Se Ishtar sabe disso ou não, a narrativa decide.
 
-- Dong Zhuo exige que o general o sirva. Ele recusa. Os soldados matam o casal. André foge do palácio com a espada do pai, e Ishtar fica.
-- **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo manda matar todos os que ele julga cúmplices, e a recusa do general sela a sentença.
+- Dong Zhuo exige que o general o sirva. Ele recusa.
+- **O pretexto:** Dong Zhuo acusa Titus de ter envenenado o imperador Liu Hong. É mentira, e muita gente acredita.
+- **A ordem é prender a família, não matar.** A prisão sai do controle, e a casa pega fogo. André vê os pais caírem e foge com a espada do pai. Ishtar fica.
+- **[PROPOSTA] Por que a mentira cola:** Titus esteve com o imperador dois dias antes da morte, à noite, levando vinho escondido debaixo do manto, contra a ordem dos médicos. O eunuco da porta viu a jarra. A cena de amizade do "último encontro" vira a prova do crime.
+- **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo vai atrás de todos os que julga cúmplices, e a recusa do general sela a sentença. O veneno é a acusação pública.
   - Na fogueira, ouvindo a história de André, Cao Cao entende que foi a própria fuga que matou aqueles pais. Não conta a André, e semanas depois o adota. Ishtar também sabe, e guarda.
   - A adoção passa a ter culpa e cálculo ao mesmo tempo. Chen Gong estava lá e também pode ter entendido.
 
