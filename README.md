@@ -4,7 +4,7 @@ Roleplay literário baseado no *Romance dos Três Reinos*. Começa em 189, com a
 
 | Pasta | Conteúdo |
 |---|---|
-| `Universo e Sistemas` | Documento base: regras do mundo, família Silverseal, linha do tempo |
+| `Universo e Sistemas` | Documento base, o mundo em 189 e o mapa |
 | `02_Fichas_Personagens` | Fichas dos personagens |
 | `01_Capitulos` | Capítulos da crônica |
 

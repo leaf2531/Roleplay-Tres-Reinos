@@ -1,0 +1,97 @@
+# O MUNDO EM 189
+### O Filho de Daqin — geografia, potências e blocos
+*Versão 1, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
+
+![Mapa do mundo em 189](Mapa%20do%20mundo%20-%20189.png)
+
+## 1. A regra
+Este não é o mundo real. O passado foi outro, e as potências são maiores, mais antigas ou mais avançadas do que na nossa história.
+- **Dentro da China**, o *Romance dos Três Reinos* acontece como no livro, até André e Ishtar interferirem.
+- **Fora da China**, vale este documento.
+- O mundo de fora é pressão e consequência. A história continua sendo a da China.
+
+## 2. Os dois blocos
+
+| Bloco romano | Bloco chinês |
+|---|---|
+| Roma | China, com a Coreia |
+| Índia, reino fantoche e rebelde | Japão |
+| Colônias romanas e gregas no mar do sul | Reinos siberianos: Jiankun, Dingling e Sushen |
+| | Alianças com povos nômades do norte |
+
+**Cercam Roma:** Germânia, reinos nórdicos, Rus e Aksum. Nenhum pertence ao bloco chinês, mas todos ganham quando Roma tem problemas.
+
+**Por que os dois se entendem:** a China é a maior rival de Roma e vai além das terras dos Qiang, até o Pamir. Nenhuma das duas pode vencer a outra sem perder o resto do mundo. O bom relacionamento é cálculo, e a embaixada é a garantia dele.
+
+## 3. As potências
+
+### Roma
+- Da Britânia ao Pamir. O maior império do mundo, e o mais cercado.
+- Não consegue tirar legiões de uma fronteira sem abrir outra. É por isso, e pela guerra civil, que não invade a China quando a embaixada cai.
+- **As colônias do mar do sul:** portos romanos e gregos entre a Índia e Jiaozhi. Kattigara, Takola e Sabara são nomes que os geógrafos gregos já usavam.
+- **[PROPOSTA]** Bairros de mercadores romanos em Panyu, no sul da China.
+
+### China
+- Maior que a dos Han da nossa história: inclui a Coreia, as Regiões Ocidentais até Kashgar, as terras dos Qiang, Hainan e a ilha a leste.
+- **Coreia:** governada por **Gongsun Zan**, a partir de Lelang. Com um território rico atrás de si, ele resiste muito mais a Yuan Shao.
+- **[PROPOSTA] Dong Zhuo** fez carreira na guarnição do extremo oeste, de frente para os romanos. Conhece as legiões e não tem medo delas.
+
+### Japão
+- Potência e ator político muito antes do que na nossa história. Os chineses o chamam de Wa.
+- **[PROPOSTA]** Governado por **Himiko**, rainha de Yamatai. Tem cerca de 19 anos em 189.
+
+### Reinos siberianos
+Aliados da China, com culturas próprias do frio. São nomes que os cronistas chineses davam a povos dali; aqui, viraram Estados.
+- **Jiankun**, no alto Yenisei. **Dingling**, em volta do lago Baikal. **Sushen**, no rio Amur.
+- As culturas ainda serão criadas.
+
+### Povos nômades
+- **Xianbei e Xiongnu**, ao norte da China; **Kangju e Wusun**, entre Roma, Rus e China.
+- São uma ameaça contida: estão cercados por Estados mais fortes. Alguns são aliados da China.
+- Quando a China se parte, a contenção se parte junto.
+
+### Índia
+- Reino fantoche de Roma, enorme e difícil de controlar, com revoltas constantes.
+
+### Germânia
+- Povos germânicos fortes e unidos, a pior fronteira de Roma.
+- **[PROPOSTA]** Unidos pelos marcomanos, que enfrentaram Marco Aurélio também na nossa história.
+
+### Reinos nórdicos
+- Já têm a cultura viking: navio longo, saque, comércio e exploração. Uppsala é o centro sagrado.
+
+### Rus
+- Império extenso e avançado, com capital em Kiev. Os nórdicos o chamam de Garðaríki, o reino das cidades.
+
+### Aksum
+- Potência comercial do chifre da África, tão extensa quanto os Han da nossa história, de cultura parecida com a da antiga Cartago.
+- **[PROPOSTA]** Depois da queda de Cartago, em 146 a.C., frotas de exilados chegaram ao mar Vermelho e se misturaram aos aksumitas. Governada por conselhos de mercadores. Odeia Roma há mais de trezentos anos.
+
+### Caledônia e siluros
+- O norte da Britânia e Gales nunca caíram. Roma ora comercia, ora luta com eles.
+- As minas da família Silverseal ficam bem em frente às terras dos siluros.
+
+## 4. Linha do tempo [PROPOSTA]
+| Ano | Acontecimento |
+|---|---|
+| 146 a.C. | Cai Cartago; exilados fundam a potência de Aksum |
+| 117 | Trajano conquista a Pártia, e Roma não a devolve |
+| c. 140 | Roma chega ao Pamir |
+| 163 | Batalha do Pamir entre Roma e China. Ninguém vence. Titus comanda o lado romano e negocia a paz |
+| 165 | Selêucia, já romana, se revolta. Abre os portões e é destruída mesmo assim |
+| 166 | A embaixada chega a Luoyang. Nasce Ishtar |
+| 189 | Dong Zhuo toma Luoyang e derruba a embaixada |
+| 192 | Morrem Dong Zhuo e Cômodo; começa a guerra civil romana |
+
+## 5. Distâncias
+- Da fronteira romana a Luoyang: cerca de 3.400 km.
+- Mensageiro em revezamento: uns 35 dias. Exército: mais de quatro meses. São estimativas, a conferir no documento de logística.
+
+## 6. O que a queda de 189 significa para o mundo
+Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. O Japão, os reinos siberianos e os nômades perdem o centro que os mantinha juntos, e Roma perde o rival que mantinha a paz.
+
+## 7. Em aberto
+1. Aprovar ou mudar cada proposta.
+2. A ficha da embaixada romana.
+3. As culturas de Jiankun, Dingling e Sushen.
+4. Quem governa Germânia, Rus, Aksum, os nórdicos e a Índia.
