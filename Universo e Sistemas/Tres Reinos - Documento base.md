@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 8, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 9, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -139,7 +139,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 | **Nascimento** | 171, em Luoyang, cinco anos depois da embaixada |
 | **Aparência** | O mesmo rosto dos outros universos; cabelo preto, olhos castanhos, alto, forte e rápido. De longe passa despercebido; de perto, os traços ocidentais o denunciam |
 | **Línguas** | Chinês de corte, latim e grego |
-| **Armas** | A lança do mestre, a cavalo; a espada longa romana do pai (*spatha*), a pé |
+| **Armas** | Foge só com a espada longa romana do pai (*spatha*). A lança, a arma em que Tong Yuan o treinou, ele consegue depois |
 
 **Índole**
 - Encantador, educado, divertido. Lê as pessoas e faz com que queiram ajudá-lo.

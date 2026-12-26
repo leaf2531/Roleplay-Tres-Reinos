@@ -16,7 +16,8 @@
 ## III. Como luta
 - **Em duelo:** coreografado e épico. Lê o adversário e conduz a troca de golpes.
 - **Em batalha:** extremamente violento e brutal.
-- **Armas:** a lança a cavalo; a *spatha* do pai, a pé.
+- **Armas:** a *spatha* do pai, a pé, é tudo o que ele tem na fuga. A lança, a cavalo, vem depois, durante a história.
+- **Mortes antes de 189:** nenhuma. A fuga é a primeira vez que mata. Descobre no meio do horror que é muito bom nisso, e que gostou.
 - **Diante de Lu Bu, em 189:** igual em técnica, inferior em força, fôlego e guerra vivida.
 
 ## IV. Fraquezas
@@ -106,3 +107,8 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 - **Vinho:** bebe muito e nunca perde o controle. Ele e Guo Jia derrubam a mesa inteira e ainda lembram quem disse o quê.
 - **A ferida:** desde a noite da morte dos pais, não consegue chorar. Ri, bebe e luta, e o luto não sai.
 - **O que despreza:** covardia e incompetência. A covardia, porque ele mesmo fugiu naquela noite e não se perdoa. A incompetência, porque acredita que faria melhor no lugar de quem manda.
+
+## X. Ambição
+- **Matar Dong Zhuo** com as próprias mãos.
+- **Construir uma Roma na China:** uma cidade, uma lei e um exército à maneira dele. Já sonha com isso aos 18 anos, e é por isso que estudou cidades, legiões e sociedade.
+- Não quer copiar Roma inteira. Compara, pesa e fica com o melhor dos dois mundos.
