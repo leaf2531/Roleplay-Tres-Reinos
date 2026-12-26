@@ -154,11 +154,11 @@ Avoid: beard, mustache, shouting face, golden armor, animal faces on the armor, 
 ## III. Cao Ang (Zixiu)
 
 ![Cao Ang](Imagens/Cao%20Ang.png)
-*Cao Ang em 189, com 16 anos.*
+*Cao Ang em 189, com 16 anos, oferecendo as rédeas do próprio cavalo. Atrás do muro, a casa romana.*
 
 ### Quem é em 189
 - **Idade:** 16 anos, nascido em 173. Nas fontes, nasceu por volta de 177; aqui é mais velho, para ter crescido com André.
-- **Aparência:** 1,72 m, magro e ágil, rosto aberto e gentil, olhos castanhos, sorriso tímido. Cabelo preto até os ombros, com um coque pequeno preso por uma fita marfim. Manto verde claro, simples e bem-feito, um pingente de jade branco no cinto, arco e aljava nas costas. O cavalo dele é castanho, com uma mancha branca na testa.
+- **Aparência:** 1,72 m, magro e ágil, rosto aberto e gentil, olhos castanhos, sorriso tímido. Cabelo preto até os ombros, com um coque pequeno preso por uma fita marfim. Manto verde claro, simples e bem-feito, um pingente de jade branco no cinto, arco e aljava nas costas, braçadeiras de couro escuro e um rolo de atadura limpa preso no cinto. O cavalo dele é castanho, com uma mancha branca na testa.
 - **No grupo:** o mais novo e o bom. Leva a culpa pelos outros: é honesto demais para mentir e leal demais para entregar.
 - **O que faz por André:** acalma-o pela bondade.
 - **Voz:** educada e sincera, sem malícia. As piadas passam por ele, e ele ri depois.
@@ -192,28 +192,7 @@ Avoid: beard, mustache, shouting face, golden armor, animal faces on the armor, 
 - Morre em 197, em Wancheng, depois de dar o próprio cavalo ao pai.
 
 ### Prompt de aparência
-```
-Anime illustration, clean sharp lineart, rich cel shading, defined shadows, soft golden morning light. Vertical 2:3 format.
-
-SUBJECT: a kind-looking Chinese teenage boy, 16 years old, the eldest son of a noble family in Luoyang, Han dynasty China, year 189. He stands in a stable yard beside his horse, seen from the knees up.
-
-FACE: open, honest and gentle. Soft but well-defined features, straight dark eyebrows, warm dark brown eyes that look straight at the viewer, a small sincere smile, slightly shy. Clean-shaven. Handsome in a simple way, like someone everybody trusts at first sight.
-
-HAIR: black, medium-long, half of it tied up in a neat small topknot with a plain ivory cloth band, the rest falling to his shoulders, a few strands loose on the forehead.
-
-BODY AND POSE: 1.72 meters tall, slim and athletic, with the relaxed posture of a rider. One hand rests on the neck of the horse, which leans its head against his shoulder. The other hand holds a rolled strip of clean white bandage cloth.
-
-CLOTHES: a well-made but discreet Han dynasty robe in soft sage green with a crossed collar and an ivory inner layer, sleeves tied back at the forearms for work, a brown leather belt, dark trousers and riding boots with a little mud. A hunting bow and a quiver of arrows on his back. No jewelry except a small piece of white jade hanging from the belt.
-
-HORSE: a full-sized chestnut horse with a white blaze on its face, taller than him at the head, calm and well cared for, with a simple leather bridle and a plain saddle pad.
-
-SETTING: the stable yard of an aristocratic house in autumn, packed earth, straw, wooden stalls. Behind him, a tall plastered wall, and over the top of the wall, the terracotta roof tiles and one white column of the Roman house next door.
-
-Avoid: beard, mustache, armor, sword, stirrups, red lanterns, luxurious gold robes, childish proportions, oversized eyes, Japanese clothes, text.
-```
-
-### Prompt novo, no estilo atual
-*Anexar a imagem oficial dele.*
+*O que gerou a imagem oficial. Anexar a imagem para manter o rosto.*
 ```
 The attached image shows the main character. Create a new portrait of the SAME boy: same open and gentle face, same straight dark eyebrows, same warm dark brown eyes, same black shoulder-length hair with a small topknot tied with an ivory cloth band, same soft sage green robe with an ivory inner layer, same white jade pendant, and the same chestnut horse with a white blaze.
 
