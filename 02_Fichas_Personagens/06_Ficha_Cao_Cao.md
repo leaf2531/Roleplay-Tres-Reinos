@@ -9,7 +9,8 @@
 - **Família:** o pai, Cao Song, nasceu Xiahou e foi adotado por um eunuco poderoso, Cao Teng. Cao Cao carrega a origem como uma mancha que todos conhecem e ninguém diz na frente dele.
 - **Filho mais velho:** Cao Ang, criado pela esposa principal, a senhora Ding.
 - **Onde mora:** a casa a oeste de Daqin Di.
-- **Aparência no romance:** estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
+- **Saúde:** as dores de cabeça graves são dos últimos anos, por volta dos 65, como no romance. Em 189 ele é saudável. *(O romance mostra uma dor passageira antes de Guandu, quando ele tem uns 45 anos: lê o insulto de Yuan Shao, salta da cama e a dor some.)*
+- **Aparência:** a definir pelas imagens do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
 
 ## II. O que cada um vê nele
 | Quem | O que vê |
@@ -22,6 +23,8 @@
 ## III. O que ele quer
 - **De Titus e Helena:** gosta deles de verdade e aprende tudo o que pode sobre Roma. Afeto e cálculo juntos, e nem ele sabe onde um termina.
 - **O que já viu em André:** um talento que o pai não sabe usar, e ele mesmo quando jovem: festas, encrencas e uma cabeça que ninguém leva a sério. Já o testava nos banquetes, e André nunca notou.
+
+- **O maior medo:** ser traído por quem ele deixou chegar perto. É a raiz da casa de Lü Boshe, e do silêncio que ele guarda diante de André.
 
 ## IV. Voz
 - Ri alto, conta histórias e, no meio, faz a pergunta que importa.
@@ -71,6 +74,7 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
 ## VIII. No Capítulo 1
 1. Uma semana comum de vizinho: risos, vinho e perguntas sobre Roma.
    - **Um lampejo do lobo:** uma frase gentil demais sobre alguém que o ofendeu. Só Ishtar nota. O leitor ri junto e estranha depois.
+   - **O teste:** no meio de uma piada, com vinho, pergunta a André o que ele faria com um amigo que o traiu. A resposta é do jogador, e volta na fogueira.
 2. Wang Yun lhe entrega a espada das sete joias. Ele tenta matar Dong Zhuo, falha e foge a cavalo.
 3. **Ishtar não sabia de nada,** e fica furiosa por não ter previsto. É a única vez em que ele a surpreendeu.
 4. Preso em Zhongmu, é reconhecido e solto pelo magistrado Chen Gong, que larga o cargo para segui-lo.
