@@ -1,10 +1,22 @@
 # ISHTAR SILVERSEAL
 ### Ficha de personagem — O Filho de Daqin
-*Em construção. Base registrada durante a ficha do André; as perguntas dela ainda vêm.*
+*Em construção. Estado de referência: outono de 189, 23 anos, antes do Capítulo 1. A ficha diz quem ela é no começo; os capítulos dizem quem ela vira, e os capítulos mandam.*
 
 ![Ishtar](Imagens/Ishtar.png)
 
-## Como Ishtar governa
+## I. Identidade
+- **Nome:** Ishtar Silverseal.
+- **Nascimento:** 166, na viagem da embaixada para a China. O nome é o da deusa da Mesopotâmia.
+- **Família:** filha de Titus Flavius Silverseal e de Helena; irmã mais velha de André. Descende de Alexandre pela mãe, com quem se parece.
+- **Aparência:** cabelo preto muito longo, em rabo de cavalo alto com fita roxa; olhos castanho-escuros; 1,74 m. Veste seda chinesa roxa com bordado de ouro. Tem 23 anos e aparenta 20.
+
+## II. Mente
+- **O que quer em 189:** mandar sem precisar de permissão. É a mais capaz da sala, e só lhe oferecem maridos.
+- **O maior medo:** perder André. É a única coisa que ela não consegue calcular.
+- **Com raiva:** fria e direta. Diz exatamente o que vai fazer, e faz. É o contrário do irmão, que sorri, se cala e explode.
+- **O defeito:** não acredita em quem é leal de graça. Para ela, todo mundo tem preço, e vai desconfiar justamente de quem morreria por ela.
+
+## III. Como governa
 Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são para o narrador: ninguém no mundo da história fala assim.
 
 | Maneira | O que ela pensa | O que ela faz |
