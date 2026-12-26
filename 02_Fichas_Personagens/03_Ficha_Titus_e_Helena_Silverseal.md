@@ -22,9 +22,15 @@
 - **A crueldade de André.** Ele teme. Ela responde que reis nunca foram gentis.
 - **André e Ishtar.** Ela sabe, e ele não. Quase conta, várias vezes, e desvia.
 
+**O sonho para os filhos**
+- **Ele** quer paz, netos e a volta para casa. Mas está ali a serviço do imperador de Roma, e aceita casar os filhos com chineses se for o preço do dever.
+- **Ela** quer um trono e o nome de Alexandre de volta. Não gosta nem de pensar em casamento com chineses, e trata mal qualquer pretendente.
+
 ## II. Titus
 - **Em casa:** brincalhão, o mais bobo da mesa. O humor escandaloso do André vem dele. Quem só conhece o general não acredita.
 - **Com o André:** mestre e melhor amigo.
+- **Como fala:** soldado que virou avô cedo demais. Frases curtas, palavrão em latim, piada ruim repetida. Quando fica sério, todos param.
+- **Como luta, aos 63 anos:** escudo, passo curto, nada sobrando. Gasta metade do esforço dos jovens e mata o dobro. André vê nele o que ainda não sabe fazer.
 - **O peso que esconde:** o saque de Selêucia, em 165. A cidade abriu os portões aos romanos e foi destruída mesmo assim. Ele estava lá. Nunca contou ao filho.
 - **O que teme:** viu a crueldade do André, se reconhece nela e se culpa em silêncio. Contou a Helena, nunca ao filho.
 - **Os defeitos:**
@@ -39,6 +45,7 @@
   - O dinheiro da família socorre nobres falidos. Ela nunca cobra, só lembra.
   - A imperatriz He a vê como irmã. A morte de He Zhao não mudou isso, porque a imperatriz não era próxima do parente.
 - **Os filhos:** apoiou o romance de André e Ishtar, em 189, com os dois já adultos. Em Alexandria, os Ptolomeus casavam entre irmãos. Para Helena, é coisa de sangue real, e ninguém ali está à altura dos dois.
+- **Quem a preocupa:** André, porque sente demais. Acha que Ishtar sobrevive a qualquer coisa, e que o filho pode quebrar.
 - **O defeito:** acredita que os filhos estão acima de tudo e de todos. Ensinou a grandeza e esqueceu de ensinar o limite. Fora isso, quem a conhece não consegue apontar um erro nela, e ninguém percebe que este é um.
 - **O sangue:** descende de Alexandre, o Grande, que morreu aos 62 anos com rosto de jovem.
 - **O segredo:** reparou que Ishtar não envelhece. Vê nisso a prova de que a filha foi escolhida para a grandeza, como Alexandre, como Cleópatra e outras mulheres quase lendárias. Se viver para notar o mesmo em André, vai pensar o mesmo dele.
