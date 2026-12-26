@@ -31,7 +31,7 @@ Cerca de 200 pessoas.
 
 ## 4. O dinheiro
 - Titus já era rico como general, e Helena tem a própria fortuna.
-- **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan, junto com presentes para o imperador.
+- **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan a cada seis meses, **50 mil áureos por vez** (uns 360 kg), junto com presentes para o imperador. As contas estão em `Economia e Logistica.md`, parte 13.
 - As terras que o imperador deu a Titus.
 - **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano, com **480 soldados** (uma coorte) para proteger o ouro e os presentes. Ele também confere se está tudo bem na embaixada. **Ishtar passa a recebê-lo e a entregar o ouro.**
   - **O que ele vê:** uma casa em obras. "Um incêndio na cozinha."

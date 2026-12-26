@@ -149,11 +149,12 @@ Fascínio e moda. Vidro romano em Luoyang, seda em Roma. Quem é rico quer parec
 | 192 | Morrem Dong Zhuo e Cômodo; começa a guerra civil romana |
 
 ## 5. Distâncias
-- De Dunhuang a Luoyang: cerca de 1.750 km.
-- Mensageiro em revezamento: uns 18 dias. Exército: pouco mais de dois meses. São estimativas, a conferir no documento de logística.
+- De Dunhuang a Luoyang: 1.700 km em linha reta, uns 2.200 km de estrada. Mensageiro em revezamento: 18 dias.
+- De Loulan a Luoyang: uns 2.700 km de estrada. Mensageiro: 23 dias. Exército romano em marcha forçada: **três meses** (decisão do jogador).
+- As outras distâncias estão em `Economia e Logistica.md`, parte 7.
 
 ## 6. O que a queda de 189 significa para o mundo
-Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. Yamatai, os reinos siberianos e os nômades perdem o centro que os mantinha juntos. Roma, a dois meses de marcha, vê o rival se partir.
+Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. Yamatai, os reinos siberianos e os nômades perdem o centro que os mantinha juntos. Roma, a três meses de marcha, vê o rival se partir.
 
 ## 7. Em aberto
 1. Aprovar ou mudar o que ainda está marcado como **[PROPOSTA]**.

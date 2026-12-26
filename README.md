@@ -4,9 +4,9 @@ Roleplay literário baseado no *Romance dos Três Reinos*. Começa em Luoyang, n
 
 | Pasta | Conteúdo |
 |---|---|
-| `Universo e Sistemas` | Documento base, o mundo em 189, a embaixada, a villa e a noite da queda |
+| `Universo e Sistemas` | Documento base, o mundo em 189, a embaixada, a villa, a noite da queda e a economia |
 | `02_Fichas_Personagens` | Fichas, prompts e imagens dos personagens |
-| `01_Capitulos` | Plano e capítulos da crônica |
+| `01_Capitulos` | Plano, registros e capítulos da crônica |
 
 ## Como o trabalho se divide
 - **Este repositório é a fonte.** As fichas e os documentos são construídos num chat, o Laboratório RTK. Os capítulos são escritos em outro.
@@ -21,9 +21,10 @@ Ler, nesta ordem:
 4. `Universo e Sistemas/A embaixada romana - Daqin Di.md` e `A villa de Daqin Di.md`, com a planta
 5. As fichas, todas: André, Ishtar, Titus e Helena, os amigos, Dong Zhuo e Li Ru, Cao Cao, Chen Gong, a gente da embaixada e Lu Bu
 6. `Universo e Sistemas/O mundo em 189.md`
+7. `Universo e Sistemas/Economia e Logistica.md` e `01_Capitulos/Registro 0 - Estado inicial.md`
 
 ## Antes dos outros capítulos
-Ler o documento base, as fichas dos personagens da cena e o registro do capítulo anterior.
+Ler o documento base, as fichas dos personagens da cena, o registro do capítulo anterior e as tabelas de `Economia e Logistica.md` que a cena usar.
 
 ## Regras fixas
 - Vale o protocolo geral de narração do jogador. André em primeira pessoa; terceira pessoa só nas cenas sem ele.

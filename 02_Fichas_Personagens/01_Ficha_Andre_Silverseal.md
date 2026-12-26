@@ -159,6 +159,7 @@ Pela história, Zhang Liao só chega à capital perto de 189. Na nossa versão, 
 
 ### O que leva na fuga
 - A espada do pai.
+- **Nem uma moeda** (decisão do jogador). Para comer, depende de Cao Cao ou do que tomar.
 - **Quatro códices romanos encadernados.** Ele não terminou de ler nenhum.
 
 | Códice | Conteúdo |

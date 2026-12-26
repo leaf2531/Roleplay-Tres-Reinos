@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 19. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 20. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -54,7 +54,7 @@ Simulação completa, calculada por dentro e escondida na narrativa. O registro 
 - quem sabe o quê
 - mudanças em relação ao romance
 
-As tabelas de consumo, preço e marcha ganham um documento próprio, com fontes conferidas, antes do primeiro comando de André.
+As tabelas de moeda, preço, consumo, marcha, moral, fome e feridas estão em `Economia e Logistica.md`, com as fontes. O estado de partida está em `01_Capitulos/Registro 0 - Estado inicial.md`.
 
 ### 2.4 Violência, atrocidade e reputação
 - A violência é gráfica quando a cena pede, como nas outras crônicas.
@@ -207,7 +207,7 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 ### 5.4 [EM ABERTO]
 - **A origem (decidida):** o sangue de Alexandre, o Grande, que não envelhecia e é antepassado de Helena. Vem pela mãe, não pelos Silverseal.
 - **A causa.** Por que Alexandre era assim ninguém sabe. Sugestão: nunca explicar.
-- **A cura.** Sugestão: ele não se regenera. Cicatriz fica, doença mata, flecha mata. Só o tempo não o toca.
+- **A cura (decidida):** ele não se regenera e cura no mesmo prazo de qualquer homem. Cicatriz fica, doença mata, flecha mata. Só o tempo não o toca.
 
 ### 5.5 Katarina Silverseal
 - Primeira filha de André e **a única dos filhos que herda o não envelhecer**. Os outros envelhecem e morrem.
@@ -240,7 +240,7 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 
 ## 7. Roma
 O mundo inteiro está em `O mundo em 189.md`. O que importa para a história de André:
-- **Roma está a dois meses de marcha de Luoyang**, com legiões em Loulan.
+- **Roma está a três meses de marcha forçada de Luoyang**, com legiões em Loulan.
 - **Por que não ataca em 189:** Dong Zhuo tem os reféns e escreve em nome deles. Um oficial romano entrega o ouro e confere se está tudo bem na embaixada; quem o recebe é Ishtar.
 - **Em 192** começa a guerra civil romana. Cômodo morre em 31 de dezembro, no mesmo ano que Dong Zhuo. Roma prefere acreditar nas mentiras.
 - **Sétimo Severo** vence a guerra civil em 197. É a primeira vez que Roma pode olhar para o leste sem medo do que tem atrás.
