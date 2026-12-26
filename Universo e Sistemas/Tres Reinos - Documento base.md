@@ -150,7 +150,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 | **Nascimento** | 171, em Luoyang, cinco anos depois da embaixada |
 | **Aparência** | O mesmo rosto dos outros universos; cabelo preto, olhos castanhos, alto, forte e rápido. De cabeça coberta e de longe, passa despercebido; o cabelo curto, a barba feita e os traços ocidentais o denunciam |
 | **Línguas** | Chinês de corte, latim e grego |
-| **Armas** | Foge só com a espada longa romana do pai (*spatha*). A lança, a arma em que Tong Yuan o treinou, ele consegue depois |
+| **Armas** | Lança, a pé e a cavalo, em que Tong Yuan o treinou, e espada. Na fuga, escapa só com a espada longa romana do pai (*spatha*); arranja outra lança depois |
 
 **Índole**
 - Encantador, educado, divertido. Lê as pessoas e faz com que queiram ajudá-lo.

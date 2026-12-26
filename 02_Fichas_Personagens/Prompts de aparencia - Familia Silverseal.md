@@ -73,29 +73,29 @@ Avoid: beard, mustache, stubble, long hair, topknot, helmet on the head, bare ar
 ```
 
 ### André de armadura chinesa, a cavalo
-*Para 190 em diante, com 19 anos. Anexar a imagem oficial dele.*
+*Em 189, com 18 anos. Anexar a imagem oficial dele.*
 ```
-The attached image shows the main character. Create a new illustration of the SAME man: same face, same thick eyebrows, same dark brown eyes, same short messy hair, very dark, almost black, same light skin and European features, same art style. Now he fights as a Chinese cavalry commander, mounted on a warhorse, with a long spear.
+The attached image shows the main character. Create a new illustration of the SAME man: same face, same thick eyebrows, same dark brown eyes, same short messy hair, very dark, almost black, same light skin and European features, same art style. Now he wears Chinese armor and rides a warhorse, with the long spear he has trained with for years.
 
-Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, stormy grey sky with a low orange sunset behind him, dust in the air. Vertical 2:3 format. ONE main figure on ONE horse, filling most of the picture.
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, late autumn afternoon, low golden sun behind him, dust in the air. Vertical 2:3 format. ONE main figure on ONE horse, filling most of the picture.
 
-SUBJECT: a young Roman nobleman, 19 years old, 1.85 meters tall, broad shoulders, clean-shaven, in northern China, Han dynasty, year 190. The same crooked half smile, but colder: this time the eyes are not smiling.
+SUBJECT: a young Roman nobleman, 18 years old, 1.85 meters tall, broad shoulders, clean-shaven, outside Luoyang, Han dynasty China, year 189. The same crooked, confident half smile, enjoying himself, a born rider.
 
-ARMOR, Han dynasty Chinese style, black and dark crimson, used, scratched and dusty:
+ARMOR, Han dynasty Chinese style, black and dark crimson, expensive, well cared for, with a few honest scratches:
 - Torso: a long lamellar coat of small rectangular blackened iron plates laced with dark crimson silk cord, split at the sides for riding and covering the thighs.
 - Two round polished iron plates on the chest, joined by leather straps.
 - Shoulders and upper arms: layered lamellar guards in the same black iron, with dark leather borders.
 - Neck: a high protective iron collar, open at the front, over a midnight blue silk scarf.
 - Forearms: black leather bracers with small iron plates. Midnight blue silk sleeves with silver cloud embroidery show underneath.
 - Waist: a wide dark leather belt with a bronze buckle in the shape of a tiger's head.
-- A torn crimson cloak flying behind him.
-- At his left hip, the only Roman thing he still has: a long straight Roman cavalry sword in a worn brown leather scabbard.
+- A crimson cloak flying behind him.
+- At his left hip, a long straight Roman cavalry sword in a brown leather scabbard.
 
 WEAPON: a Chinese cavalry spear 3.2 meters long, dark wooden shaft, a long leaf-shaped steel blade with a red horsehair tassel below it. He holds it in his right hand, the point low and forward, ready to charge. His left hand holds the reins.
 
 HORSE: a powerful full-sized dappled grey warhorse with a black mane, 1.55 meters tall at the shoulder, correct proportions to the rider, front leg raised, breath steaming, a leather bridle with small bronze plates, dark red tassels on the chest strap and a simple Han saddle. His legs hang free, because stirrups do not exist yet.
 
-SETTING: a muddy battlefield plain in late autumn, broken carts and torn banners. Behind him, out of focus, a line of Chinese cavalry with spears waits for his signal, each man slightly smaller than him.
+SETTING: a wide cavalry training field of dry grass outside the city, straw targets on wooden posts, one of them split in half behind him. In the background, out of focus, a group of Chinese frontier riders watches him, each man slightly smaller than him, and far away, the great walls and gate towers of Luoyang.
 
 Avoid: beard, mustache, long hair, topknot, East Asian features, helmet, stirrups, tiny horse, red horse, white horse, samurai armor, medieval European plate armor, dragon-shaped fantasy armor, giant shoulder pads, wings, glowing weapon, corpses, gore, readable text.
 ```

@@ -29,7 +29,7 @@
 ## III. Como luta
 - **Em duelo:** coreografado e épico. Lê o adversário e conduz a troca de golpes.
 - **Em batalha:** extremamente violento e brutal.
-- **Armas:** a *spatha* do pai, a pé, é tudo o que ele tem na fuga. A lança, a cavalo, vem depois, durante a história.
+- **Armas:** a lança, em que Tong Yuan o treinou, a pé e a cavalo, e a espada. Monta e luta com lança desde muito antes de 189, e tem armadura romana e armadura chinesa. **Na noite da fuga,** escapa só com a *spatha* do pai; o resto fica para trás, e ele arranja outra lança depois.
 - **Quem ele já matou antes da fuga:** um homem, em 189, o pretendente de Ishtar, num duelo aceito pelos costumes (VII).
 - **A fuga é outra coisa:** a primeira vez que mata sem regra, sem plateia e mais de um. Descobre no meio do horror que é muito bom nisso, e que gostou.
 - **Diante de Lu Bu, em 189:** igual em técnica, inferior em força, fôlego e guerra vivida.
