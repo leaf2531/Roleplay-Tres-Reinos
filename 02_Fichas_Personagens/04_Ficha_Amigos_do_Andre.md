@@ -84,7 +84,7 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 
 ### Arma e hábitos
 - **Arma:** *ji*, a alabarda chinesa. Na noite da queda, enfrenta com ela a espada de Titus nas mãos de André.
-- **O cavalo:** cuida dele sozinho e não deixa ninguém tocar. É com o cavalo que conversa.
+- **O cavalo:** cuida dele sozinho e não deixa ninguém tocar, menos Cao Ang. É com o cavalo que conversa.
 - **Os soldados:** come com eles e sabe o nome dos mil. É por isso que não os abandona.
 - **A família:** manda dinheiro para o norte. Escreve pouco e manda muito.
 - **O jogo:** perde para Guo Jia toda semana, e volta.
@@ -118,7 +118,27 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 ### O pai
 - Admira Cao Cao e não quer ver o que ele tem de pior. É o contrário de Ishtar, que nunca confiou nele.
 
+### A outra casa
+- Perdeu a mãe cedo. Em Daqin Di, do outro lado do muro, ele se sentia filho, e Helena sempre pôs um lugar para ele à mesa.
+- A queda de Titus e Helena também é um luto dele.
+
+### Talentos
+- **Cavalos:** monta melhor que todos os amigos. É o único que Zhang Liao deixa tocar no cavalo dele.
+- **Arco.**
+- **Cuidar de gente ferida:** costura André depois das brigas.
+
+### O defeito
+- Coloca-se sempre em último e acredita no que lhe dizem, principalmente quando é o pai quem diz. Parece virtude, e é o que torna perigoso amá-lo.
+
+### Na noite da queda
+- Está escondido com a família na casa ao lado, porque Cao Cao fugiu dias antes. Ouve tudo do outro lado do muro e não pode ajudar: revelaria a mãe de criação e os irmãos.
+- O menino que leva a culpa pelos outros fica com uma de verdade.
+
+### O fim (decidido pelo jogador)
+- Morre no castelo de Wan, em 197, aos 24 anos, dando o próprio cavalo ao pai.
+- **Para o narrador:** tudo nele aponta para esse gesto: o cavalo, a fé no pai, o hábito de ficar por último. Mostrar sem nunca anunciar.
+
 ### O que as fontes contam
 - Filho mais velho de Cao Cao com a concubina Liu, que morreu cedo. Foi criado pela esposa principal, a senhora Ding, como filho dela.
 - Quase nada se sabe da juventude dele. Ao virar adulto, foi indicado para o serviço público pela virtude de filho.
-- Morre em 197, em Wancheng, depois de dar o próprio cavalo ao pai. *(Referência. O destino aqui fica para a narrativa.)*
+- Morre em 197, em Wancheng, depois de dar o próprio cavalo ao pai.
