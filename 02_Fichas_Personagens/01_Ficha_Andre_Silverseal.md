@@ -85,5 +85,18 @@ Titus era o mestre e o melhor amigo dele. Conversavam de igual para igual, com h
 
 ### O que leva na fuga
 - A espada do pai.
-- **Quatro códices romanos encadernados.** Cada um trata de um assunto. Ele não terminou de ler nenhum.
-- **A filosofia dele sobre o conhecimento:** a detalhar.
+- **Quatro códices romanos encadernados.** Ele não terminou de ler nenhum.
+
+| Códice | Conteúdo |
+|---|---|
+| **Primeiro**, o mais completo | Teoria militar e batalhas do passado: generais romanos, Alexandre, a Guerra do Peloponeso, Termópilas |
+| **Segundo** | Economia e gerenciamento de cidades |
+| **Terceiro** | As legiões: organização, fortificações e métodos de construção |
+| **Quarto** | A sociedade romana |
+
+### A filosofia sobre o conhecimento
+Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois de pôr aquilo em prática. Por isso os quatro estão pela metade: falta-lhe guerra, cidade e exército para poder virar a página.
+
+## VIII. Voz e trato
+- **Humor:** escandaloso. Piada suja, risada alta, cantoria. Quando ele fica quieto e sorri, a cólera está chegando.
+- **Com quem está abaixo dele:** próximo. Sabe o nome dos servos, dos soldados e dos filhos deles. Eles o amam, e por isso perdoam demais.
