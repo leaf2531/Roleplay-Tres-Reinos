@@ -31,7 +31,7 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 ## IV. Diao Chan
 - **Amiga de Ishtar desde a infância.** É a filha de criação de Wang Yun, e Ishtar cresceu frequentando aquela casa.
 - **Idade:** 21 anos em 189, dois a menos que Ishtar. No plano contra Dong Zhuo, em 192, tem 24.
-- **O que ela é para Ishtar:** uma amiga útil. Ishtar gosta da companhia dela e nunca deixou de saber para que ela serve: a beleza, a casa de Wang Yun, a lealdade.
+- **O que ela é para Ishtar:** uma amiga útil. Diao Chan acha que as duas são como irmãs. Ishtar gosta da companhia dela e nunca deixou de saber para que ela serve: a beleza, a casa de Wang Yun, a lealdade.
 - **O que Ishtar não enxerga:** Diao Chan foi a única menina da corte que ficou do lado dela, e ficou de graça. É o defeito de Ishtar em pessoa.
 - **O peso disso:** o plano que derruba Dong Zhuo passa por ela. Para Ishtar, em 189, usá-la não seria traição, e sim a razão de tê-la por perto.
 - Como a amizade sobrevive a isso, ou não, a narrativa decide.

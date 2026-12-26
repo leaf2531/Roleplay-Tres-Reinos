@@ -1,6 +1,6 @@
 # SUN JIAN (Wentai)
 ### Ficha curta — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
+*Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
 
 ## I. Identidade
 - **Idade:** 38 anos em 189. Nas fontes, seria uns quatro anos mais novo; mudou para ter uma filha de 20.
@@ -25,4 +25,5 @@
 ## III. No domingo
 - Vem oferecer a filha mais velha a André. **O que quer:** o ouro romano. Tem exército e falta dinheiro para alimentá-lo.
 - É o mais honesto dos quatro pais: diz isso a Titus na cara.
+- **Com André:** fala dele com Titus como se ele não estivesse na sala. André o desafia, ali mesmo. Sun Jian vê que o rapaz tem culhões e aceita.
 - *O que o romance conta depois de 189 é referência. O destino aqui fica para a narrativa.*
