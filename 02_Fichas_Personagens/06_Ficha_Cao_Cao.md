@@ -2,18 +2,70 @@
 ### Ficha de personagem — O Filho de Daqin
 *Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
-## I. O que já está decidido
-- **Idade:** 34 anos em 189 (nascido em 155). Pai de Cao Ang.
-- **Para Titus e Helena:** um amigo. Mora na casa a oeste de Daqin Di.
-- **Para André:** um tio divertido, em quem mal reparava. Só o vê de verdade na estrada, depois da fuga.
-- **Para Ishtar:** alguém em quem ela nunca confiou, porque calcula demais.
-- **Para Cao Ang:** um pai admirado, cujo lado pior ele não quer ver.
-- **No Capítulo 1:** tenta matar Dong Zhuo, falha e foge, dias antes da queda.
-- **A culpa:** é indireta. Ele a percebe na fogueira, ouvindo André, e não conta.
+> **Regra do jogador:** Cao Cao deve ser idêntico ao do romance. Quando houver dúvida entre uma ideia nova e o romance, vale o romance.
 
-## II. O que as fontes contam
-- Jovem esperto e pouco sério, que gostava de caça e música. Enganou um tio fingindo um ataque, para que o pai deixasse de acreditar nas queixas.
-- Amigo de infância de Yuan Shao. Uma anedota conta que os dois roubaram uma noiva por diversão.
-- Xu Shao, avaliador de talentos, disse que ele serviria bem em tempo de paz e seria um herói sem escrúpulos no caos. Ele riu e foi embora.
-- As fontes o descrevem baixo e pouco imponente.
-- No romance, vai matar Dong Zhuo, é surpreendido e finge que a lâmina era um presente. Na história, muda de nome, foge por estradas menores e chega a ser preso e solto em Zhongmu.
+## I. Identidade
+- **Idade:** 34 anos em 189, nascido em 155. Nome de infância: A-man.
+- **Família:** o pai, Cao Song, nasceu Xiahou e foi adotado por um eunuco poderoso, Cao Teng. Cao Cao carrega a origem como uma mancha que todos conhecem e ninguém diz na frente dele.
+- **Filho mais velho:** Cao Ang, criado pela esposa principal, a senhora Ding.
+- **Onde mora:** a casa a oeste de Daqin Di.
+- **Aparência no romance:** estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
+
+## II. O que cada um vê nele
+| Quem | O que vê |
+|---|---|
+| **Titus e Helena** | Um amigo |
+| **André** | Um tio divertido, em quem mal reparava |
+| **Ishtar** | Alguém que calcula demais, como ela. Nunca confiou nele |
+| **Cao Ang** | Um pai admirado, cujo pior lado ele não quer ver |
+
+## III. O que ele quer
+- **De Titus e Helena:** gosta deles de verdade e aprende tudo o que pode sobre Roma. Afeto e cálculo juntos, e nem ele sabe onde um termina.
+- **O que já viu em André:** um talento que o pai não sabe usar, e ele mesmo quando jovem: festas, encrencas e uma cabeça que ninguém leva a sério. Já o testava nos banquetes, e André nunca notou.
+
+## IV. Voz
+- Ri alto, conta histórias e, no meio, faz a pergunta que importa.
+- Impaciente com reunião e com choro. Diz em uma frase o que os outros discutem a noite inteira.
+- Testa as pessoas fingindo que era brincadeira. Provoca, assusta, observa a reação e ri: "Era só um teste."
+- Fala de coisas terríveis com calma e educação.
+
+## V. O homem, em doze traços do romance
+Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrador saber como ele reagiria.
+
+| Traço | De onde vem |
+|---|---|
+| **Ri na hora errada** | Os ministros choram pela dinastia num banquete de Wang Yun. Ele bate palmas e ri: chorar até o amanhecer vai matar Dong Zhuo? |
+| **Improvisa na beira da morte** | Dong Zhuo vê a lâmina no espelho. Cao Cao se ajoelha e a oferece como presente, pede para testar um cavalo e foge a galope |
+| **Desconfia primeiro, pensa depois** | Ouve facas sendo afiadas na casa de Lü Boshe e mata a família inteira. Afiavam as facas para um porco |
+| **Não volta atrás** | Mata também o velho Lü Boshe, para que não o denuncie, e diz que prefere trair o mundo a ser traído por ele |
+| **Aplica a lei a todos** | Jovem oficial em Luoyang, pendura bastões nos portões e castiga até o parente de um eunuco poderoso |
+| **Aplica a lei a si mesmo, com esperteza** | O cavalo dele pisa num trigal, crime que ele mesmo punia com a morte. Corta o próprio cabelo no lugar da cabeça |
+| **Pede a vida de alguém com gentileza** | Falta comida, e ele pede "emprestada" a cabeça do oficial dos grãos para acalmar a tropa. Promete cuidar da família, e cuida |
+| **Ama o talento acima de tudo** | Perdoa inimigos, acolhe rivais, contrata quem o insultou. Pouco lhe importa o caráter do homem, desde que seja capaz |
+| **Chora de verdade** | Chora por Chen Gong a caminho da execução, pelo guarda Dian Wei e, anos depois, por Guo Jia. E a execução acontece assim mesmo |
+| **A luxúria o cega** | Em Wancheng, instala no acampamento a viúva do tio de um general recém-rendido. Custa-lhe o filho mais velho |
+| **Ri na derrota** | Fugindo de Chibi, ri três vezes da falta de imaginação do inimigo. Três vezes, a emboscada aparece |
+| **É poeta** | Escreve versos diretos e pessoais, no meio das campanhas |
+
+## VI. À mesa e em casa
+- Informal: recebe visita sem o chapéu de cerimônia e fala com quem estiver por perto.
+- Quando ri de verdade, encosta a cabeça na mesa e suja a roupa de comida.
+- Vive cercado de música.
+- Gosta de caça desde menino.
+
+## VII. A juventude
+- Fingiu um ataque diante do tio que o denunciava, para que o pai nunca mais acreditasse no homem. Funcionou.
+- Com Yuan Shao, amigo de infância, invadiu uma festa de casamento e roubou a noiva por diversão. Na fuga, Yuan Shao ficou preso num espinheiro, e Cao Cao gritou "ladrão!" para obrigá-lo a saltar.
+- Um avaliador de talentos disse que ele governaria bem na paz e desordenaria o mundo no caos. Ficou encantado.
+
+## VIII. No Capítulo 1
+1. Uma semana comum de vizinho: risos, vinho e perguntas sobre Roma.
+2. Wang Yun lhe entrega a espada das sete joias. Ele tenta matar Dong Zhuo, falha e foge a cavalo.
+3. **Ishtar não sabia de nada,** e fica furiosa por não ter previsto. É a única vez em que ele a surpreendeu.
+4. Preso em Zhongmu, é reconhecido e solto pelo magistrado Chen Gong, que larga o cargo para segui-lo.
+5. Encontra André na estrada. Na fogueira, entende que a própria fuga ajudou a condenar Titus e Helena, e não conta.
+
+## IX. Regras para o narrador
+- Ele nunca é só vilão nem só herói. O choro e a crueldade são verdadeiros, e às vezes acontecem na mesma cena.
+- O leitor precisa gostar dele. É divertido, rápido e generoso, e é por isso que assusta.
+- André não percebe os testes. O leitor atento percebe.
