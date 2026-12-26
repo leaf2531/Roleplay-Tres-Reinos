@@ -52,7 +52,7 @@ Cerca de 200 pessoas.
 O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita que a imunidade ainda vale. Helena discorda, e está certa.
 
 ## 9. O último dia
-- O Capítulo 1 começa **no domingo de manhã**, o *dies Solis* dos romanos. A invasão é na noite do mesmo dia.
+- A invasão é na noite de um domingo, o *dies Solis* dos romanos. A história começa alguns dias antes (ver `01_Capitulos/Plano do Capitulo 1.md`).
 - **À noite,** famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
 - **De quem foi a ideia** de receber todas no mesmo dia fica para a narrativa.
 - **Ishtar** recebe cada uma com perfeição e acha o defeito de todas.
