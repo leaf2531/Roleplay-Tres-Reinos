@@ -68,6 +68,10 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
 - **Idade das pretendentes:** todas têm 18 anos ou mais.
 - **[PROPOSTA]** A tentativa de Cao Cao contra Dong Zhuo e a fuga dele acontecem nos últimos dias dessa semana.
 
+### Sun Jiang
+![Sun Jiang](../02_Fichas_Personagens/Imagens/Sun%20Jiang.png)
+*Sun Jiang em 189, com 20 anos. Atrás dela, o pai, Sun Jian.*
+
 ### Prompt de aparência: Sun Jiang
 *Não precisa de imagem anexada.*
 ```
