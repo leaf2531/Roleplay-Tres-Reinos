@@ -27,3 +27,16 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 | **A regente** | "Não preciso tocar melhor que eles. Preciso que toquem juntos." | Junta especialistas, resolve brigas entre eles e tira o melhor de cada um |
 
 **A contradição:** tudo isso existe para que as pessoas governem a si mesmas, e ela não acredita que bárbaros sejam capazes disso. Para Ishtar, os chineses são bárbaros. Então cultiva, serve, desenha e rege, e conclui sempre que quem governa precisa ser ela.
+
+## IV. Diao Chan
+- **Amiga de Ishtar desde a infância.** É a filha de criação de Wang Yun, e Ishtar cresceu frequentando aquela casa.
+- **[PROPOSTA] Idade:** 21 anos em 189, dois a menos que Ishtar. No plano contra Dong Zhuo, em 192, tem 24.
+- **O peso disso:** o plano que derruba Dong Zhuo passa por ela. Ishtar não usa uma peça qualquer: usa a melhor amiga.
+- Como a amizade sobrevive a isso, ou não, a narrativa decide.
+
+## V. Passado e habilidades [PROPOSTA]
+*Escolhas do Claude, à espera da confirmação do jogador.*
+- **A mesa de areia.** Aos 12 anos, venceu o pai. Titus riu, elogiou e disse que era uma pena ela não ser um rapaz. Ela nunca esqueceu a frase.
+- **Em que é muito boa:** ler e mover pessoas, dinheiro e contas, estratégia de guerra. Nunca comandou um soldado, mas vence generais na mesa de areia.
+- **Luta:** sabe se defender e esconde isso. Um punhal na manga e as lições do pai. O valor está em ninguém esperar.
+- **A rede na corte:** criados que ouvem tudo, as esposas dos nobres, amigas de Helena, e Wang Yun, que a conhece desde menina por causa de Diao Chan.
