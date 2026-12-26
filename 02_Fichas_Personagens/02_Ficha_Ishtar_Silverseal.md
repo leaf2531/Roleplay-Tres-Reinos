@@ -62,6 +62,17 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 - **De onde vem:** perdê-lo é o maior medo dela, e a única coisa que ela não consegue calcular. Então vigia.
 - O romance começou em 189, com os dois adultos (ficha do André, VII).
 
+### O ciúme
+Desde que os dois são amantes, em 189, o que acontece com uma mulher que se envolve com André depende de quem ela é:
+
+| Quem é | O que Ishtar faz |
+|---|---|
+| **Uma serva** | Assusta. Usa a influência e o poder que tem na casa, e a serva entende |
+| **Uma plebeia qualquer** | Manda matar, em segredo, às vezes com requintes de crueldade |
+| **Uma nobre** | Faz o máximo para afastá-la com discrição, e dificilmente consegue |
+
+É o lado mais feio dela, e segue o preço que ela dá a cada pessoa. A mesma Ishtar que cuida dos seus como quem serve não conta como gente quem está fora da conta.
+
 ## X. A mãe
 - Cúmplices que competem um pouco. Helena ensinou, Ishtar passou à frente, e as duas sabem.
 - Helena apoia o romance dos dois.
@@ -70,7 +81,15 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 - **Que não envelhece.** Não faz ideia. Tem 23 anos, aparenta 20 e acha que puxou à mãe, que aos 45 aparenta 30 **[PROPOSTA]**.
 - **Que Helena já reparou,** vê nisso um sinal de grandeza e não lhe contou.
 
-## XII. A rede na corte
+## XII. Os homens poderosos
+- **Dong Zhuo:** um animal, e animais têm dono. Despreza o homem e já estuda como conduzi-lo.
+- **Cao Cao:** nunca confiou nele. Sente que ele calcula demais, porque ela faz igual. Os pais o tratam como amigo, e ela é a única da casa que o observa.
+
+## XIII. O limite
+- **O que ela nunca faria, em 189:** mentir para André sobre algo grave.
+- **[PROPOSTA] A brecha:** ela não considera mentira aquilo que ele não perguntou.
+
+## XIV. A rede na corte
 - Criados que ouvem tudo.
 - As esposas dos nobres, amigas de Helena.
 - **Wang Yun**, que a conhece desde menina por causa de Diao Chan.
