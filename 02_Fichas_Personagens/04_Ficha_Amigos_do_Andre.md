@@ -9,7 +9,7 @@
 - **O que faz:** oficialmente, nada. Recusa cargos, e todos os segredos da cidade passam por ele.
 - **Como vive:** de favor do André, que paga a comida, o vinho e o teto sem nunca fazer conta. Quem faz as contas é Ishtar, e ela sabe o quanto ele custa **[PROPOSTA]**.
 - **Saúde:** ainda é saudável.
-- **Aparência:** a definir pela imagem do jogador.
+- **Aparência:** bonito e magro, rosto anguloso, sobrancelhas grossas, olhos castanhos intensos, sem barba. Cabelo escuro preso num coque sob uma touca azul de letrado, sempre com fios soltos na testa. Manto azul de mangas largas, com bordas marrons e nuvens douradas, e quase sempre um rolo debaixo do braço.
 
 ### Voz
 - Direto e calmo. Pensa em listas e compara os dois lados ponto por ponto: "Você tem três motivos para ir e um para ficar. O um ganha."
@@ -37,3 +37,23 @@ Resumo dos *Registros dos Três Reinos* (Chen Shou) e das notas deles, para mant
 - Foi denunciado várias vezes por mau comportamento, por Chen Qun, e não se abalou.
 - Entendia as intenções de Cao Cao melhor que qualquer outro.
 - Adoeceu depois de uma campanha no norte, em 207, e morreu com menos de 40 anos. *(Referência. O destino aqui fica para a narrativa.)*
+
+### Prompt de aparência
+*Anexar a imagem de referência do jogador.*
+```
+Redraw the man in the attached image in a new art style. Change only the style. Keep the man exactly as he is: same face, same hair, same clothes, same pose, same gesture, same expression.
+
+FACE: he must be instantly recognizable. A handsome Chinese man, 19 years old, lean face, high cheekbones, sharp jaw, straight nose, thick dark eyebrows drawn together, intense brown eyes, mouth open as he speaks. Clean-shaven. Do not make him look like a child, and do not soften his features.
+
+HAIR: dark brown, almost black, tied up in a topknot under a blue cloth scholar's cap, with loose, messy strands falling over the forehead and temples.
+
+CLOTHES: a wide-sleeved scholar's robe in rich blue silk with a faint leaf pattern, broad dark brown borders with golden cloud scrolls on the collar and cuffs, a charcoal grey inner robe and a white collar underneath. Two rolled bamboo scrolls tied with a yellow-green ribbon under his left arm.
+
+POSE: seen from the waist up, right arm raised with the hand open, in the middle of an argument he is winning.
+
+NEW STYLE: anime illustration, clean sharp lineart, rich cel shading, defined shadows, bright expressive eyes, warm lamplight. Vertical 2:3 format, with the image extended upwards and downwards to fill it.
+
+SETTING: a wine house in Luoyang at night, year 189, dark wooden pillars, bronze oil lamps, softly out of focus.
+
+Avoid: realistic oil painting, photorealism, 3D render, a different face, beard, mustache, childish proportions, oversized eyes, Japanese clothes, armor, weapons, text.
+```
