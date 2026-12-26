@@ -1,6 +1,6 @@
 # DAQIN DI, A EMBAIXADA ROMANA EM LUOYANG
 ### O Filho de Daqin
-*Em construção. Estado de referência: outono de 189. **[PROPOSTA]** marca o que é ideia do Claude.*
+*Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
 ## 1. O lugar
 - **Nome:** Daqin Di, a residência de Daqin. É assim que a cidade a chama.
@@ -38,3 +38,21 @@ Cerca de 200 pessoas.
 ## 5. O anel de Alexandre
 - Está sempre com Helena. É a prova física da linhagem.
 - Ela pode dá-lo a Ishtar.
+
+## 6. A fama na cidade
+- Tudo ali vira assunto: os banhos quentes, os banquetes, os treinos da centúria, o luxo da família.
+- **Por dentro:** arquitetura diferente de tudo o que há na China e objetos de muitos povos, como peles e couros de animais exóticos, crânios, armas e pergaminhos.
+- A villa terá uma ficha só dela.
+
+## 7. Titus e Dong Zhuo
+- Lutaram em lados opostos em Dunhuang, em 163. Dong Zhuo era um jovem oficial na muralha.
+- Respeita Titus como a ninguém mais. É por isso que o quer a seu serviço, e é por isso que a recusa o enfurece tanto.
+
+## 8. Por que a família ficou
+O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita que a imunidade ainda vale. Helena discorda, e está certa.
+
+## 9. A última semana
+- O Capítulo 1 começa **uma semana antes da queda**. A invasão é num domingo à noite, o *dies Solis* dos romanos.
+- **No domingo**, famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
+- **Idade das pretendentes:** todas têm 18 anos ou mais. As filhas de Sun Jian ainda são crianças em 189, então quem ele oferece é uma irmã mais nova, já adulta **[PROPOSTA]**.
+- **[PROPOSTA]** A tentativa de Cao Cao contra Dong Zhuo e a fuga dele acontecem nos últimos dias dessa semana.

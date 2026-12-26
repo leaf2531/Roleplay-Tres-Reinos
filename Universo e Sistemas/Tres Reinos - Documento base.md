@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 17, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 18, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -84,7 +84,7 @@ Profundamente aristocrática. Educou os dois filhos para a alta sociedade: modos
 - Chega a Luoyang em 166, como garantia do tratado entre Roma e a China. Traz ouro, pedras preciosas, armas de qualidade, presentes exóticos e comidas dos lugares por onde passou.
 - É solo romano, com guarda própria. O imperador deu a Titus terras e riquezas e se tornou amigo dele.
 - Outra embaixada, chinesa, vive em Roma.
-- Detalhes na ficha da embaixada, ainda por fazer.
+- Detalhes em `A embaixada romana - Daqin Di.md`.
 
 ### 3.4 Quem conhecia os Silverseal
 Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos de vista. Muitos reconheceriam André pelo rosto.
@@ -288,9 +288,9 @@ Vale o protocolo geral de narração. Só para este universo:
 
 ## 10. Capítulo 1
 
-- **Direção do jogador:** a história começa num dia normal. André convive com o pai, a mãe, a irmã e os amigos. À noite, a tragédia.
-- **[PROPOSTA]** O dia é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. No meio do dia, chega a notícia de que Cao Cao tentou matá-lo e fugiu.
-- **[PROPOSTA]** A embaixada de 166 vira um prólogo curto ou uma história contada por Titus durante o dia.
+- **Direção do jogador:** a história começa uma semana antes da queda, com a vida normal. André convive com o pai, a mãe, a irmã e os amigos. No domingo há pedidos de casamento para ele, e à noite vem a tragédia (ver `A embaixada romana - Daqin Di.md`).
+- **[PROPOSTA]** A semana é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. Nos últimos dias, chega a notícia de que Cao Cao tentou matá-lo e fugiu.
+- **[PROPOSTA]** A embaixada de 166 vira um prólogo curto ou uma história contada por Titus durante a semana.
 - Depois vêm a estrada, a emboscada, a fogueira e o silêncio de Cao Cao. A casa de Lü Boshe abre o Capítulo 2.
 
 *Ordem dos fatos: incêndio do palácio → Dong Zhuo toma Luoyang → Cao Cao tenta matá-lo e foge → a noite da queda → André encontra Cao Cao.*
