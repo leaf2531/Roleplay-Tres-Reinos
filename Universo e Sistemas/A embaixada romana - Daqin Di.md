@@ -54,5 +54,10 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
 ## 9. A última semana
 - O Capítulo 1 começa **uma semana antes da queda**. A invasão é num domingo à noite, o *dies Solis* dos romanos.
 - **No domingo**, famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
+- **De quem foi a ideia** de receber todas no mesmo dia fica para a narrativa.
+- **Ishtar** recebe cada uma com perfeição e acha o defeito de todas.
+- **A pretendente que o leitor vai lembrar** é a que quer mesmo casar com André.
+- **Cai Yan (Wenji),** filha do erudito Cai Yong, poeta e musicista, é uma das candidatas (ideia do jogador). As fontes dão o nascimento por volta de 170 ou de 178; aqui vale a data mais antiga, e ela tem **19 anos**. O pai foi obrigado por Dong Zhuo a servi-lo.
+- As outras famílias trazem filhas inventadas, a definir.
 - **Idade das pretendentes:** todas têm 18 anos ou mais. As filhas de Sun Jian ainda são crianças em 189, então quem ele oferece é uma irmã mais nova, já adulta **[PROPOSTA]**.
 - **[PROPOSTA]** A tentativa de Cao Cao contra Dong Zhuo e a fuga dele acontecem nos últimos dias dessa semana.

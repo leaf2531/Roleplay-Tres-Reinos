@@ -26,6 +26,28 @@ STYLE: anime illustration, clean sharp lineart, rich cel shading, warm lamplight
 Avoid: several people, grid, panels, a different face, beard, mustache, stubble, brown hair, long hair, topknot, Asian features, t-shirt, modern clothes, fantasy armor, Japanese clothes, text.
 ```
 
+### André, versão para outro modelo
+*Funciona sozinho. Para o rosto ficar mais fiel, anexar a folha de rosto dele.*
+```
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, warm lamplight against a dark blue night. Vertical 2:3 format. ONE man only, a single illustration.
+
+SUBJECT: a young Roman nobleman born and raised in China, 18 years old, in Luoyang, year 189. European features, light warm skin. Seen from the knees up, turned slightly to one side, looking straight at the viewer.
+
+FACE, the top priority: handsome, masculine and lively, clearly a young adult and not a boy. Long oval face with a strong, well-defined jaw and a firm chin. Thick, dark, straight eyebrows, set low and close to the eyes, the left one slightly raised. Almond-shaped dark brown eyes with slightly heavy upper eyelids, confident and amused. Straight nose, medium width, with a slightly rounded tip. Medium lips, the lower one fuller. Completely clean-shaven, smooth skin.
+
+EXPRESSION: a crooked half smile, more on one side of the mouth, as if he had just won a bet and was about to propose another. Charming, vain, impossible to ignore, with something dangerous behind the good humor.
+
+HAIR: deep black, short, thick and slightly wavy, cut in the Roman style, a messy fringe falling over the forehead, ears and neck visible.
+
+BODY AND POSE: 1.85 meters tall, broad shoulders, strong and athletic, relaxed and sure of himself, the weight on one leg. His left hand rests on the pommel of a long straight Roman cavalry sword hanging at his hip in a dark leather scabbard. His right hand lifts a bronze wine cup, as if toasting the viewer.
+
+CLOTHES, three layers from three peoples: dark wool trousers and worn leather riding boots; over them, a Han dynasty nobleman's robe in midnight blue silk, crossed collar, wide sleeves, borders embroidered with fine silver clouds; on top, a sleeveless Roman tunic of deep crimson wool down to the knees, held by a wide worn leather belt with a silver buckle. The collar is a little loose, and the edge of an old scar from a tiger's claws shows on the upper chest.
+
+SETTING: the colonnaded courtyard of a Roman house at night, white stone columns, a round fountain, bronze oil lamps reflected on the wet stone floor. Above the wall, the straight grey tiled roofs of Han dynasty mansions and, far away, the dark silhouette of the imperial palace.
+
+Avoid: beard, mustache, stubble, brown hair, long hair, topknot, East Asian features, childish face, oversized eyes, soft or feminine jaw, bare chest, plate armor, laurel crown, red paper lanterns, Japanese clothes, modern clothes, several people, panels, text.
+```
+
 ## Ishtar
 *Segue a imagem padrão dela no Fairy Tail, que deve ir anexada. Cabelo preto, olhos castanhos, roupa chinesa e mais discreta.*
 ```
