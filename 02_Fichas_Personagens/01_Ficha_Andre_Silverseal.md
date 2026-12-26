@@ -16,12 +16,9 @@
 - 1,85 m, forte e rápido. Destaca-se em qualquer sala, e ainda olha para cima diante de Lu Bu.
 - **Roupa, em camadas:** calças por baixo, herança bretã da família; por cima, a roupa de um nobre chinês; e uma túnica romana sobre tudo. Os três povos dele, um em cima do outro.
 - **Armadura romana:** escamas de ferro prateado, ombros chineses, capa carmesim. ([imagem](Imagens/Andre%20-%20armadura%20romana.png); [a pé, com o elmo de oficial](Imagens/Andre%20-%20a%20pe%20com%20elmo.png))
-- **Armadura chinesa:** placas de ferro preto amarradas com seda carmesim, fivela de tigre. É a que usa a cavalo, com a lança. ([imagem](Imagens/Andre%20-%20armadura%20chinesa%20a%20cavalo.png))
-- **Cavalo:** cinza malhado, de crina preta. Nome a definir.
-- Tudo isso fica para trás na noite da fuga.
-- **Armadura chinesa:** placas de ferro preto com cordão carmesim, fivela de tigre, lança de cavalaria e um cavalo cinza **[PROPOSTA: o cavalo]**. Também é de antes da queda. ([imagem](Imagens/Andre%20-%20armadura%20chinesa.png))
 - **Armadura chinesa:** lamelar preta com cordões carmesim, dois discos de ferro no peito, fivela de tigre. É a que usa a cavalo, com a lança. ([imagem](Imagens/Andre%20-%20armadura%20chinesa.png))
 - **Cavalo:** Ignatius, cinza malhado, de crina preta.
+- Tudo isso fica para trás na noite da fuga.
 - **Presença:** quando ele entra, a sala fica mais alegre. Por isso assusta tanto o dia em que ela fica muda.
 
 | Cicatriz | Onde | De quem |
