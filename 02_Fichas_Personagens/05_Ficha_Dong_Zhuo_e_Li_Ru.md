@@ -2,7 +2,13 @@
 ### Os senhores de Luoyang — O Filho de Daqin
 *Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
 
+![Dong Zhuo e Li Ru](Imagens/Dong%20Zhuo%20e%20Li%20Ru.png)
+*Dong Zhuo, Li Ru e o imperador menino, em 189.*
+
 # PARTE 1. DONG ZHUO (Zhongying)
+
+![Dong Zhuo](Imagens/Dong%20Zhuo.png)
+*Dong Zhuo em 189, com 50 anos.*
 
 ## I. Identidade
 - **Idade:** 50 anos em 189 (as fontes dão o nascimento por volta de 139). De Lintao, na fronteira oeste.
@@ -10,7 +16,7 @@
 - **Corpo no romance:** muito gordo. Precisa deitar-se durante o dia e não consegue correr atrás de ninguém. Debaixo disso está um homem de força enorme, que jovem atirava com arco dos dois lados do cavalo.
 - **Roma:** esteve na muralha de Dunhuang em 163, jovem oficial, contra Titus. Respeita-o como a ninguém mais.
 - **A dívida:** em Dunhuang, frente a frente na muralha, Titus podia matá-lo e o deixou viver. Dong Zhuo deve a vida ao homem que vai destruir.
-- **Aparência [PROPOSTA]:** 1,82 m, enorme, rosto queimado de vento, olhos pequenos e brilhantes, barba preta e desgrenhada. Um manto imperial roubado, apertado demais, por cima da armadura gasta, e uma pele de lobo nos ombros.
+- **Aparência:** 1,82 m, enorme, rosto queimado de vento, olhos pequenos e brilhantes, barba preta e desgrenhada. Um manto imperial roubado, preto e dourado, uma pele de lobo nos ombros e botas sujas no chão do palácio.
 - **Voz:** alta e direta, de acampamento, entre a risada e a ameaça. Um soldado velho num palácio, que diz o que os outros só insinuam.
 
 ## II. Quem ele foi
@@ -46,9 +52,12 @@
 
 # PARTE 2. LI RU (Wenyou)
 
+![Li Ru](Imagens/Li%20Ru.png)
+*Li Ru em 189, com 40 anos.*
+
 ## I. Quem é em 189
 - **Idade:** 40 anos. Conselheiro de Dong Zhuo e genro dele.
-- **Aparência [PROPOSTA]:** 1,74 m, muito magro e pálido, rosto comprido, barba fina e bem penteada, sorriso educado. Veste seda branca, a cor do luto, sem uma dobra e sem uma mancha.
+- **Aparência:** 1,74 m, muito magro e pálido, rosto comprido, barba fina e bem penteada, sorriso educado. Veste seda branca, a cor do luto, sem uma dobra e sem uma mancha.
 - **O maior adversário de Ishtar no começo.** Ocupa o lugar que ela precisa tomar.
 - **Por que é leal:** Dong Zhuo foi o primeiro a escutá-lo. A corte ria do letrado sem família importante, e um general grosseiro perguntou o que ele achava.
 - **Lu Bu, para ele,** é uma arma cara, tratada com respeito e cuidado. Comprou o homem e sabe que ele pode ser comprado de novo.
