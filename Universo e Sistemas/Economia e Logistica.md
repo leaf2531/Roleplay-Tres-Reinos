@@ -1,7 +1,7 @@
 # ECONOMIA, GUERRA E LOGÍSTICA
 ### O Filho de Daqin — as contas do mundo
 
-*Versão 1. Este documento guarda as tabelas. A skill de economia e registro diz como usá-las. A conta é feita por dentro e nunca aparece na prosa.*
+*Versão 2. Este documento guarda as tabelas. A skill de economia e registro diz como usá-las. A conta é feita por dentro e nunca aparece na prosa.*
 
 **Como ler cada número:**
 - **[FONTE]**: conferido na pesquisa, com o link na parte 14.
@@ -36,21 +36,38 @@ O registro mantém **três saldos separados,** e nunca os soma num só. Grão, s
 
 | Moeda | O que é | Quando vale |
 |---|---|---|
-| **1. *Wuzhu* boa** | A moeda antiga dos Han | Em toda parte até 190. Depois, só onde Dong Zhuo não manda, e cada vez mais escondida debaixo do chão |
-| **2. Áureo e denário** | O dinheiro de Roma | Vale o peso em qualquer lugar e o dobro entre nobres |
+| **1. *Wuzhu* boa** | A moeda antiga dos Han | Forte até 190. Depois compra menos a cada ano, e quem tem esconde debaixo do chão |
+| **2. Áureo e denário** | O dinheiro de Roma | **Sempre forte [JOGADOR].** Compra o mesmo em 189 e em 192, e o dobro entre nobres |
 | **3. Moeda pequena** | O bronze fino de Dong Zhuo | De 190 em diante, em Luoyang e Chang'an. Quase ninguém a quer |
 
-### 2.1 O ouro romano
-| | Em moeda boa | Origem |
-|---|---|---|
-| Áureo, 7,2 g, no mercado | **330** | [CONTA] um *jin* de ouro por 10 mil moedas |
-| Áureo, entre nobres e grandes mercadores | **660** | [JOGADOR] o dobro, pela raridade |
-| Denário, no mercado | 13 | [CONTA] 25 por áureo |
-| Áureo derretido | 330 para todos | [JOGADOR] perde a raridade |
+### 2.1 O ouro romano, que não cai [JOGADOR]
+Depois de 190, a moeda chinesa perde o valor, e a romana continua forte. Por isso o áureo é medido pelo que **compra,** e não por um número fixo de moedas.
 
+| Um áureo, de 7,2 g, compra | No mercado | Entre nobres e grandes mercadores |
+|---|---|---|
+| Em Luoyang e Chang'an | 1,1 *hu* de grão | 2,2 |
+| No leste | 2,2 *hu* | 4,4 |
+
+O dobro entre nobres é pela raridade **[JOGADOR].** Derretido, o ouro vale o do mercado para todos.
+
+**Quantas moedas chinesas por um áureo, no mercado [CONTA]**
+
+| Quando | Em moeda boa, capital | Em moeda pequena, capital | Em moeda boa, leste |
+|---|---|---|---|
+| Outono de 189 | **330** | ainda não existe | 330 |
+| Inverno de 189 | 440 | ainda não existe | 440 |
+| Começo de 190 | 660 | 6.600 | 550 |
+| Fim de 190 | 660 | 13.200 | 550 |
+| 191 | 1.100 | 33.000 | 660 |
+| 192 | 1.100 | 55.000 | 660 |
+| 193 em diante | quase não se acha | recusada | 660 |
+
+- **O ponto de partida,** 330, vem do peso do ouro: um *jin* por 10 mil moedas.
+- **Denário:** um vinte e cinco avos do áureo.
+- **Quem guardou ouro em 189 continua rico em 192.** Quem guardou moeda chinesa ficou com um terço do que tinha na capital e metade no leste. Quem foi pago em moeda pequena não tem quase nada.
 - **O dobro tem limite.** Uma família nobre compra dezenas, não milhares. Depois de uns 200 áureos na mesma cidade em um ano, a novidade acaba e o preço volta ao do peso **[REGRA]**.
 - **O rastro [JOGADOR].** Cada áureo com o rosto do imperador deixa testemunha. O registro anota onde foi gasto, quem recebeu e quem pode ter ouvido. Derretido, não denuncia.
-- **O peso.** Mil áureos pesam 7,2 kg. O mesmo valor em moeda chinesa pesa mais de uma tonelada. É por isso que quem foge quer ouro.
+- **O peso.** Mil áureos pesam 7,2 kg. O mesmo valor em moeda chinesa, em 189, pesa mais de uma tonelada. É por isso que quem foge quer ouro.
 
 ### 2.2 A moeda pequena
 Uma moeda boa vale quantas pequenas **[REGRA]**:
@@ -87,11 +104,13 @@ Uma moeda boa vale quantas pequenas **[REGRA]**:
 - Cidade cercada: o dobro no primeiro mês, cinco vezes no segundo, e depois não há preço.
 - Uma compra grande (mais de um décimo do que o lugar tem) sobe o preço em metade para quem comprar depois.
 
-**O ouro não se come.** Um áureo compra pouco mais de um *hu* na Luoyang de 189. Na fome, não compra nada.
+**Na fome, o ouro é a única moeda que ainda aceitam.** Continua sendo a mais forte, mas falta o que comprar: um áureo leva um quarto do grão de sempre, e só onde alguém ainda tenha para vender **[REGRA]**.
 
 ---
 
 ## 4. Outros preços
+
+**Depois de 190 [REGRA]:** dividir o preço por 330 dá o valor em áureos, e esse não muda. Para saber o preço em moeda chinesa, multiplicar os áureos pela cotação do ano, na parte 2.1. Um boi custa 9 áureos em 189 e em 192; em moeda boa, passa de 3.000 para uns 10.000 em Chang'an.
 
 Em moeda boa, tempo comum, fora da capital. Em Luoyang, no outono de 189, tudo custa metade a mais.
 
@@ -469,6 +488,7 @@ Em 196, Cao Cao dá terra abandonada a refugiados e cobra de 40 a 60% da colheit
 - Em moeda boa, pelo peso: **16,5 milhões.** Em bronze seriam 53 toneladas, mais de 200 carros.
 - **Em grão,** na Luoyang do outono de 189: 55 mil *hu*, o bastante para **1.720 homens por um ano.** No leste, pela metade do preço, para 3.440.
 - São **100 mil áureos por ano.** É por isso que Sun Jian quer o casamento, que Dong Zhuo precisa da embaixada de pé e que Ishtar vale mais viva do que morta.
+- **O valor não cai depois de 190.** O mesmo carregamento alimenta os mesmos homens em 192, quando a moeda dos outros já perdeu quase tudo. A cada ano, Ishtar fica mais rica em relação aos outros.
 - **O limite:** nenhum mercado tem 55 mil *hu* à venda de uma vez. Quem tenta comprar tudo triplica o preço.
 
 ### 13.2 A casa em Daqin Di [REGRA, salvo os 80 soldados]
@@ -486,6 +506,7 @@ Em 196, Cao Cao dá terra abandonada a refugiados e cobra de 40 a 60% da colheit
 ### 13.4 Correções deste documento
 | O que mudou | Antes | Agora |
 |---|---|---|
+| Valor do áureo | 330 moedas, fixo | Fixo no que compra; em moeda chinesa, sobe a cada ano [JOGADOR] |
 | Distância de Roma até Luoyang | Dois meses de marcha | Três meses, forçada, desde Loulan [JOGADOR] |
 
 ---
