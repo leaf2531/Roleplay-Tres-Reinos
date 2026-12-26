@@ -1,8 +1,11 @@
 # CAO CAO (Mengde)
 ### Ficha de personagem — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
+*Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
 > **Regra do jogador:** Cao Cao deve ser idêntico ao do romance. Quando houver dúvida entre uma ideia nova e o romance, vale o romance.
+
+![Cao Cao](Imagens/Cao%20Cao.png)
+*Cao Cao em 189, com 34 anos.*
 
 ## I. Identidade
 - **Idade:** 34 anos em 189, nascido em 155. Nome de infância: A-man.
@@ -10,7 +13,7 @@
 - **Filho mais velho:** Cao Ang, criado pela esposa principal, a senhora Ding.
 - **Onde mora:** a casa a oeste de Daqin Di.
 - **Saúde:** as dores de cabeça graves são dos últimos anos, por volta dos 65, como no romance. Em 189 ele é saudável. *(O romance mostra uma dor passageira antes de Guandu, quando ele tem uns 45 anos: lê o insulto de Yuan Shao, salta da cama e a dor some.)*
-- **Aparência [PROPOSTA]:** 1,68 m, compacto, rosto largo, olhos pequenos e vivos, barba cheia até o alto do peito. O sorriso é de tio favorito, e os olhos não acompanham a piada. Em casa e entre amigos, manto preto com forro vinho e uma touca simples. A presença tem como referência o Cao Cao da série de 2010, o favorito do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
+- **Aparência:** 1,68 m **[PROPOSTA]**, largo e sólido, olhos estreitos e vivos, barba cheia e escura, cabelo preto num coque com mechas soltas. O sorriso é de tio favorito, e os olhos não acompanham a piada. Em casa e entre amigos, manto preto com forro vinho e bordas de bronze, e uma bolsinha de couro no cinto. A presença tem como referência o Cao Cao da série de 2010, o favorito do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
 
 ## II. O que cada um vê nele
 | Quem | O que vê |
