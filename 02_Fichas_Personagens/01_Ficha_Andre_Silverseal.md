@@ -80,7 +80,7 @@ Helena era profundamente aristocrática. Ensinou a ele e a Ishtar:
 ### Ishtar
 - Inseparáveis desde sempre, melhores amigos. Os dois se amam mais do que qualquer outra coisa.
 - **O segredo:** são amantes desde 189, com os dois já adultos, ele com 18 anos e ela com 23. Antes disso eram só irmãos, e nenhuma cena, lembrança ou insinuação de antes dessa idade diz outra coisa.
-- **Como começou:** um nobre pediu a mão de Ishtar, e os dois perceberam que não suportavam a ideia. Numa noite de festa, tomaram uma decisão que nenhum quis desfazer.
+- **Como começou:** He Zhao, sobrinho do general He Jin (personagem nosso), pediu a mão de Ishtar, e os dois perceberam que não suportavam a ideia. Numa noite de festa, tomaram uma decisão que nenhum quis desfazer.
 - **O duelo:** André desafiou o pretendente e o matou. Ninguém o julgou, porque duelos assim aconteciam. Ishtar ficou feliz, e não escondeu isso dele.
 - **Quem sabe:**
   - **Guo Jia** percebeu sozinho. Nunca disse nada, só fez uma piada que gelou André.
@@ -117,6 +117,19 @@ André nunca o venceu, e quer encontrá-lo para resolver isso. Zhao Yun (Zilong)
 | **Sun Ce**, 14 anos, filho de Sun Jian | Conhecido das visitas do pai à capital |
 
 **[PROPOSTA]** Pela história, Zhang Liao só chega à capital perto de 189. Na nossa versão, vem um ano antes, para a amizade ter tempo de existir.
+
+### Histórias de 189 e de pouco antes
+- **Guo Jia e o vinho.** Os dois entraram numa disputa de bebida que ninguém venceu. Ao amanhecer, eram os únicos de pé, discutindo Alexandre e Sun Tzu. São amigos desde então.
+- **O tigre.** Numa caçada com Zhang Liao, tudo deu errado: um cavalo morto, um tigre morto e dois homens jurando ter dado o golpe final. A discussão acabou num duelo de treino, o treino virou briga de verdade, os dois sangraram e depois riram. Cada um conhece o limite do outro, e o assunto do tigre nunca foi resolvido.
+- **O duelo com He Zhao.** A família dele era a mais poderosa da corte. Meses depois, com a queda de He Jin, o caso morreu junto.
+
+### Quem já o odiava
+| Quem | Por quê |
+|---|---|
+| **Os eunucos** | Titus não pagava propina, e eles nunca perdoaram a família |
+| **Letrados confucianos** | Um estrangeiro libertino, de cabelo cortado e elogiado por nobres |
+| **Yuan Shu** | Orgulhoso do próprio sangue, não suporta um bárbaro mais admirado que ele |
+| **Maridos e credores** | São muitos. Os maridos têm razão, e os credores também |
 
 ### O que leva na fuga
 - A espada do pai.
