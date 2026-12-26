@@ -89,7 +89,7 @@ Helena era profundamente aristocrática. Ensinou a ele e a Ishtar:
 ### Ishtar
 - Inseparáveis desde sempre, melhores amigos. Os dois se amam mais do que qualquer outra coisa.
 - **O segredo:** são amantes desde 189, com os dois já adultos, ele com 18 anos e ela com 23. Antes disso eram só irmãos, e nenhuma cena, lembrança ou insinuação de antes dessa idade diz outra coisa.
-- **Como começou:** He Zhao, sobrinho do general He Jin (personagem nosso), pediu a mão de Ishtar, e os dois perceberam que não suportavam a ideia. Numa noite de festa, tomaram uma decisão que nenhum quis desfazer.
+- **Como começou:** He Zhao, sobrinho do general He Jin (personagem nosso), pediu a mão de Ishtar, por sugestão do próprio imperador, e os dois perceberam que não suportavam a ideia. Numa noite de festa, tomaram uma decisão que nenhum quis desfazer.
 - **O duelo:** André desafiou o pretendente e o matou. Ninguém o julgou, porque duelos assim aconteciam. Ishtar ficou feliz, e não escondeu isso dele.
 - **Quem sabe:**
   - **Guo Jia** percebeu sozinho. Nunca disse nada, só fez uma piada que gelou André.

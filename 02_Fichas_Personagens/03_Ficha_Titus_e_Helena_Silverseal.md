@@ -1,6 +1,6 @@
 # TITUS E HELENA SILVERSEAL
 ### Ficha de personagens — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, antes do Capítulo 1.*
+*Estado de referência: outono de 189, antes do Capítulo 1.*
 
 ## I. Os dois
 | | Titus Flavius Silverseal | Helena |
@@ -9,6 +9,7 @@
 | **Idade ao chegar à China** | 40 | 22 |
 | **Origem** | Família bretã, cidadã romana | Aristocracia grega de Alexandria |
 | **Corpo** | Atlético para a idade, ainda perigoso com uma espada | Envelhece devagar: tem 45 anos e aparenta 30. Elegante em tudo |
+| **Aparência** | Cabelo grisalho curto, cicatriz no queixo. André olha para o pai e vê o próprio rosto velho, um rosto que ele nunca vai ter | Grega da cabeça aos pés: cabelo, vestido, joias. Em 23 anos, nunca vestiu seda chinesa em público |
 | **Filho parecido** | André | Ishtar |
 
 **O casamento:** ela o escolheu contra a vontade da família. Ele era um bárbaro com patente; ela, de sangue antigo.
@@ -16,6 +17,8 @@
 **A missão:** honra e exílio ao mesmo tempo. Titus venceu os chineses em Loulan, quase tomou Dunhuang e soube aceitar a paz. Era amado demais pelos soldados. Mandaram-no para longe com um sorriso.
 
 **O casamento hoje:** depois de 24 anos, ainda flertam na frente dos filhos. Ele faz a piada, ela finge que não achou graça. É o amor que André usa como medida, sem dizer a ninguém.
+
+**O costume da casa:** depois do jantar, os quatro cantam juntos, em latim. É a canção que André canta sozinho. Depois da queda, faltam três vozes.
 
 **O que discutem a sós**
 - **Ir embora ou ficar.** Helena quer partir desde o dia em que pisou na China. Tem saudade da Grécia. Ele diz que o posto é a paz. Com Dong Zhuo na cidade, a briga antiga virou urgente.
@@ -53,5 +56,84 @@
 ## IV. No Capítulo 1
 - A conversa entre Helena e Ishtar sobre o romance acontece em cena, pelo ponto de vista de Ishtar, em terceira pessoa. É um dos momentos fortes do capítulo.
 
-## V. Destino
+## V. Titus e o imperador
+**Liu Hong**, o imperador Ling, morreu em maio de 189, aos 33 anos.
+- Titus o conheceu menino, no primeiro inverno dele no trono, aos 12 anos. Foram amigos por mais de vinte anos.
+- Jogavam tabuleiro e bebiam escondidos dos eunucos. Titus era o único que não pedia nada.
+- **O tratado** era do imperador anterior, Huan. Liu Hong o renovou.
+- **O noivado de Ishtar** com He Zhao foi ideia dele: queria a família da imperatriz protegendo a embaixada quando ele faltasse. André matou o noivo.
+- **A promessa:** deixou por escrito, com o próprio selo, que a embaixada continuaria de pé depois da sua morte. Titus guarda o documento e acredita nele.
+
+### O último encontro
+O eunuco da porta fingiu não ver a jarra debaixo do manto do general. Fingia havia vinte anos, e era pago por isso.
+
+— Está atrasado — disse o imperador, sem levantar os olhos do tabuleiro.
+
+— Estou velho. É outra coisa.
+
+Liu Hong riu, e a risada virou tosse. Titus esperou que passasse enquanto servia o vinho. As mãos do rapaz tinham emagrecido desde a última lua.
+
+(Trinta e três anos. Eu tenho cicatrizes mais velhas que ele.)
+
+— Os médicos proibiram — disse o imperador, e bebeu metade da taça. — Também proibiram o tabuleiro, as visitas e a janela aberta. Acho que me querem morto de tédio, antes da doença.
+
+— Então abra a janela.
+
+— Já abri. É a sua vez de jogar.
+
+Titus jogou as varetas e moveu a peça sem pensar muito. Conhecera aquele homem aos doze anos, no primeiro inverno dele no trono, quando o menino mandara todos saírem da sala para perguntar ao romano, muito sério, se era verdade que as legiões marchavam cantando. Titus cantara. Foi expulso da sala por um eunuco e convidado a voltar no dia seguinte.
+
+— Preciso lhe dizer uma coisa sobre o seu filho — disse Liu Hong.
+
+— Majestade...
+
+— Eu escolhi aquele noivo. Fui eu que falei com os He, fui eu que disse à imperatriz que a sua filha ficaria bem naquela casa. Pensei que, com a família dela atrás de vocês, ninguém tocaria no seu portão quando eu faltasse. — Moveu uma peça. — E o seu filho o matou diante de metade da corte.
+
+— Foi um duelo aceito.
+
+— Foi. Eu li os testemunhos. — Um canto da boca dele subiu. — Dizem que durou menos que uma xícara de chá.
+
+— He Zhao falava muito — respondeu Titus.
+
+Desta vez os dois riram, e o imperador teve de se apoiar na mesa. Quando voltou a falar, já não havia graça nenhuma na voz.
+
+— Eu fiz mal a vocês?
+
+— Não. Quis nos proteger. O rapaz é que não sabe ser protegido.
+
+— Você tem medo dele.
+
+Titus virou uma vareta entre os dedos.
+
+— Tenho medo por ele. Nos dias ruins, dá no mesmo.
+
+Lá fora, alguém passou com uma lanterna e a luz atravessou o papel da janela. Os dois ficaram calados até ela sumir. Era um costume antigo.
+
+— O tratado é do imperador Huan — disse Liu Hong, baixo. — Morreu com ele, e eu o renovei. Os meus ministros vão dizer que morre comigo.
+
+— E morre?
+
+O imperador puxou de dentro da manga um rolo pequeno, amarrado com fita, e o pôs entre as peças do jogo.
+
+— Tem o meu selo. Escrevi com a minha mão, por isso está torto. A casa de Daqin continua de pé, com o seu portão, os seus soldados e as suas leis, seja quem for que se sente naquela cadeira depois de mim. — Empurrou o rolo com dois dedos. — É uma promessa. Não sei quanto ela vale sem mim.
+
+— Vale o que sempre valeu — disse Titus. — A sua palavra.
+
+Liu Hong olhou para ele por um bom tempo.
+
+— Você é o único homem deste palácio que diria isso sem querer nada.
+
+— Eu quero. Quero que o senhor jogue. Está fugindo da derrota há uma hora.
+
+O imperador olhou o tabuleiro, viu que era verdade e praguejou em latim. Era o primeiro palavrão que Titus lhe ensinara, e a pronúncia continuava horrível.
+
+— Amanhã — disse ele, recostando-se. — Deixe as peças onde estão. Terminamos amanhã.
+
+Titus deixou. Na porta, já com o rolo dentro da túnica, virou-se para dizer alguma bobagem, como sempre fazia. O imperador tinha fechado os olhos, com a taça ainda na mão.
+
+(Amanhã, então.)
+
+Dois dias depois, os sinos tocaram. Ninguém deixou o romano entrar para recolher o tabuleiro.
+
+## VI. Destino
 Fica para a narrativa.
