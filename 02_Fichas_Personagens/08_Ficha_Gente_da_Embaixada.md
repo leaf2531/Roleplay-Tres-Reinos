@@ -5,12 +5,16 @@
 > **Os três morrem na noite da queda** (decidido pelo jogador). O leitor tem uma semana para gostar deles. Mostrar sem nunca anunciar.
 
 ## I. Lucius Valerius Corvus, o centurião
+
+![Corvus](Imagens/Corvus.png)
+*Corvus em 189, com 52 anos.*
+
 - Comanda os 80 soldados da embaixada. Veterano de Dunhuang: quase tomou a cidade ao lado de Titus.
 - **Quem é:** duro, justo e sem graça, e os homens morreriam por ele.
 - **Para André:** o mestre de espada, e quem lhe ensinou o que é comandar. O elogio dele vale porque quase nunca vem.
 - **Para Ishtar:** também a treinou.
 - **O que ninguém espera dele:** escreve as cartas dos soldados que não sabem escrever. Sabe o segredo e a saudade dos 80, e nunca comenta. Na noite da queda, há cartas prontas que ninguém vai mandar.
-- **Aparência [PROPOSTA]:** 52 anos, 1,78 m, rosto quadrado, nariz quebrado, cicatriz na face esquerda, cabelo cinza raspado, olhos cinzentos.
+- **Aparência:** 52 anos, 1,78 m, rosto quadrado, nariz quebrado, cicatriz na face esquerda, cabelo cinza raspado, olhos cinzentos.
 
 ```
 Anime illustration, clean sharp lineart, rich cel shading, defined shadows, warm light of one oil lamp. Vertical 2:3 format.
@@ -31,12 +35,16 @@ Avoid: smile, long hair, beard, golden parade armor, bare muscular chest, fantas
 ```
 
 ## II. Gaius Valerius Brocchus, o velho legionário
+
+![Brocchus](Imagens/Brocchus.png)
+*Brocchus em 189, com 66 anos.*
+
 - Primo de Corvus **[PROPOSTA]**. *Brocchus* é apelido de quem tem dentes salientes.
 - Viu André nascer e cuida da casa. Ranzinza.
 - **Para André:** o cúmplice. Abre o portão para ele escapar à noite e cobra em vinho.
 - **É o primeiro a morrer,** antes que André veja os pais caírem. A única vez em que não abre o portão.
 - **A dívida:** risca a conta do vinho na parede, atrás do portão lateral. São anos de riscos. Na noite da queda, André passa por aquela parede.
-- **Aparência [PROPOSTA]:** 66 anos, 1,66 m, atarracado, careca, dentes da frente para fora, nariz vermelho, olhos travessos, um molho de chaves no cinto.
+- **Aparência:** 66 anos, 1,66 m, atarracado, careca, dentes da frente para fora, nariz vermelho, olhos travessos, um molho de chaves no cinto.
 
 ```
 Anime illustration, clean sharp lineart, rich cel shading, defined shadows, moonlight and the light of a small bronze lantern. Vertical 2:3 format.
@@ -57,13 +65,17 @@ Avoid: noble or heroic look, armor, sword, handsome face, sinister expression, m
 ```
 
 ## III. Gan Xu, o intérprete da paz
+
+![Gan Xu](Imagens/Gan%20Xu.png)
+*Gan Xu em 189, com 68 anos.*
+
 - Neto de Gan Ying, o enviado chinês que tentou chegar a Roma no ano 97.
 - Levou a oferta de paz em 163. O maior amigo de Titus na China.
 - **Quem é:** um homem de dois mundos, que não pertence a nenhum. Os chineses o chamam de romano, e os romanos, de chinês.
 - **Para os irmãos:** ensinou-lhes a língua, e a Ishtar, a ironia.
 - **Para o narrador:** ele é o que André vai virar.
-- **O mapa do avô:** termina no mar. Gan Ying parou na praia, com medo da travessia, e o resto da seda ficou em branco. Ele pode dá-lo a André naquela semana.
-- **Aparência [PROPOSTA]:** 68 anos, 1,65 m, magro, barba branca e rala, uma sobrancelha sempre erguida. Veste manto chinês com uma capa romana por cima.
+- **O mapa do avô:** termina no mar. Gan Ying parou na praia, com medo da travessia, e a folha acaba na água. Ele pode dá-lo a André naquela semana.
+- **Aparência:** 68 anos, 1,65 m, magro, barba branca e rala, uma sobrancelha sempre erguida. Veste manto chinês com uma capa romana por cima.
 
 ```
 Anime illustration, clean sharp lineart, rich cel shading, defined shadows, soft afternoon light. Vertical 2:3 format.
