@@ -3,6 +3,8 @@
 *Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
 ## I. Quem é em 189
+- **Idade:** 35 anos, um a mais que Cao Cao.
+- **Voz:** medida e moral. Fala como quem interroga, e a pergunta principal vem sempre por último.
 - Magistrado de Zhongmu, na estrada a leste de Luoyang.
 - Tem uma mãe idosa e a família no leste.
 - **O que procura:** um senhor digno. Não se considera um funcionário de aluguel; só ainda não achou a quem servir.
@@ -18,5 +20,7 @@
 7. Anos depois, serve Lu Bu contra Cao Cao. Capturado, recusa-se a pedir a vida, e Cao Cao chora e o executa. *(Referência. O destino aqui fica para a narrativa.)*
 
 ## III. Na nossa história
-- Está na fogueira e ouve a história de André. Também pode ter entendido a culpa de Cao Cao.
-- Vai embora por causa da casa de Lü Boshe. André fica.
+- **André, para ele:** um bárbaro culto que o deixa curioso. Começa com preconceito e termina com respeito.
+- **Na fogueira,** ouve a história de André e **não culpa Cao Cao.** Seguiu-o por um ideal: um homem arriscou a vida para matar um tirano, e a crueldade que veio depois é do tirano. Cao Cao não queria prejudicar aquela família.
+- **O que Cao Cao sente é outra coisa,** e é só dele. Chen Gong nem imagina que haja um segredo ali.
+- Vai embora **só** por causa da casa de Lü Boshe, onde o ideal quebra. André fica.
