@@ -2,16 +2,21 @@
 *Estilo fotorrealista. Outono de 189. O que a ficha não dizia e foi proposto aqui: roupas e altura de Ishtar, Titus e Helena, e os cenários.*
 
 ## André
+*Segue a imagem padrão dele, que deve ir anexada. Cabelo preto, olhos castanhos, barba feita, roupa em três camadas.*
 ```
-Photorealistic portrait photograph, natural light, realistic skin texture, vertical 2:3 format.
+Anime illustration, clean sharp lineart, rich cel shading, dramatic lamplight, vertical 2:3 format.
 
-A young adult man, 18 years old, 1.85 meters tall, strong and athletic but quick and light on his feet. European features, a mix of Briton and Greek: straight nose, strong jaw, clean-shaven face. Short black hair cut in the Roman style, carefully groomed. Warm brown eyes full of mischief. A relaxed, charming half smile, like a man who just told a scandalous joke and is waiting for the laugh.
+The same man as in the attached image, with the same face, the same strong eyebrows, the same calm and confident look and the same tousled short hairstyle, now living in Han dynasty China in the year 189. He is a young adult, 18 years old, 1.85 meters tall, broad-shouldered, strong and athletic, but light on his feet.
 
-CLOTHES, worn in layers: dark wool Briton trousers and leather boots; over them, a Han dynasty nobleman's robe in deep blue silk with wide sleeves and a crossed collar; on top, a short Roman tunic of fine crimson wool, belted with worn leather. A long Roman cavalry sword hangs at his left hip. A thin old scar on his right forearm.
+HAIR AND FACE: jet-black short tousled hair, carefully groomed. Clean-shaven, smooth face with no mustache and no beard. Warm dark brown eyes. European features. A faint, charming half smile, chin slightly raised, looking down at the viewer like a man who has never lost a fight in this city.
 
-SETTING: the colonnaded courtyard of a Roman house in Luoyang, China, year 189, golden late afternoon light, a stone fountain out of focus behind him.
+CLOTHES, in three visible layers: first, dark wool trousers tucked into black leather boots; over them, a Han dynasty nobleman's robe in black silk with a high crossed collar and wide sleeves, trimmed with fine gold embroidery of tigers and clouds; on top, a sleeveless Roman tunic of deep crimson wool with a thin gold border, reaching to mid-thigh, open enough at the neck to show the Chinese collar. A wide black leather belt with a bronze buckle and a jade ornament.
 
-Avoid: long hair, beard, blue eyes, fantasy armor, modern haircut, anime or painted look, text.
+WEAPON: his right hand rests on the hilt of a long straight Roman cavalry sword in a worn scabbard at his hip. The hilt is simple, old and well used.
+
+SETTING: a dark lacquered hall in Luoyang at night, deep red silk curtains, bronze oil lamps, a round lattice window with the full moon behind it.
+
+Avoid: brown hair, beard, mustache, stubble, long hair, topknot, suit, tie, gun, modern clothes, fantasy armor, katana, Japanese clothes, European candelabra, text.
 ```
 
 ## Ishtar
