@@ -19,7 +19,7 @@
 1. André chega até Ishtar. Zhang Liao os intercepta com um grupo de soldados.
 2. André luta.
 3. Um soldado tenta agarrar Ishtar à força. **O próprio Zhang Liao o mata.**
-4. André discute com ele e o faz entender que era tudo mentira.
+4. André discute com ele e o faz entender que era tudo mentira. **A prova é o rolo com o selo do imperador,** escrito de próprio punho, que Titus recebeu no último encontro. A letra torta de um moribundo convence Zhang Liao.
 5. Zhang Liao, envergonhado, deixa os dois fugirem.
 
 ## 5. A decisão de Ishtar

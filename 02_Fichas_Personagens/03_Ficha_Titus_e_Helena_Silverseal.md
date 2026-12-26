@@ -47,7 +47,7 @@
 - **Na corte:**
   - As esposas dos nobres contam tudo a ela antes de contar aos maridos.
   - O dinheiro da família socorre nobres falidos. Ela nunca cobra, só lembra.
-  - A imperatriz He a vê como irmã. A morte de He Zhao não mudou isso, porque a imperatriz não era próxima do parente.
+  - **A imperatriz He a via como irmã, e Li Ru a matou** antes do Capítulo 1. Helena sabe que foi assassinato e esconde o luto. Sorri para as visitas, e quer partir agora mais do que nunca. A morte de He Zhao não mudou isso, porque a imperatriz não era próxima do parente.
 - **Os filhos:** apoiou o romance de André e Ishtar, em 189, com os dois já adultos. Em Alexandria, os Ptolomeus casavam entre irmãos. Para Helena, é coisa de sangue real, e ninguém ali está à altura dos dois.
 - **Quem a preocupa:** André, porque sente demais. Acha que Ishtar sobrevive a qualquer coisa, e que o filho pode quebrar.
 - **O defeito:** acredita que os filhos estão acima de tudo e de todos. Ensinou a grandeza e esqueceu de ensinar o limite. Fora isso, quem a conhece não consegue apontar um erro nela, e ninguém percebe que este é um.

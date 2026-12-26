@@ -138,7 +138,7 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 - Coloca-se sempre em último e acredita no que lhe dizem, principalmente quando é o pai quem diz. Parece virtude, e é o que torna perigoso amá-lo.
 
 ### Na noite da queda
-- Está escondido com a família na casa ao lado, porque Cao Cao fugiu dias antes. Ouve tudo do outro lado do muro e não pode ajudar: revelaria a mãe de criação e os irmãos.
+- Está escondido com a família num porão da casa ao lado, porque Cao Cao fugiu dias antes. A casa já foi revistada uma vez, e ninguém voltou. Ouve tudo do outro lado do muro e não pode ajudar: revelaria a mãe de criação e os irmãos.
 - O menino que leva a culpa pelos outros fica com uma de verdade.
 
 ### O fim (decidido pelo jogador)
