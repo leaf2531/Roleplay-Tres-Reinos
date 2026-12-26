@@ -2,6 +2,8 @@
 ### O Filho de Daqin — planta, cômodos e prompts de imagem
 *Estado de referência: outono de 189. Completa a ficha da embaixada. **[PROPOSTA]** marca o que é ideia do Claude.*
 
+![Daqin Di vista do sul](Daqin%20Di%20-%20vista%20aerea.png)
+
 ![Planta de Daqin Di](Planta%20de%20Daqin%20Di.png)
 
 ## 1. A ideia da casa
