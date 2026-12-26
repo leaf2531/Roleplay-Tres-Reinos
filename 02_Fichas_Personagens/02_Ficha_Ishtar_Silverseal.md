@@ -34,9 +34,19 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 - **O peso disso:** o plano que derruba Dong Zhuo passa por ela. Ishtar não usa uma peça qualquer: usa a melhor amiga.
 - Como a amizade sobrevive a isso, ou não, a narrativa decide.
 
-## V. Passado e habilidades [PROPOSTA]
-*Escolhas do Claude, à espera da confirmação do jogador.*
-- **A mesa de areia.** Aos 12 anos, venceu o pai. Titus riu, elogiou e disse que era uma pena ela não ser um rapaz. Ela nunca esqueceu a frase.
-- **Em que é muito boa:** ler e mover pessoas, dinheiro e contas, estratégia de guerra. Nunca comandou um soldado, mas vence generais na mesa de areia.
-- **Luta:** sabe se defender e esconde isso. Um punhal na manga e as lições do pai. O valor está em ninguém esperar.
-- **A rede na corte:** criados que ouvem tudo, as esposas dos nobres, amigas de Helena, e Wang Yun, que a conhece desde menina por causa de Diao Chan.
+## V. Passado
+- **O irmão doente (10 anos).** André tinha 5 e quase morreu. Ela fez um acordo com os deuses, ele se salvou, e ela decidiu que não devia nada a eles.
+- **O roubo (10 anos).** Descobriu um servo roubando a casa e não contou a ninguém. Guardou o segredo, e o servo passou a trabalhar para ela. Foi o primeiro.
+- **A mesa de areia (12 anos).** Venceu o pai. Titus riu, elogiou e disse que era uma pena ela não ser um rapaz. Ela nunca esqueceu a frase.
+- **As meninas da corte.** Tinham inveja da estrangeira. Só Diao Chan ficou do lado dela. As outras acabaram brigando entre si, e não foi por acaso.
+
+## VI. Habilidades
+- **Ler e mover pessoas.** É a arma principal, aprendida com Helena e levada mais longe.
+- **Dinheiro e contas.** O contrário do irmão: sabe o preço de tudo e de todos.
+- **Estratégia ampla.** Não só guerra: política, comércio, sucessão, abastecimento. Vê o tabuleiro inteiro, dez jogadas à frente.
+- **Espada.** Luta bem. Treinou com Corvus e com o irmão, e venceria a maioria dos soldados. Contra André, perde. Prefere que não precise.
+
+## VII. A rede na corte
+- Criados que ouvem tudo.
+- As esposas dos nobres, amigas de Helena.
+- **Wang Yun**, que a conhece desde menina por causa de Diao Chan.
