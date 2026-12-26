@@ -64,6 +64,7 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 
 ### Quem é em 189
 - **Idade:** 20 anos. Homem da fronteira norte.
+- **Aparência:** a definir pela imagem do jogador.
 - **O que é para André:** irmão de armas. Sabe exatamente o quanto ele é habilidoso.
 - **Voz:** pouca, seca e honesta. Frases curtas, sem rodeio de corte.
 - **O nome:** a família trocou Nie por Zhang, por vergonha. André sabe, e é o único. O homem que tem orgulho do próprio nome guarda a vergonha do outro.
@@ -79,9 +80,19 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 ### O que ele vê em André
 - O único homem que o faz lutar com tudo. Com os outros ele se segura; com André, não precisa. A amizade deles é isso.
 
+### Arma e hábitos
+- **Arma:** *ji*, a alabarda chinesa. Na noite da queda, enfrenta com ela a espada de Titus nas mãos de André.
+- **O cavalo:** cuida dele sozinho e não deixa ninguém tocar. É com o cavalo que conversa.
+- **Os soldados:** come com eles e sabe o nome dos mil. É por isso que não os abandona.
+- **A família:** manda dinheiro para o norte. Escreve pouco e manda muito.
+- **O jogo:** perde para Guo Jia toda semana, e volta.
+
+### Com os outros
+- **Guo Jia:** implicam um com o outro, com respeito. Um pensa demais, o outro age logo, e André fica no meio, rindo.
+- **Ishtar:** respeita-a como a um oficial superior. Reconhece quem comanda, mesmo sem título. Não percebe nada do romance, porque nem pensaria nisso.
+
 ### O defeito
 - É leal ao senhor errado. A lealdade é a virtude e a prisão dele.
-- **Aparência:** a definir pela imagem do jogador.
 
 ### A regra dele
 - Não trai o senhor que escolheu, mesmo quando se arrepende da escolha.
