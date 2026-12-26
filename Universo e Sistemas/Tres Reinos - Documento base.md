@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 13, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 14, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -233,6 +233,12 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 ---
 
 ## 7. Roma
+
+> **Em mudança (decisão do jogador):** Roma é muito maior que na história e faz fronteira com a China. Esta seção e a 3.3 serão reescritas depois da escolha do mapa e da ficha da embaixada.
+> - **Primeiro contato:** uma batalha que nenhum lado venceu. Os dois impérios escolheram a diplomacia.
+> - **Por que Roma não invade quando a embaixada cai:** a guerra civil romana.
+> - **Romanos na China em 189:** só a embaixada em Luoyang e mercadores na fronteira.
+> - **Titus:** amigo do imperador, que lhe deu terras e riquezas para manter a paz.
 
 - A notícia da morte do general leva de dois a três anos para chegar e encontra o império em guerra civil: Cômodo é assassinado em 31 de dezembro de 192, no mesmo ano em que Dong Zhuo morre.
 - Um exército não atravessa a Pártia. Podem chegar um enviado, ouro, engenheiros, veteranos e perguntas.
