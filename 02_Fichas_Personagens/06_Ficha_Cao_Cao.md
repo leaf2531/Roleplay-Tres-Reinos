@@ -75,13 +75,14 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
 - Um avaliador de talentos disse que ele governaria bem na paz e desordenaria o mundo no caos. Ficou encantado.
 
 ## VIII. No Capítulo 1
-1. Uma semana comum de vizinho: risos, vinho e perguntas sobre Roma.
-   - **Um lampejo do lobo:** uma frase gentil demais sobre alguém que o ofendeu. Só Ishtar nota. O leitor ri junto e estranha depois.
-   - **O teste:** no meio de uma piada, com vinho, pergunta a André o que ele faria com um amigo que o traiu. A resposta é do jogador, e volta na fogueira.
-2. Wang Yun lhe entrega a espada das sete joias. Ele tenta matar Dong Zhuo, falha e foge a cavalo.
-3. **Ishtar não sabia de nada,** e fica furiosa por não ter previsto. É a única vez em que ele a surpreendeu.
-4. Preso em Zhongmu, é reconhecido e solto pelo magistrado Chen Gong, que larga o cargo para segui-lo.
-5. Encontra André na estrada. Na fogueira, entende que a própria fuga ajudou a condenar Titus e Helena, e não conta.
+*A história dele corre em paralelo com a semana de André, em terceira pessoa.*
+1. **Já é um foragido na segunda-feira.** Tentou matar Dong Zhuo com a espada das sete joias, dada por Wang Yun, falhou e fugiu. Ishtar não previu, e está furiosa.
+2. Passa dias escondido na cidade. Tenta sair por um portão disfarçado de carroceiro, é reconhecido e preso.
+3. O oficial responsável é Chen Gong. Os dois juram irmandade e escapam juntos.
+4. Uma patrulha de dez soldados os alcança, e André sai do mato e mata os dez.
+5. Na fogueira, entende que a própria fuga ajudou a condenar Titus e Helena, e não conta.
+   - **[PROPOSTA] O teste muda de lugar:** a pergunta sobre o que André faria com um amigo que o traiu sai da semana e vem para a fogueira. A resposta é do jogador.
+   - **[PROPOSTA] O lampejo do lobo** aparece nas cenas dele em paralelo, e só o leitor vê.
 
 ## IX. Regras para o narrador
 - Ele nunca é só vilão nem só herói. O choro e a crueldade são verdadeiros, e às vezes acontecem na mesma cena.

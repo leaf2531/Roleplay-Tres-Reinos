@@ -40,10 +40,10 @@
 - **Cao Ang e os outros amigos** também acreditam na morte dele **[PROPOSTA]**.
 
 ## 8. A estrada
-1. Cao Cao passa dias tentando fugir, até ser capturado. O oficial responsável é Chen Gong.
+1. Cao Cao passa dias tentando sair da cidade. Vai a um portão disfarçado de carroceiro, é pego e preso. O oficial responsável é Chen Gong.
 2. Os dois juram irmandade e escapam juntos.
 3. Uma patrulha de **dez soldados** os alcança.
 4. **André sai do mato e mata os dez.** Não finge ser outra pessoa. Faz aquilo porque Cao Cao era amigo do pai, porque Cao Ang era seu amigo e porque está enfurecido com a noite anterior.
 5. Vem a fogueira, e o silêncio de Cao Cao.
 
-*[PROPOSTA] Distância: Zhongmu fica longe demais de Luoyang para uma noite de viagem. A prisão de Cao Cao acontece num posto a menos de um dia da capital, sob a autoridade de Chen Gong.*
+*Distância: como a prisão é num portão, e não em Zhongmu, André os alcança na manhã seguinte à queda.*

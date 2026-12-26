@@ -44,20 +44,33 @@
 No estilo fotorrealista do BattleTech. Cada prompt é completo e pode ser usado sozinho. Para manter a mesma casa em todas as imagens, gere primeiro a vista aérea e anexe-a como referência nas outras.
 
 ### 7.1 Vista aérea da propriedade
+*Anexar a planta (`Planta de Daqin Di.png`).*
 ```
-Photorealistic aerial photograph of a unique walled estate in the capital city of Luoyang, Han dynasty China, autumn of the year 189. Late afternoon sun, long shadows, thin smoke from kitchen chimneys. High three-quarter aerial view from the south, the whole estate visible.
+The attached image is a floor plan. Use it as the exact layout of the estate. South, with the gate, is at the bottom and closest to the viewer. Do not draw the labels, the colors or the paper of the plan.
 
-SIZE: the estate is a rectangle 80 meters wide and 100 meters deep, enclosed by a thick rammed-earth and brick wall 6 meters high with a walkway for sentries along the top.
+Photorealistic aerial photograph of a unique walled estate, the Roman embassy in Luoyang, capital of Han dynasty China, late autumn of the year 189, just before sunset. Horizontal 3:2 format. High three-quarter view from the south, the whole estate visible, warm low sun from the left, long shadows, thin smoke from the kitchens and steam from the baths.
 
-LAYOUT, from the front (south) to the back (north): a deep double gatehouse in the middle of the south wall; a front courtyard with a large oval carp pond crossed by a straight wooden bridge; a long timber reception hall in early Chinese style with a grey tiled roof; behind it, a Roman house with terracotta roof tiles built around a colonnaded courtyard with a round fountain. On the west side, a two-story soldiers' barracks and a sandy training yard. On the east side, a Roman bathhouse with steam rising from its roof vents and a small walled garden of olive trees. Along the back wall, a granary, a forge and a long servants' building.
+SIZE: a rectangle 80 meters wide and 100 meters deep. Every person is 1.75 meters tall and looks tiny. Doors are 2.2 meters high.
 
-SURROUNDINGS: dense aristocratic neighborhood of large Han dynasty mansions with grey tiled roofs and straight, gently sloping eaves, packed earth streets, and the high walls of an imperial palace in the distance to the north.
+THE WALL: thick rammed earth faced with grey brick, 6 meters high, with a narrow walkway on top where a few Roman sentries in red cloaks walk.
 
-PEOPLE FOR SCALE: tiny figures, each 1.8 meters tall: sentries on the wall, soldiers drilling in the training yard, servants crossing the courtyards.
+FRONT HALF, CHINESE, grey tiled roofs with straight, gently sloping eaves:
+- In the middle of the south wall, a massive double gatehouse with a small closed yard between its two doors. A stable on the right, a guard house on the left.
+- Behind it, a garden courtyard with a large oval carp pond, crossed in the middle by a straight wooden bridge.
+- On the left, a long two-story barracks. On the right, a low building for scribes and guests.
+- Closing the courtyard, a long timber reception hall.
 
-DETAILS: grey Chinese roofs in the front half, terracotta Roman roofs in the back half, a clear contrast between the two. Realistic materials, weathered plaster, natural colors.
+BACK HALF, ROMAN, terracotta roofs and white plaster walls:
+- In the center, a single-story Roman house built around a rectangular courtyard with white columns on all four sides and a round fountain in the middle.
+- On the left, an open sandy training yard with wooden posts, where about twenty legionaries drill in line with red shields.
+- On the right, a bathhouse with steam rising from its roof, and north of it a small walled garden with seven little olive trees.
+- Along the back wall, three plain service buildings: servants' quarters, a granary and a forge with a glowing fire. A stone well in front of them.
 
-Avoid: curved Ming or Qing dynasty roofs, red lanterns, modern buildings, fantasy towers, cartoon style, text.
+NEIGHBORS: a rich Chinese mansion with grey roofs touches the west wall and another the east wall. A wide street of packed earth passes in front of the gate, with a few carts and riders. In the distance to the north, above a sea of grey roofs, the high walls and towers of the imperial palace.
+
+DETAILS: clear contrast between the grey Chinese half and the red Roman half, weathered plaster, wet sand, real materials and natural colors, no fantasy.
+
+Avoid: curved Ming or Qing dynasty roofs, pagodas, red paper lanterns, castle towers, skyscraper-like palaces, giant people, giant trees, modern objects, text, labels, map symbols.
 ```
 
 ### 7.2 O portão visto da rua

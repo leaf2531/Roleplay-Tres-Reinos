@@ -66,7 +66,7 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
   - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.
   - **Gongsun Zan,** do nordeste e da Coreia: uma irmã e presentes que ninguém viu na capital.
 - **Idade das pretendentes:** todas têm 18 anos ou mais.
-- **[PROPOSTA]** A tentativa de Cao Cao contra Dong Zhuo e a fuga dele acontecem nos últimos dias dessa semana.
+- Cao Cao já tentou matar Dong Zhuo e está foragido desde antes da segunda-feira.
 
 ### Sun Jiang
 ![Sun Jiang](../02_Fichas_Personagens/Imagens/Sun%20Jiang.png)

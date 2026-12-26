@@ -1,5 +1,5 @@
 # PROMPTS DE APARÊNCIA — FAMÍLIA SILVERSEAL
-*Estilo fotorrealista. Outono de 189. O que a ficha não dizia e foi proposto aqui: roupas e altura de Ishtar, Titus e Helena, e os cenários.*
+*Personagens em estilo anime. Outono de 189. O que a ficha não dizia e foi proposto aqui: roupas e altura de Ishtar, Titus e Helena, e os cenários.*
 
 ## André
 *Usar a folha de rosto dele (oito ângulos e expressões) anexada. O rosto é o mais importante.*
@@ -100,48 +100,6 @@ SETTING: a wide cavalry training field of dry grass outside the city, straw targ
 Avoid: beard, mustache, long hair, topknot, East Asian features, helmet, stirrups, tiny horse, red horse, white horse, samurai armor, medieval European plate armor, dragon-shaped fantasy armor, giant shoulder pads, wings, glowing weapon, corpses, gore, readable text.
 ```
 
-### André a pé, com a spatha e o elmo de legionário
-*Anexar a imagem dele de armadura romana.*
-```
-The attached image shows the main character in his Roman armor. Create a new illustration of the SAME man in the SAME armor: same face, same thick eyebrows, same dark brown eyes, same silvered iron scale armor, same dark lamellar shoulder guards with blue cord, same leather strips over a crimson tunic, same crimson cloak and silver eagle belt, same art style. Now he is on foot, in the middle of a sword fight, wearing a helmet.
-
-Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, dynamic action composition. Vertical 2:3 format. ONE main figure, full body visible from head to boots.
-
-SUBJECT: a young Roman nobleman, 18 years old, 1.85 meters tall, broad shoulders, strong and athletic, clean-shaven, year 189. European features.
-
-HELMET, worn on his head: the helmet of a Roman legionary of the 2nd century, plain polished iron with small dents, a rounded bowl with two crossed iron reinforcing bars, a thick brow guard over the forehead, a wide flared neck guard at the back, large hinged cheek guards tied under the chin with a leather cord. No crest and no plume. The face is completely open and well lit: eyes, nose, mouth and chin clearly visible, a few strands of dark hair on the forehead.
-
-EXPRESSION: focused and alive, eyes locked on an opponent outside the picture, a fierce half smile with the teeth barely showing. He is enjoying the fight.
-
-POSE: a low, wide, stable fighting stance on the sand, knees bent, left foot forward, the weight ready to spring. His right hand holds a Roman spatha, a straight double-edged steel sword with a blade 80 centimeters long, drawn back at shoulder height with the point aimed forward, about to thrust. His left arm is extended in front of him for balance, the crimson cloak wrapped around the forearm as an improvised shield. Sand flies from under his boots.
-
-SETTING: the sandy training yard of a Roman embassy in Luoyang at sunset, long shadows, a rack of spears and red rectangular shields, wooden training posts full of cuts. In the background, out of focus, Roman legionaries stand in a circle watching, and beyond the wall the straight grey tiled roofs of the Chinese city.
-
-Avoid: crest or plume on the helmet, closed visor, helmet with a metal face mask, Greek or Corinthian helmet, medieval helmet, beard, mustache, shield in his hand, two swords, curved sword, oversized sword, bare legs, bare chest, muscle-shaped breastplate, horse, blood, childish face, text.
-```
-
-### André a pé, com a spatha e o elmo
-*Anexar a imagem dele com a armadura romana.*
-```
-The attached image shows the main character in his Roman armor. Create a new illustration of the SAME man with the SAME armor: same face, same thick eyebrows, same dark brown eyes, same silver scale armor, same dark shoulder guards laced in blue, same crimson cloak, same art style. Now he is on foot, wearing the helmet, sword in hand, in the middle of a fight.
-
-Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, torchlight against a dark stormy evening, light rain, sparks and wet reflections on the metal. Vertical 2:3 format. ONE main figure, whole body visible from head to boots.
-
-SUBJECT: a young Roman nobleman, 18 years old, 1.85 meters tall, broad shoulders, strong and athletic, clean-shaven, in Luoyang, China, year 189.
-
-HELMET, on his head: a Roman legionary helmet of polished iron with bronze details, 2nd century, with a wide neck guard, a reinforced brow band and two hinged cheek guards that leave the whole face clearly visible: eyes, nose, mouth and chin. On top, a tall crest of dense crimson horsehair running from front to back. On each side of the crest, one long upright crimson feather, fixed in a small bronze tube. A few strands of his dark hair show under the brow band.
-
-FACE: focused and fierce, eyebrows low, eyes locked on an opponent in front of him, just beyond the viewer. A thin confident smile at one corner of the mouth: he is enjoying this.
-
-POSE: a low, balanced fighting stance, left foot forward, knees bent, wet sand flying from under his back boot. His right hand holds a long straight Roman cavalry sword, 90 centimeters of double-edged blade, drawn back at shoulder height with the point aimed forward, ready to thrust. His left hand is open and extended in front of him for balance. The crimson cloak swings behind him with the movement.
-
-ARMOR AND CLOTHES: silvered iron scale armor to the hips, silver medallion on the chest, dark lamellar shoulder guards, leather belt with the silver eagle buckle, leather strips over a crimson knee-length tunic, midnight blue sleeves tied at the forearms under leather bracers, dark wool trousers, iron greaves, leather boots. Everything wet and splashed with sand.
-
-SETTING: the training yard of the Roman embassy in the rain, bronze braziers burning along the wall, a broken wooden training post behind him. Out of focus in the background, a row of Roman legionaries leaning on their large curved red shields, watching. Beyond the wall, the straight grey tiled roofs of Luoyang.
-
-Avoid: closed face helmet, Greek Corinthian helmet, gladiator helmet, helmet covering the eyes, crest from side to side, beard, mustache, bare arms or bare chest, muscle-shaped breastplate, medieval plate armor, samurai armor, oversized sword, curved sword, childish face, blood, corpses, red paper lanterns, text.
-```
-
 ### André de armadura romana e elmo, a pé
 *Anexar a imagem dele de armadura romana.*
 ```
@@ -222,29 +180,51 @@ Avoid: coat, cape, lipstick, cleavage, fear or tears on her face, chains, blood 
 ```
 
 ## Titus
+*Anexar a imagem oficial do André.*
 ```
-Photorealistic portrait photograph, natural light, realistic skin texture with age, vertical 2:3 format.
+The attached image shows a young man. Create a new illustration of his FATHER: a different, much older man with the same family face, in the same art style.
 
-A man of 63, 1.84 meters tall, a retired Roman general of Briton origin, still broad-shouldered and athletic for his age. Short grey hair, clean-shaven, weathered sun-lined skin, a clear old scar on the chin. Warm brown eyes with deep laughter lines. Straight nose and strong jaw: the same face as his son, forty-five years older. He is in the middle of a bad joke, eyebrows raised, about to laugh at it himself.
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, cold clear morning light with warm sun from one side. Vertical 2:3 format. ONE man only.
 
-CLOTHES: a simple cream Roman tunic, a heavy dark red military cloak pinned at the shoulder with a silver brooch, a worn leather belt, scarred forearms and big calloused hands.
+SUBJECT: a Roman general, 63 years old, of Briton origin, ambassador of Rome in Luoyang, China, year 189. Seen from the knees up, facing the viewer.
 
-SETTING: a sandy training yard in a walled Roman house in Luoyang, China, year 189, cold clear morning light, wooden training posts out of focus behind him.
+FACE: the same face as his son, forty-five years later. Same long oval shape, same strong jaw, same thick straight eyebrows, now grey, same almond-shaped brown eyes, same nose. Weathered, sun-lined skin, deep laughter lines around the eyes and mouth, a clear old scar on the chin. Clean-shaven. He looks his age and he looks strong.
 
-Avoid: beard, bald head, golden muscle cuirass, laurel wreath, statue-like pose, fantasy armor, anime or painted look, text.
+EXPRESSION: in the middle of a very bad joke, one eyebrow raised, a wide crooked grin, about to laugh at it before everybody else. The same crooked smile as his son. Warm, noisy, impossible to dislike. Only the eyes of an old soldier, awake and careful, tell the rest.
+
+HAIR: short, thick, iron grey turning white at the temples, cut in the Roman military style.
+
+BODY AND POSE: 1.84 meters tall, still broad-shouldered and athletic, big calloused hands, scarred forearms. His right fist rests on his hip. His left hand holds a small carved wooden soldier between two fingers, showing it to the viewer as if it were the punchline.
+
+CLOTHES: a simple cream-colored wool Roman tunic, dark wool trousers, a heavy dark red military cloak pinned at the right shoulder with a round silver brooch, a worn wide leather belt with a plain silver buckle, old boots. No armor.
+
+SETTING: the sandy training yard inside the Roman embassy, wooden training posts, a rack with red shields. Through an open door behind him, a room with a large table of sand and rows of small wooden soldiers.
+
+Avoid: beard, mustache, bald head, weak or tired old man, long hair, golden muscle breastplate, laurel crown, white toga, statue-like pose, Asian features, medieval clothes, text.
 ```
 
 ## Helena
+*Anexar a imagem da Ishtar.*
 ```
-Photorealistic portrait photograph, natural light, realistic skin texture, vertical 2:3 format.
+The attached image shows a young woman. Create a new illustration of her MOTHER: a different woman with the same family beauty, in the same art style.
 
-An aristocratic Greek woman from Alexandria, 45 years old but looking about thirty, 1.70 meters tall, graceful and perfectly composed. Black hair with a soft wave, parted in the middle and pinned up in a classical Greek style with fine gold ornaments. High cheekbones, fine straight nose, dark brown eyes. A gentle, warm smile that nobody would dare to contradict, and a trace of homesickness in the eyes.
+Anime illustration for adults, clean sharp lineart, rich cel shading, soft deep shadows, pale golden autumn light. Vertical 2:3 format. ONE woman only.
 
-CLOTHES: a long white Greek dress with delicate folds, a pale blue wool mantle over one shoulder, gold earrings. On her right hand, a large ancient gold ring engraved with the profile of a young king with wavy hair.
+SUBJECT: an aristocratic Greek woman from Alexandria, 45 years old, who looks about thirty, wife of the Roman ambassador in Luoyang, China, year 189. Seen from the knees up, turned slightly to one side, looking at the viewer.
 
-SETTING: a small walled garden with olive trees touched by frost, in Luoyang, China, year 189, pale autumn sunlight.
+FACE: a mature, noble, classical Greek beauty. The same oval face, same fine straight nose, same dark eyebrows and dark brown eyes as her daughter, but softer and wiser, with very fine lines at the corners of the eyes. Natural lips. Light olive skin.
 
-Avoid: Chinese silk clothes, grey hair, heavy makeup, crown, revealing clothes, fantasy dress, anime or painted look, text.
+EXPRESSION: a warm, gentle smile that nobody would dare to contradict. Perfect composure, and behind it, only in the eyes, a grief that she is hiding from her guests.
+
+HAIR: black with a soft wave, parted in the middle and gathered low at the nape in the classical Greek style, held by a thin gold band and small gold pins, a few loose waves at the temples.
+
+BODY AND POSE: 1.70 meters tall, slender, graceful, a straight and calm posture. One hand holds the branch of a small olive tree with great care. The other rests over her heart, where a large ancient gold ring is clearly visible, engraved with the profile of a young king with wavy hair.
+
+CLOTHES: an elegant, fully covering long Greek dress in ivory white wool with many delicate folds, pinned at the shoulders with gold brooches, long sleeves underneath against the cold, and a pale blue wool mantle over one shoulder and around the waist. Small gold earrings. A narrow black ribbon tied around her left wrist, discreet, almost hidden by the sleeve.
+
+SETTING: a small walled garden with young olive trees touched by the first frost, fallen leaves, a white stone bench, Roman columns on one side and the grey tiled roofs of Luoyang above the wall on the other.
+
+Avoid: Chinese silk clothes, grey hair, girl or teenager look, heavy makeup, lipstick, crown, cleavage, bare legs, transparent fabric, sad crying face, fantasy dress, text.
 ```
 
 ## Os quatro juntos

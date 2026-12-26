@@ -293,7 +293,7 @@ Vale o protocolo geral de narração. Só para este universo:
 ## 10. Capítulo 1
 
 - **Direção do jogador:** a história começa uma semana antes da queda, com a vida normal. André convive com o pai, a mãe, a irmã e os amigos. No domingo há pedidos de casamento para ele, e à noite vem a tragédia (ver `A embaixada romana - Daqin Di.md`).
-- **[PROPOSTA]** A semana é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. Nos últimos dias, chega a notícia de que Cao Cao tentou matá-lo e fugiu.
+- **[PROPOSTA]** A semana é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. Cao Cao já é procurado, e a história dele corre em paralelo.
 - **[PROPOSTA]** A embaixada de 166 vira um prólogo curto ou uma história contada por Titus durante a semana.
 - Depois vêm a estrada, a emboscada, a fogueira e o silêncio de Cao Cao. A casa de Lü Boshe abre o Capítulo 2, como no romance, e **André participa do massacre** ao lado de Cao Cao e Chen Gong (decisão do jogador).
 
