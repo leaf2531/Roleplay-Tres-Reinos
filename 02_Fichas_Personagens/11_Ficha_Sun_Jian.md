@@ -2,6 +2,9 @@
 ### Ficha curta — O Filho de Daqin
 *Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
 
+![Sun Jian, atrás da filha](Imagens/Sun%20Jiang.png)
+*Sun Jian em 189, com 38 anos, atrás da filha, Sun Jiang.*
+
 ## I. Identidade
 - **Idade:** 38 anos em 189. Nas fontes, seria uns quatro anos mais novo; mudou para ter uma filha de 20.
 - **De onde vem:** do sul, da terra de Wu. Dizem que descende de Sun Tzu. Governa Changsha.

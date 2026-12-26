@@ -4,6 +4,9 @@
 
 # PARTE 1. WANG YUN (Zishi)
 
+![Wang Yun](Imagens/Wang%20Yun.png)
+*Wang Yun em 189, com 52 anos, e a espada das sete joias.*
+
 ## I. Identidade
 - **Idade:** 52 anos em 189, nascido em 137. De Taiyuan, no norte, de família de altos funcionários. Entrou no serviço público aos 19.
 - **O que é:** ministro da corte. Sorri para Dong Zhuo todos os dias e procura quem o mate.
@@ -26,6 +29,9 @@
 - **O defeito:** é justo e não sabe perdoar. Consegue enganar um tirano, e não consegue poupar um inimigo rendido.
 
 # PARTE 2. DIAO CHAN
+
+![Diao Chan](Imagens/Diao%20Chan.png)
+*Diao Chan em 189, com 21 anos.*
 
 ## I. Identidade
 - **Idade:** 21 anos em 189. No romance ela tem 16 quando entra no plano; **aqui é adulta desde o começo**, e tem 24 em 192.
