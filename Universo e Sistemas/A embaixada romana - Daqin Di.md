@@ -4,7 +4,7 @@
 
 ## 1. O lugar
 - **Nome:** Daqin Di, a residência de Daqin. É assim que a cidade a chama.
-- **Onde:** no bairro dos nobres, vizinha das grandes famílias.
+- **Onde:** no bairro dos nobres, entre a casa dos Cao, a oeste, e a dos Yuan, a leste.
 - **O que é:** uma mansão chinesa adaptada, com uma villa romana dentro e as defesas de um pequeno forte.
 - **O que garante o tratado:** é solo romano, com guarda própria.
 
@@ -42,7 +42,7 @@ Cerca de 200 pessoas.
 ## 6. A fama na cidade
 - Tudo ali vira assunto: os banhos quentes, os banquetes, os treinos da centúria, o luxo da família.
 - **Por dentro:** arquitetura diferente de tudo o que há na China e objetos de muitos povos, como peles e couros de animais exóticos, crânios, armas e pergaminhos.
-- A villa terá uma ficha só dela.
+- A planta, os cômodos e os prompts de imagem estão em `A villa de Daqin Di.md`.
 
 ## 7. Titus e Dong Zhuo
 - Lutaram em lados opostos em Dunhuang, em 163. Dong Zhuo era um jovem oficial na muralha.
