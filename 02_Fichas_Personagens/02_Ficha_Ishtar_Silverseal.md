@@ -1,6 +1,6 @@
 # ISHTAR SILVERSEAL
 ### Ficha de personagem — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, 23 anos, antes do Capítulo 1. A ficha diz quem ela é no começo; os capítulos dizem quem ela vira, e os capítulos mandam.*
+*Estado de referência: outono de 189, 23 anos, antes do Capítulo 1. A ficha diz quem ela é no começo; os capítulos dizem quem ela vira, e os capítulos mandam.*
 
 ![Ishtar](Imagens/Ishtar.png)
 
@@ -78,7 +78,7 @@ Desde que os dois são amantes, em 189, o que acontece com uma mulher que se env
 - **André não suspeita.** Alguém próximo dele, sim: Guo Jia **[PROPOSTA]**. Sabe e não conta ao melhor amigo.
 
 ### O grampo de prata
-*Fim do verão de 189, poucas semanas antes do Capítulo 1.*
+*Fim do verão de 189, poucas semanas antes do Capítulo 1. Esta cena existe só na ficha e nunca é narrada na história.*
 
 Faltava um grampo de prata.
 
@@ -171,6 +171,7 @@ Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, ci
 ## XIII. O limite
 - **O que ela nunca faria, em 189:** mentir para André sobre algo grave.
 - **[PROPOSTA] A brecha:** ela não considera mentira aquilo que ele não perguntou.
+- **Se ele perguntar** sobre a cantora, ela conta a verdade, sem pedir desculpa.
 
 ## XIV. A rede na corte
 - Criados que ouvem tudo.
@@ -181,4 +182,15 @@ Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, ci
 - **As contas da embaixada** passam por ela. Já governa a casa sem o título e sabe quem deve a quem na cidade.
 - **As esposas dos nobres:** recebe-as com chá, música e perguntas que não parecem perguntas.
 - **Weiqi,** o jogo de tabuleiro dos nobres: quase ninguém a vence.
-- **Lê** e aprecia o jardim das oliveiras.
+- **Lê** no jardim das oliveiras:
+  - história: reis, quedas e sucessões, para saber onde os outros erraram;
+  - os legistas chineses, como Han Fei, sobre governar gente em quem não se confia;
+  - poesia grega, escondida, o único gosto que tem vergonha de admitir;
+  - relatórios e cartas dos outros, nem todos endereçados a ela.
+- **O sangue de Alexandre** é, para ela, uma história bonita da mãe. Não precisa de um antepassado para se achar superior.
+
+## XVI. Como narrar
+- Terceira pessoa, com os pensamentos dela entre parênteses, nas cenas sem André. Nas cenas com ele, só o que ele vê e ouve.
+- A ironia vem antes do aviso, e a falta dela é o aviso.
+- O carinho e a crueldade dela são reais ao mesmo tempo. O narrador mostra os dois e não escolhe.
+- André não sabe da cantora. Um detalhe estranho pode aparecer; a explicação, só se ele perguntar.
