@@ -10,7 +10,16 @@
 
 ## II. Aparência e corpo
 - Cabelo preto curto, à romana, barba feita, olhos castanhos, traços ocidentais.
-- Alto e forte, mas rápido.
+- 1,85 m, forte e rápido. Destaca-se em qualquer sala, e ainda olha para cima diante de Lu Bu.
+- **Roupa, em camadas:** calças por baixo, herança bretã da família; por cima, a roupa de um nobre chinês; e uma túnica romana sobre tudo. Os três povos dele, um em cima do outro.
+- **Presença:** quando ele entra, a sala fica mais alegre. Por isso assusta tanto o dia em que ela fica muda.
+
+| Cicatriz | Onde | De quem |
+|---|---|---|
+| Garras do tigre | Peito | Da caçada com Zhang Liao. Ele conta uma versão diferente para cada mulher |
+| Um corte | Braço direito | De Zhang Liao, na briga que veio depois do tigre |
+| Um corte | Ombro | De He Zhao, no duelo |
+
 - Para de envelhecer aos 20 anos, em 191.
 
 ## III. Como luta
