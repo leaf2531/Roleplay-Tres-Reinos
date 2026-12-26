@@ -100,3 +100,9 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 ## VIII. Voz e trato
 - **Humor:** escandaloso. Piada suja, risada alta, cantoria. Quando ele fica quieto e sorri, a cólera está chegando.
 - **Com quem está abaixo dele:** próximo. Sabe o nome dos servos, dos soldados e dos filhos deles. Eles o amam, e por isso perdoam demais.
+
+## IX. Prazeres e feridas
+- **Mulheres:** encanta e não promete nada. É honesto, generoso e vai embora de manhã. Quando amar de verdade, a diferença vai aparecer.
+- **Vinho:** bebe muito e nunca perde o controle. Ele e Guo Jia derrubam a mesa inteira e ainda lembram quem disse o quê.
+- **A ferida:** desde a noite da morte dos pais, não consegue chorar. Ri, bebe e luta, e o luto não sai.
+- **O que despreza:** covardia e incompetência. A covardia, porque ele mesmo fugiu naquela noite e não se perdoa. A incompetência, porque acredita que faria melhor no lugar de quem manda.
