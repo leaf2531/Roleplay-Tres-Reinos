@@ -68,6 +68,25 @@ Só em si mesmo. Não reza, não teme presságio e usa a fé dos outros quando e
 ### O pai
 Titus era o mestre e o melhor amigo dele. Conversavam de igual para igual, com humor. Não havia nada mal resolvido entre os dois, e é por isso que a morte dele não tem consolo.
 
+### A mãe
+Helena era profundamente aristocrática. Ensinou a ele e a Ishtar:
+- bons modos e como se portar na alta sociedade
+- a cuidar do povo, para que o povo cuide deles
+- a convencer nobres a apoiá-los
+- a usar o charme e a elegância como arma
+- a viver bem: aproveitar a vida sem estragar o corpo. É daí que vem o homem que bebe muito e nunca perde o controle
+
+### Ishtar
+- Inseparáveis desde sempre, melhores amigos. Os dois se amam mais do que qualquer outra coisa.
+- **O segredo:** são amantes. Começou em 189, com os dois já adultos, ele com 18 anos e ela com 23. Antes disso eram só irmãos, e nenhuma cena, lembrança ou insinuação de antes dessa idade diz outra coisa.
+- Deixá-la no palácio é a pior coisa que ele já fez.
+
+### Cao Cao, antes da adoção
+O pai de Cao Ang, amigo dos pais dele, um tio divertido. André mal reparava nele. É na estrada, depois da fuga, que o vê de verdade pela primeira vez.
+
+### Tong Yuan
+André nunca o venceu, e quer encontrá-lo para resolver isso. Zhao Yun (Zilong) é o aluno que veio depois, e a rivalidade entre os dois nasce daí: qual deles é o verdadeiro herdeiro da lança do mestre.
+
 ### A fama
 - O estrangeiro encantador: convidado para tudo.
 - Aos 18 anos, já conhecido como libertino. Gosta de mulheres, vinho, riqueza e vida boa, e não esconde.

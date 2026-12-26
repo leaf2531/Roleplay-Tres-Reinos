@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 9, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 10, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -76,7 +76,8 @@ André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. 
 
 ### 3.2 A mãe
 **Helena.** O nome é o mesmo das mães de André nos outros universos, uma coincidência que atravessa todos os roleplays. Nenhum personagem sabe disso, e a narração não comenta.
-**[PROPOSTA]** Grega de Alexandria, filha de comerciantes do Mar Vermelho. Isso explica o nome do filho (André vem do grego *Andreas*), a rota por mar e a cultura dele.
+Profundamente aristocrática. Educou os dois filhos para a alta sociedade: modos, charme, política e cuidado com o povo.
+**[PROPOSTA]** Grega, de uma família nobre de Alexandria. Isso explica o nome do filho, que vem do grego *Andreas*.
 
 ### 3.3 A embaixada de 166
 - **O fato histórico:** as crônicas Han registram a chegada, em 166, de enviados de "Andun, rei de Daqin", nome dado a Marco Aurélio. Vieram pelo sul, por Rinan (atual Vietnã), com marfim, chifre de rinoceronte e casco de tartaruga. O cronista desconfiou, porque os presentes não tinham nada de raro. Nenhuma fonte romana menciona a missão.
@@ -119,7 +120,8 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 
 **André e Ishtar**
 - Rivais e inimigos que se amam, os dois ambiciosos, como no Fairy Tail. Se vier à tona, é um escândalo capaz de derrubar os dois.
-- **O romance começa quando se reencontram, já adultos e em lados opostos.** Antes de 189 eram só irmãos, e nenhuma lembrança da infância ou da adolescência tem outro sentido.
+- **São amantes em segredo desde 189**, com os dois já adultos: ele com 18 anos, ela com 23. Antes disso eram só irmãos, e nenhuma cena, lembrança ou insinuação da infância ou da adolescência diz outra coisa.
+- A morte dos pais os separa poucos meses depois. Quando se reencontrarem, estarão em lados opostos.
 - **O choque natural:** no romance, Cao Cao toma a custódia do imperador em 196. Se o imperador estiver com Ishtar, o pai adotivo de André e a irmã dele querem a mesma coisa.
 - **A vingança roubada:** Lu Bu mata Dong Zhuo, mas foi Ishtar quem pôs a arma na mão dele.
 
@@ -214,7 +216,7 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 - **Cao Ang.** Filho mais velho de Cao Cao, alguns anos mais novo que André **[PROPOSTA]**. No romance, morre em 197 salvando o pai.
 - **Sun Ce.** Quatro anos mais novo. Conheceu André nas visitas de Sun Jian à capital.
 - **Yuan Tan.** Filho de Yuan Shao, conhecido da corte.
-- **Zhao Yun.** Do norte. Os dois se conhecem na guerra, como iguais, e com a mesma escola de lança.
+- **Zhao Yun.** Do norte. Os dois se conhecem na guerra, como iguais, com a mesma escola de lança e uma rivalidade: qual deles é o herdeiro de Tong Yuan.
 - **Tong Yuan.** O mestre, a última pessoa viva que ajudou a criar André.
 
 ### 6.1 A adoção aos 18 anos
