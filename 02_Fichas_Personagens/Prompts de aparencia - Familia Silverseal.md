@@ -30,6 +30,47 @@ SETTING: a dark lacquered hall in Luoyang at night, purple silk curtains, bronze
 Avoid: coat, cape, cloak, lipstick, silver or white hair, grey or purple eyes, European candelabra, cleavage, bare legs, slit skirt, European gown, lace, corset, choker, glowing magic chains, Japanese kimono, text.
 ```
 
+### Ishtar, cena 1: os pedidos de casamento
+```
+Anime illustration, clean sharp lineart, rich cel shading, warm afternoon light through lattice windows, horizontal 3:2 format.
+
+The same woman as in the attached image, same face, same high black ponytail with purple ribbon, dark brown eyes, natural lips. She is 23 years old. She sits very straight on a low lacquered seat at the side of a grand reception hall in Han dynasty Luoyang, year 189, holding a small porcelain-white cup with both hands. She smiles with perfect courtesy, but her eyes are cold and fixed on a guest. A thin crack runs down the cup under her fingers.
+
+CLOTHES: a formal Han dynasty robe in dark plum silk with silver embroidery, high crossed collar, wide sleeves covering her arms, a white silk sash, gold hairpin and amethyst earrings.
+
+AROUND HER: in the center of the hall, two richly dressed governors bow and present lacquered gift boxes. Behind them, an adult noblewoman in a pale green robe lowers her eyes and blushes. A huge tiger skin hangs on the wall. The floor is a Roman mosaic map of the world.
+
+Avoid: coat, cape, lipstick, cleavage, bare legs, red lanterns, Japanese kimono, European candelabra, text.
+```
+
+### Ishtar, cena 2: a mesa de areia
+```
+Anime illustration, clean sharp lineart, rich cel shading, single oil lamp in a dark room, strong shadows, vertical 2:3 format.
+
+The same woman as in the attached image, same face, same black hair and purple ribbon, dark brown eyes, natural lips. She is 23 years old. Late at night, she leans over a large wooden table filled with sand, shaped into hills, a river and a walled city. Small carved wooden soldiers stand on it in formation. One hand rests flat on the edge of the table, the other pushes a single cavalry piece behind the enemy line with one fingertip. The lamp lights her face from below. She looks amused, focused and dangerous, as if she had just found the move that ends the war.
+
+CLOTHES: a simple indoor Han dynasty robe in deep purple wool with a black collar, closed at the neck, the wide sleeves tied back with a cord to free her hands. Her ponytail has slipped over one shoulder. No jewelry except a thin gold hairpin.
+
+SETTING: a small study in a Roman house in Luoyang, year 189, scrolls and leather-bound books on the shelves, an old legionary shield on the wall, a dark window with falling leaves.
+
+Avoid: coat, cape, lipstick, cleavage, modern miniatures, chess pieces, glowing magic, text.
+```
+
+### Ishtar, cena 3: diante do tirano
+```
+Anime illustration, clean sharp lineart, rich cel shading, cinematic composition, torchlight and drifting smoke, horizontal 3:2 format.
+
+The same woman as in the attached image, same face, same black hair, dark brown eyes, natural lips. She is 23 years old. She stands alone in the middle of an enormous dark throne hall in the imperial palace of Luoyang, year 189, seen from behind the throne so that she faces us. Her ponytail is half undone, there is soot on her cheek and on the torn hem of her purple silk robe, but her back is straight, her chin is raised and she wears the same small confident smirk. Her hands are calmly folded inside her wide sleeves.
+
+IN THE FOREGROUND: the massive dark silhouette of a heavy warlord sitting on the steps of the throne, broad back and fur collar, one hand on a sword, leaning forward to listen to her.
+
+AROUND HER: two lines of armored soldiers with halberds pointed at her. Through the open doors behind her, part of the city burns under a black sky.
+
+DETAILS: she is small in the enormous hall, but every line of the image leads to her and she is the brightest point of the scene.
+
+Avoid: coat, cape, lipstick, cleavage, fear or tears on her face, chains, blood on her body, glowing magic, text.
+```
+
 ## Titus
 ```
 Photorealistic portrait photograph, natural light, realistic skin texture with age, vertical 2:3 format.

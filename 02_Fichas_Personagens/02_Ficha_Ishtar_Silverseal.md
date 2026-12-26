@@ -2,6 +2,8 @@
 ### Ficha de personagem — O Filho de Daqin
 *Em construção. Base registrada durante a ficha do André; as perguntas dela ainda vêm.*
 
+![Ishtar](Imagens/Ishtar.png)
+
 ## Como Ishtar governa
 Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são para o narrador: ninguém no mundo da história fala assim.
 
