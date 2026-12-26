@@ -52,6 +52,16 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
 - Quando ri de verdade, encosta a cabeça na mesa e suja a roupa de comida.
 - Vive cercado de música.
 - Gosta de caça desde menino.
+- **Pai alegre e marido infiel.** Brinca com os filhos e esquece promessas. A senhora Ding sabe de tudo.
+
+### Com Titus
+- **A mesa de areia:** brigam por causa de Sun Tzu contra os generais romanos. Cao Cao vai escrever o comentário mais famoso sobre Sun Tzu. Titus acha que é só diversão, e ele aprende Roma jogando.
+- **A caça:** longe da cidade, falam do que não se diz nela.
+- **Os filhos:** Titus se preocupa com André em voz alta, e Cao Cao escuta e guarda. É por aí que ele sabe o que o pai teme no filho.
+
+### Com Yuan Shao
+- Amigos de infância que já competem. Yuan Shao se acha superior pelo sangue; Cao Cao o acha indeciso. Riem juntos.
+- As casas dos dois cercam Daqin Di, uma de cada lado.
 
 ## VII. A juventude
 - Fingiu um ataque diante do tio que o denunciava, para que o pai nunca mais acreditasse no homem. Funcionou.
@@ -60,6 +70,7 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
 
 ## VIII. No Capítulo 1
 1. Uma semana comum de vizinho: risos, vinho e perguntas sobre Roma.
+   - **Um lampejo do lobo:** uma frase gentil demais sobre alguém que o ofendeu. Só Ishtar nota. O leitor ri junto e estranha depois.
 2. Wang Yun lhe entrega a espada das sete joias. Ele tenta matar Dong Zhuo, falha e foge a cavalo.
 3. **Ishtar não sabia de nada,** e fica furiosa por não ter previsto. É a única vez em que ele a surpreendeu.
 4. Preso em Zhongmu, é reconhecido e solto pelo magistrado Chen Gong, que larga o cargo para segui-lo.
