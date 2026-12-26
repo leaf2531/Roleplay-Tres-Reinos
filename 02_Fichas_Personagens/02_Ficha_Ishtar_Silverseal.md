@@ -56,7 +56,21 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 ## VIII. O pai
 - Adora Titus e quer provar que ele errou. A frase da mesa de areia ficou: ele já esqueceu, ela não.
 
-## IX. A rede na corte
+## IX. André
+- **Em público:** implica com ele o tempo todo. A ironia é o disfarce: todos riem dos irmãos que não se largam, e ninguém olha duas vezes.
+- **A sós:** possessiva. Quer saber onde ele estava, com quem e por quê. Ele encanta mulheres e não promete nada a nenhuma; ela sabe o nome de todas.
+- **De onde vem:** perdê-lo é o maior medo dela, e a única coisa que ela não consegue calcular. Então vigia.
+- O romance começou em 189, com os dois adultos (ficha do André, VII).
+
+## X. A mãe
+- Cúmplices que competem um pouco. Helena ensinou, Ishtar passou à frente, e as duas sabem.
+- Helena apoia o romance dos dois.
+
+## XI. O que ela não sabe
+- **Que não envelhece.** Não faz ideia. Tem 23 anos, aparenta 20 e acha que puxou à mãe, que aos 45 aparenta 30 **[PROPOSTA]**.
+- **Que Helena já reparou,** vê nisso um sinal de grandeza e não lhe contou.
+
+## XII. A rede na corte
 - Criados que ouvem tudo.
 - As esposas dos nobres, amigas de Helena.
 - **Wang Yun**, que a conhece desde menina por causa de Diao Chan.

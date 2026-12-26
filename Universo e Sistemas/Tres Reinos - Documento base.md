@@ -103,7 +103,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 - É a mesma Ishtar: sagaz, ardilosa, ambiciosa, paciente. Não é vilã nem vítima.
 - **[PROPOSTA] Nascimento:** em 166, no caminho para a China, cinco anos antes dele. Tem 23 anos em 189. O nome é o da deusa da Mesopotâmia, terra que o pai tinha acabado de atravessar em guerra.
 - **Aparência:** cabelo preto e olhos castanhos, como André.
-- Também não envelhece. **[PROPOSTA]** Parou aos 20, em 186: quando a história começa, já faz três anos, e só ela reparou.
+- Também não envelhece. **[PROPOSTA]** Parou aos 20, em 186: quando a história começa, já faz três anos. Ela não faz ideia; só Helena reparou, e guarda segredo.
 
 **No palácio**
 - Manda André fugir e fica. Ele sabe que ela está viva e teve de deixá-la.
