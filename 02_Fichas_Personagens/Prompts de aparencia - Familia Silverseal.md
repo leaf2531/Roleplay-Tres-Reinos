@@ -21,13 +21,13 @@ Anime illustration, clean sharp lineart, rich cel shading, dramatic candlelight,
 
 The same woman as in the attached image, with the same face, the same expression and the same hairstyle, now living in Han dynasty China in the year 189. She is an adult, 23 years old, 1.74 meters tall, with a mature, statuesque figure.
 
-HAIR AND FACE: jet-black glossy hair, extremely long, in a high ponytail tied with a deep purple silk ribbon, with heavy bangs and loose strands framing the face. Dark brown eyes, half closed, calm and superior. Thin arched eyebrows, deep purple lips, a small confident smirk. Chin slightly raised, looking down at the viewer as if she had already won.
+HAIR AND FACE: jet-black glossy hair, extremely long, in a high ponytail tied with a deep purple silk ribbon, with heavy bangs and loose strands framing the face. Dark brown eyes, half closed, calm and superior. Thin arched eyebrows, natural bare lips with no lipstick, a small confident smirk. Chin slightly raised, looking down at the viewer as if she had already won.
 
-CLOTHES: an elegant, fully covering Han dynasty noblewoman's robe in deep purple silk, with a crossed collar closed high at the neck, long wide sleeves and a skirt that reaches the floor. Fine gold embroidery of clouds and phoenixes along the collar, sleeves and hem. A wide black and gold sash at the waist with a jade ornament and thin gold chains with small amethyst drops. Over the robe, a long black silk outer coat with a dark red lining, resting on her shoulders, with gold embroidery on the shoulders. A gold and amethyst hairpin, long amethyst earrings.
+CLOTHES: an elegant, fully covering Han dynasty noblewoman's robe in deep purple silk, with a crossed collar closed high at the neck, long wide sleeves and a skirt that reaches the floor. Fine gold embroidery of clouds and phoenixes along the collar, sleeves and hem. A wide black and gold sash at the waist with a jade ornament and thin gold chains with small amethyst drops. No outer coat: the wide purple sleeves and shoulders of the robe are fully visible, with a thin white inner layer showing at the collar and cuffs. A gold and amethyst hairpin, long amethyst earrings.
 
 SETTING: a dark lacquered hall in Luoyang at night, purple silk curtains, bronze oil lamps, a round lattice window with the full moon behind it.
 
-Avoid: silver or white hair, grey or purple eyes, cleavage, bare legs, slit skirt, European gown, lace, corset, choker, glowing magic chains, Japanese kimono, text.
+Avoid: coat, cape, cloak, lipstick, silver or white hair, grey or purple eyes, European candelabra, cleavage, bare legs, slit skirt, European gown, lace, corset, choker, glowing magic chains, Japanese kimono, text.
 ```
 
 ## Titus
