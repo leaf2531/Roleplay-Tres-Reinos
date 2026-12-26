@@ -56,14 +56,36 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
 - **No domingo**, famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
 - **De quem foi a ideia** de receber todas no mesmo dia fica para a narrativa.
 - **Ishtar** recebe cada uma com perfeição e acha o defeito de todas.
-- **A pretendente que o leitor vai lembrar** é a que quer mesmo casar com André: **a filha mais velha de Sun Jian, 20 anos**, personagem nossa. Não é Sun Shangxiang, que ainda é criança.
+- **A pretendente que o leitor vai lembrar** é a que quer mesmo casar com André: **Sun Jiang, a filha mais velha de Sun Jian, 20 anos**, personagem nossa. *Jiang* é "rio". Não é Sun Shangxiang, que ainda é criança.
   - Fala de barcos, rios e guerra, e trata o pedido como negócio.
   - Sabe que o papel dela, como mulher, é casar, e aceita isso. Para ela, é mais que uma honra casar com um homem cujo legado atravessa outro império, muito maior.
+  - **O que o pai quer:** o ouro romano. Tem exército e falta dinheiro para alimentá-lo.
   - **[PROPOSTA]** Sun Jian tem 38 anos aqui, em vez dos 34 das fontes, para ter uma filha dessa idade.
-- **Cai Yan (Wenji),** filha do erudito Cai Yong, poeta e musicista, é uma das candidatas (ideia do jogador). As fontes dão o nascimento por volta de 170 ou de 178; aqui vale a data mais antiga, e ela tem **19 anos**. O pai foi obrigado por Dong Zhuo a servi-lo.
 - **As outras famílias,** com moças inventadas, todas adultas:
   - **Ma Teng,** da fronteira oeste: uma filha que cavalga melhor que os guardas. O pai conhece Dong Zhuo e avisa Titus em voz baixa.
   - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.
   - **Gongsun Zan,** do nordeste e da Coreia: uma irmã e presentes que ninguém viu na capital.
 - **Idade das pretendentes:** todas têm 18 anos ou mais.
 - **[PROPOSTA]** A tentativa de Cao Cao contra Dong Zhuo e a fuga dele acontecem nos últimos dias dessa semana.
+
+### Prompt de aparência: Sun Jiang
+*Não precisa de imagem anexada.*
+```
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep soft shadows, warm golden afternoon light entering through tall lattice windows. Vertical 2:3 format. ONE woman only.
+
+SUBJECT: a Chinese noblewoman, 20 years old, eldest daughter of a southern general, in Luoyang, Han dynasty China, year 189. She stands in the middle of a great reception hall, on a Roman mosaic floor that shows a map of the known world. Seen from head to feet, facing the viewer.
+
+FACE: an adult woman with a strong, elegant beauty. Oval face with a defined jaw, sun-warmed skin, high cheekbones, straight dark eyebrows, a small straight nose, full natural lips without lipstick. Dark brown eyes, direct and calculating, like a merchant captain judging a good ship. A small, satisfied, confident smile: she has seen what she came to buy, and she approves.
+
+HAIR: black, long and heavy, half gathered in a high knot fixed with two plain silver pins shaped like oars, the rest falling straight down her back to the waist.
+
+BODY AND POSE: 1.70 meters tall, athletic, with the firm posture of someone who grew up standing on boats. Hands joined formally in front of her inside the wide sleeves, chin level, shoulders back. She stands exactly on the part of the mosaic where the sea ends and the city of Rome begins.
+
+CLOTHES: a formal, fully covering Han dynasty robe in deep teal silk, crossed collar closed high at the neck, wide long sleeves, the hem touching the floor, embroidered along the borders with silver river waves and small fish. A pale cream inner layer at the neck and cuffs. A wide dark blue sash with a pendant of white jade. On one hand, a barely visible callus from a bow, and no rings.
+
+SETTING: a tall timber reception hall with dark columns, a huge tiger skin on the back wall, a rack with weapons from many peoples, elephant tusks. Out of focus behind her, lacquered gift chests with a stack of silk, and the broad silhouette of an armored southern general waiting with his arms crossed.
+
+THE FLOOR: a detailed Roman mosaic in small stones, blue seas, ochre lands, tiny ships and cities.
+
+Avoid: child or teenage look, shy or submissive expression, cleavage, bare shoulders, bare legs, slit skirt, lipstick, armor, weapons in her hands, giant earrings, crown, Japanese kimono, red paper lanterns, readable text.
+```
