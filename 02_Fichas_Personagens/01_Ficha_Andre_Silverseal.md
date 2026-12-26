@@ -117,6 +117,14 @@ André nunca o venceu, e quer encontrá-lo para resolver isso. Zhao Yun (Zilong)
 ### A filosofia sobre o conhecimento
 Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois de pôr aquilo em prática. Por isso os quatro estão pela metade: falta-lhe guerra, cidade e exército para poder virar a página.
 
+### A infância
+- **A doença (5 anos).** Quase morreu. Helena não saiu do lado dele, e Titus chorou na frente do filho. É a primeira lembrança que André tem do pai com medo.
+- **O mercado (7 anos).** Perdeu-se em Luoyang e passou um dia com gente pobre. Viu a fome pela primeira vez. Quando a mãe falava em cuidar do povo, ele já sabia de que cara ela estava falando.
+- **A legião de brinquedo.** Titus esculpiu soldados de madeira e montou um mapa de areia. Ali André aprendeu linha, reserva e suprimento, com Ishtar no comando do lado inimigo.
+- **As outras crianças.** Zombavam do estrangeiro, até ele bater em uma. Aprendeu que o medo resolve mais rápido que a conversa.
+- **A pior coisa que fez.** Feriu um amigo e não se arrependeu. Explicou ao pai, com toda a calma, por que tinha sido necessário. Foi a explicação, e não o ferimento, que assustou Titus.
+- **Ishtar, irmã mais velha.** Ensinou-o a ler latim e grego antes de qualquer mestre. Quando ele batia em alguém, era ela quem mentia por ele, com perfeição.
+
 ## VIII. Voz e trato
 - **Humor:** escandaloso. Piada suja, risada alta, cantoria. Quando ele fica quieto e sorri, a cólera está chegando.
 - **Com quem está abaixo dele:** próximo. Sabe o nome dos servos, dos soldados e dos filhos deles. Eles o amam, e por isso perdoam demais.
