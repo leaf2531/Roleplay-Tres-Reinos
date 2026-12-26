@@ -40,3 +40,25 @@ Ser impotente de novo. Na noite em que os pais morreram, ele só pôde fugir e d
 | **Cao Cao** | Pela autoridade | Sabe quando segurar e quando soltar, e usa isso como arma |
 | **Ishtar** | Com uma frase | Conhece-o desde o berço e também sabe provocar a fúria de propósito |
 | **Cao Ang** | Pela bondade | No romance, morre em 197 |
+
+## VI. Roma
+### A Roma dele
+- Os pais lhe contaram a verdade, inclusive as atrocidades. Ele a toma como exemplo total: para André, o império é o ápice da civilização, e a violência foi o meio de chegar lá.
+- O que ele cita: estabilidade, estradas, água, lei, vida boa nas cidades, povos conquistados que mantêm deuses e costumes e podem virar romanos.
+- **A prova que ele carrega no sangue:** a própria família era bretã, conquistada, e deu um general a Roma.
+- **O ponto cego:** é a visão de quem venceu dentro do império. Escravos, dácios, judeus e cartagineses contariam outra história, e outros personagens podem jogar isso na cara dele.
+- A mesma conta serve para a China: se o resultado for ordem, o massacre se explica. É a justificativa da cólera (V) em escala de Estado.
+
+### O modelo: Júlio César
+General, sedutor, escritor, ambicioso, clemente quando convinha. André admira a subida e conhece a queda: morto por homens em quem confiava.
+
+### O que sabe fazer
+| Área | Nível em 189 |
+|---|---|
+| Logística e acampamento | Forte na teoria e nos cálculos |
+| Disciplina e formação de tropas | Forte na teoria; falta comandar homens de verdade |
+| Cidades: traçado, água, esgoto, abastecimento, administração | Estudou a fundo |
+| Engenharia de cerco | Conhece, sem prática |
+
+### Fé
+Só em si mesmo. Não reza, não teme presságio e usa a fé dos outros quando ela serve. Se um dia o chamarem de escolhido do Céu, vai ver nisso uma ferramenta.
