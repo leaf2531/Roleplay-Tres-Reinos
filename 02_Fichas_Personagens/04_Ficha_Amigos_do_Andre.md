@@ -62,9 +62,11 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 
 ## II. Zhang Liao (Wenyuan)
 
+![Zhang Liao](Imagens/Zhang%20Liao.png)
+
 ### Quem é em 189
 - **Idade:** 20 anos. Homem da fronteira norte.
-- **Aparência:** a definir pela imagem do jogador.
+- **Aparência:** alto e forte, rosto sério, sobrancelhas grossas, olhos castanhos, sem barba. Cabelo preto em rabo de cavalo alto, preso por um anel de prata, com franja solta e uma faixa azul na testa. Armadura de placas de ferro escuro com bordas de couro, manto preto gasto, faixa vinho na cintura, um sabre curto e o *ji* com borla vermelha.
 - **O que é para André:** irmão de armas. Sabe exatamente o quanto ele é habilidoso.
 - **Voz:** pouca, seca e honesta. Frases curtas, sem rodeio de corte.
 - **O nome:** a família trocou Nie por Zhang, por vergonha. André sabe, e é o único. O homem que tem orgulho do próprio nome guarda a vergonha do outro.
@@ -103,3 +105,10 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 - A família se chamava Nie. Trocou o nome para Zhang para fugir da vergonha de um antepassado, Nie Yi.
 - Ding Yuan o contratou e o mandou à capital para servir He Jin, que o enviou ao norte para recrutar mais de mil homens.
 - Com He Jin morto e Dong Zhuo no poder, os soldados dele passaram para o exército de Dong Zhuo.
+
+## III. Cao Ang (Zixiu)
+
+### O que as fontes contam
+- Filho mais velho de Cao Cao com a concubina Liu, que morreu cedo. Foi criado pela esposa principal, a senhora Ding, como filho dela.
+- Quase nada se sabe da juventude dele. Ao virar adulto, foi indicado para o serviço público pela virtude de filho.
+- Morre em 197, em Wancheng, depois de dar o próprio cavalo ao pai. *(Referência. O destino aqui fica para a narrativa.)*
