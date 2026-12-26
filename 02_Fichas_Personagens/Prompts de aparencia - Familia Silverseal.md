@@ -27,7 +27,7 @@ Avoid: several people, grid, panels, a different face, beard, mustache, stubble,
 ```
 
 ### André, versão para outro modelo
-*Funciona sozinho. Para o rosto ficar mais fiel, anexar a folha de rosto dele.*
+*Gerou a imagem oficial atual. Funciona sozinho. Para o rosto ficar mais fiel, anexar a folha de rosto dele.*
 ```
 Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, warm lamplight against a dark blue night. Vertical 2:3 format. ONE man only, a single illustration.
 
@@ -46,6 +46,30 @@ CLOTHES, three layers from three peoples: dark wool trousers and worn leather ri
 SETTING: the colonnaded courtyard of a Roman house at night, white stone columns, a round fountain, bronze oil lamps reflected on the wet stone floor. Above the wall, the straight grey tiled roofs of Han dynasty mansions and, far away, the dark silhouette of the imperial palace.
 
 Avoid: beard, mustache, stubble, brown hair, long hair, topknot, East Asian features, childish face, oversized eyes, soft or feminine jaw, bare chest, plate armor, laurel crown, red paper lanterns, Japanese clothes, modern clothes, several people, panels, text.
+```
+
+### André de armadura
+*Anexar a imagem oficial atual dele.*
+```
+The attached image shows the main character. Create a new illustration of the SAME man: same face, same crooked confident half smile, same thick eyebrows, same dark brown eyes, same short messy hair, very dark, almost black, same age, same art style. Now he is wearing armor and ready for battle.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, cold blue dawn light with the first golden rays from one side. Vertical 2:3 format. ONE main figure.
+
+SUBJECT: a young Roman nobleman born in China, 18 years old, 1.85 meters tall, broad shoulders, strong and athletic, clean-shaven, in Luoyang, year 189. Seen from the knees up, facing the viewer, one shoulder slightly forward.
+
+ARMOR, a mix of his three peoples, used and well cared for, with small dents and scratches:
+- Torso: a Roman officer's scale armor, hundreds of small overlapping silvered iron scales, reaching the hips, with a simple silver medallion in the center of the chest.
+- Shoulders and upper arms: Han dynasty lamellar guards, dark iron plates laced with midnight blue silk cord.
+- Waist: a wide worn leather belt with a silver eagle buckle, and below it a short skirt of dark leather strips over a crimson tunic that reaches the knees.
+- Under the armor: the midnight blue silk sleeves with silver cloud embroidery, tied tight at the forearms under leather bracers.
+- Legs: dark wool trousers, leather riding boots, plain iron greaves.
+- A heavy crimson Roman military cloak, pinned at the right shoulder with a round silver brooch, moved by the wind.
+
+POSE: his right hand holds a long straight Roman cavalry sword, unsheathed, resting flat on his shoulder, relaxed, as if war were a game he is good at. Under his left arm, a Roman cavalry helmet of polished iron with a short crimson crest.
+
+SETTING: the sandy training yard inside a Roman embassy at dawn, breath visible in the cold air, thrown spears stuck in wooden posts. Behind him, out of focus, two lines of Roman legionaries with large curved red shields, each man slightly shorter than him, and beyond the wall the straight grey tiled roofs of Luoyang.
+
+Avoid: beard, mustache, stubble, long hair, topknot, helmet on the head, bare arms or bare chest, muscle-shaped breastplate, medieval plate armor, samurai armor, giant shoulder pads, oversized sword, childish face, blood, red paper lanterns, text.
 ```
 
 ## Ishtar

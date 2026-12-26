@@ -3,6 +3,7 @@
 *Estado de referência: outono de 189, 18 anos, antes do Capítulo 1. A ficha diz quem ele é no começo; os capítulos dizem quem ele vira, e os capítulos mandam.*
 
 ![André](Imagens/Andre.png)
+*André em 189, com 18 anos.*
 
 ## I. Identidade
 - **Nome:** André Silverseal. Tem orgulho do nome e do sobrenome. Os chineses dizem An De, e ele corrige sempre, até no meio de uma luta. É o gesto que todos reconhecem nele.
