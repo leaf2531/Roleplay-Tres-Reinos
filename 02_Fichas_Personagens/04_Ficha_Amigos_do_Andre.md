@@ -1,10 +1,11 @@
 # OS AMIGOS DE ANDRÉ
 ### Guo Jia, Zhang Liao e Cao Ang — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
+*Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
 ## I. Guo Jia (Fengxiao)
 
 ![Guo Jia](Imagens/Guo%20Jia.png)
+*Guo Jia em 189, com 19 anos.*
 
 ### Quem é em 189
 - **Idade:** 19 anos. De Yangzhai, em Yingchuan.
@@ -63,6 +64,7 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 ## II. Zhang Liao (Wenyuan)
 
 ![Zhang Liao](Imagens/Zhang%20Liao.png)
+*Zhang Liao em 189, com 20 anos.*
 
 ### Quem é em 189
 - **Idade:** 20 anos. Homem da fronteira norte.
@@ -108,9 +110,12 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 
 ## III. Cao Ang (Zixiu)
 
+![Cao Ang](Imagens/Cao%20Ang.png)
+*Cao Ang em 189, com 16 anos.*
+
 ### Quem é em 189
 - **Idade:** 16 anos, nascido em 173. Nas fontes, nasceu por volta de 177; aqui é mais velho, para ter crescido com André.
-- **Aparência:** a definir pela imagem do jogador.
+- **Aparência:** 1,72 m, magro e ágil, rosto aberto e gentil, olhos castanhos, sorriso tímido. Cabelo preto até os ombros, com um coque pequeno preso por uma fita marfim. Manto verde claro, simples e bem-feito, um pingente de jade branco no cinto, arco e aljava nas costas. O cavalo dele é castanho, com uma mancha branca na testa.
 - **No grupo:** o mais novo e o bom. Leva a culpa pelos outros: é honesto demais para mentir e leal demais para entregar.
 - **O que faz por André:** acalma-o pela bondade.
 - **Voz:** educada e sincera, sem malícia. As piadas passam por ele, e ele ri depois.
