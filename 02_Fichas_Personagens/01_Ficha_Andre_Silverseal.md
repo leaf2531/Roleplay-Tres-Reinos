@@ -131,3 +131,27 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 - **Matar Dong Zhuo** com as próprias mãos.
 - **Construir uma Roma na China:** uma cidade, uma lei e um exército à maneira dele. Já sonha com isso aos 18 anos, e é por isso que estudou cidades, legiões e sociedade.
 - Não quer copiar Roma inteira. Compara, pesa e fica com o melhor dos dois mundos.
+
+## XI. Habilidades e hábitos
+### Em que é muito bom
+| Habilidade | Detalhe |
+|---|---|
+| **Cavalgar** | Base para a lança a cavalo |
+| **Lutar sem armas** | Luta romana e grega, ensinada pelo pai. Ninguém na China espera por ela |
+| **Música e canto** | Anima qualquer festa e abre portas |
+| **Discursar** | Retórica romana. Levanta uma tropa com poucas palavras |
+| **Logística, economia e administração** | Ótimo, quando o recurso é de um exército ou de uma cidade |
+
+### Em que é ruim
+- **Arco e flecha:** acha arma de covarde e nunca treinou direito.
+- **Etiqueta confuciana:** conhece os ritos e não os leva a sério. Ofende letrados sem se importar.
+- **O próprio dinheiro:** é um desastre. Calcula o grão de um exército até o último saco e não sabe quanto tem no bolso. Gasta, gosta de luxo e chega a ser arrogante nisso.
+- **Espiritualidade:** praticamente ateu. Não entende o peso que ritos, presságios e antepassados têm para quem está em volta dele, e isso pode custar caro.
+
+### O dia dele
+- **Manhã:** banho, comida e leitura, mesmo depois de uma noite de festa. Lê um trecho dos códices.
+- **Tarde:** armas e cavalo.
+- **Noite:** vinho, música, mulheres e Guo Jia.
+
+### O costume que todos estranham
+Barba feita e cabelo curto, à romana. Para um chinês da época, cortar o cabelo ofende os pais que lhe deram o corpo. Todo mundo repara, e ele não liga.
