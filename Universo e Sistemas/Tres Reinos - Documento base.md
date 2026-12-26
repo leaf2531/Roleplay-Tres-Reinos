@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 15, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 16, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -200,7 +200,8 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 - **O aviso de Yuan Shu:** ele se declara imperador em 197 e acaba sozinho contra todos. Quem reivindica o Céu cedo demais morre disso.
 
 ### 5.4 [EM ABERTO]
-- **A causa.** Sugestão: nunca explicar neste universo. É o eco do sangue Silverseal, e só faz sentido para quem conhece os outros mundos.
+- **A origem (decidida):** o sangue de Alexandre, o Grande, que não envelhecia e é antepassado de Helena. Vem pela mãe, não pelos Silverseal.
+- **A causa.** Por que Alexandre era assim ninguém sabe. Sugestão: nunca explicar.
 - **A cura.** Sugestão: ele não se regenera. Cicatriz fica, doença mata, flecha mata. Só o tempo não o toca.
 
 ### 5.5 Katarina Silverseal

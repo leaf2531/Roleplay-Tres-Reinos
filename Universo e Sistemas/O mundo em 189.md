@@ -8,6 +8,7 @@
 Este não é o mundo real. O passado foi outro, e as potências são maiores, mais antigas ou mais avançadas do que na nossa história.
 - **Dentro da China**, o *Romance dos Três Reinos* acontece como no livro, até André e Ishtar interferirem.
 - **Fora da China**, vale este documento.
+- **Tecnologia:** igual à real do século II, em Roma e na China. As lendas e os impérios são outros; as armas e as ferramentas, não.
 - O mundo de fora é pressão e consequência. A história continua sendo a da China.
 
 ## 2. Os dois blocos
@@ -76,6 +77,7 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 - Quando a China se parte, a contenção se parte junto.
 
 ### Índia
+- **O rei fantoche** sorri para o governador romano de dia e arma os rebeldes de noite. *Nome a definir.*
 - Reino fantoche de Roma, reduzido ao norte e ao centro, quase sem mar. Difícil de controlar, com revoltas constantes.
 
 ### Germânia
@@ -91,6 +93,7 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 
 ### Aksum
 - Potência comercial do chifre da África, tão extensa quanto os Han da nossa história, de cultura parecida com a da antiga Cartago.
+- **O que quer em 189:** o comércio do Oriente só para si. Financia as revoltas da Índia, compra portos no sul e faz guerra com ouro.
 - **[PROPOSTA]** Depois da queda de Cartago, em 146 a.C., frotas de exilados chegaram ao mar Vermelho e se misturaram aos aksumitas. Governada por conselhos de mercadores. Odeia Roma há mais de trezentos anos.
 
 ### Caledônia e siluros
@@ -101,6 +104,10 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 
 ### Alexandre viveu mais trinta anos
 Tudo muda aqui. Alexandre não morre aos 32 anos: governa por mais trinta e deixa um Oriente grego, unido e cheio de cidades. Roma, quando chega, herda esse mundo quase pronto. É por isso que passou da Pártia, e é por isso que há colônias gregas no mar do sul.
+
+**Alexandre não envelhecia.** Morreu aos 62 anos com o rosto de um jovem, e ninguém soube explicar. Era intelectualmente superior a qualquer outro homem. É, neste mundo, o que Velaron é no Fairy Tail: o primeiro da linhagem. *(Só o jogador e o narrador fazem essa ligação; nenhum personagem conhece Velaron.)*
+
+**O sangue dele chegou a Helena**, e por ela a Ishtar, André e Katarina. O não envelhecer vem da mãe, não dos Silverseal.
 
 ### A guerra de 163
 1. **A batalha campal de Loulan.** Titus enfrenta a cavalaria pesada e os besteiros chineses. Perde muitos homens e vence. O poderio romano assusta os oficiais do império.
