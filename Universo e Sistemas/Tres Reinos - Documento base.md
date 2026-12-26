@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 16, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 17, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -73,7 +73,7 @@ André tem 18 anos no começo e pode viver romances desde o primeiro capítulo. 
 - **Titus Flavius Silverseal**, general romano de origem bretã. *Titus Flavius* vem de Vespasiano, o imperador que deu a cidadania à família e que, décadas antes, tinha comandado a Segunda Legião na Britânia.
 - **A origem do nome Silverseal:** família das minas de prata e chumbo do sudoeste da Britânia (atual Mendip), exploradas por Roma desde cerca de 49 e controladas de início pelo exército, com a Segunda Legião.
   - **[PROPOSTA]** Os antepassados marcavam a prata com o próprio selo. O nome bretão foi traduzido para o latim, e a narração o apresenta como *Silverseal*. É a mesma lógica dos outros universos: alguém daquele mundo deu o nome, por um motivo dele.
-- **[PROPOSTA] A carreira:** subiu por mérito na guerra contra a Pártia (161 a 166). Um bretão no alto comando é raro, e muitos senadores o queriam longe. Mandá-lo para o outro lado do mundo foi uma honra e uma forma de se livrar dele.
+- **A carreira:** comandou o lado romano na guerra de 163. Venceu a batalha de Loulan, quase tomou Dunhuang e aceitou a paz (ver `O mundo em 189.md`). Um bretão amado demais pelos soldados: mandá-lo como embaixador foi uma honra e uma forma de se livrar dele.
 
 ### 3.2 A mãe
 **Helena.** O nome é o mesmo das mães de André nos outros universos, uma coincidência que atravessa todos os roleplays. Nenhum personagem sabe disso, e a narração não comenta.
@@ -81,10 +81,10 @@ Profundamente aristocrática. Educou os dois filhos para a alta sociedade: modos
 **[PROPOSTA]** Grega, de uma família nobre de Alexandria. Isso explica o nome do filho, que vem do grego *Andreas*.
 
 ### 3.3 A embaixada de 166
-- **O fato histórico:** as crônicas Han registram a chegada, em 166, de enviados de "Andun, rei de Daqin", nome dado a Marco Aurélio. Vieram pelo sul, por Rinan (atual Vietnã), com marfim, chifre de rinoceronte e casco de tartaruga. O cronista desconfiou, porque os presentes não tinham nada de raro. Nenhuma fonte romana menciona a missão.
-- **A nossa versão:** a comitiva chegou rica. Trouxe ouro, pedras preciosas, armas de qualidade, presentes exóticos e comidas dos lugares por onde passou, em navios de construção bem diferente da chinesa. A corte ficou impressionada, e a família viveu rica em Luoyang.
-- **[PROPOSTA] Por que a crônica conta outra coisa:** os eunucos ficaram com os melhores presentes e mandaram registrar só o resto. O registro verdadeiro queimou com Luoyang, em 190.
-- **[PROPOSTA] Por que ficaram:** os navios voltaram com a resposta do imperador e nunca mais foram vistos. Roma deu a missão como perdida, e a família virou uma presença respeitada da corte por 23 anos.
+- Chega a Luoyang em 166, como garantia do tratado entre Roma e a China. Traz ouro, pedras preciosas, armas de qualidade, presentes exóticos e comidas dos lugares por onde passou.
+- É solo romano, com guarda própria. O imperador deu a Titus terras e riquezas e se tornou amigo dele.
+- Outra embaixada, chinesa, vive em Roma.
+- Detalhes na ficha da embaixada, ainda por fazer.
 
 ### 3.4 Quem conhecia os Silverseal
 Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos de vista. Muitos reconheceriam André pelo rosto.
@@ -234,17 +234,12 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 ---
 
 ## 7. Roma
-
-> **Em mudança (decisão do jogador):** Roma é muito maior que na história e faz fronteira com a China. O mundo está em `O mundo em 189.md`, que vale mais que esta seção e que a 3.3 quando divergirem. As duas serão reescritas com a ficha da embaixada.
-> - **Primeiro contato:** uma batalha que nenhum lado venceu. Os dois impérios escolheram a diplomacia.
-> - **Por que Roma não invade quando a embaixada cai:** a guerra civil romana.
-> - **Romanos na China em 189:** só a embaixada em Luoyang e mercadores na fronteira.
-> - **Titus:** amigo do imperador, que lhe deu terras e riquezas para manter a paz.
-
-- A notícia da morte do general leva de dois a três anos para chegar e encontra o império em guerra civil: Cômodo é assassinado em 31 de dezembro de 192, no mesmo ano em que Dong Zhuo morre.
-- Um exército não atravessa a Pártia. Podem chegar um enviado, ouro, engenheiros, veteranos e perguntas.
-- Sétimo Severo vence a guerra civil e, entre 197 e 198, toma Ctesifonte, a capital parta. É a janela mais plausível para Roma olhar para o leste.
-- **A pergunta que Roma traz:** André se orgulha de ser romano. Roma o considera romano?
+O mundo inteiro está em `O mundo em 189.md`. O que importa para a história de André:
+- **Roma está a dois meses de marcha de Luoyang**, com legiões em Loulan.
+- **Por que não ataca em 189:** Dong Zhuo tem os reféns e escreve em nome deles.
+- **Em 192** começa a guerra civil romana. Cômodo morre em 31 de dezembro, no mesmo ano que Dong Zhuo. Roma prefere acreditar nas mentiras.
+- **Sétimo Severo** vence a guerra civil em 197. É a primeira vez que Roma pode olhar para o leste sem medo do que tem atrás.
+- **A pergunta que Roma traz:** André se orgulha de ser romano. Roma o considera romano, ou o herdeiro de Alexandre que ela precisa matar?
 
 ---
 
@@ -317,7 +312,7 @@ Vale o protocolo geral de narração. Só para este universo:
 
 ## 12. Fontes conferidas
 
-- Embaixada de 166: [Ancient World Magazine](https://ancientworldmagazine.com/articles/marcus-aurelius-mysterious-embassy-china) · [History is Now](https://www.historyisnowmagazine.com/blog/2025/12/10/the-166-roman-envoy-mission-to-china)
+- Embaixada de 166 na história real: [Ancient World Magazine](https://ancientworldmagazine.com/articles/marcus-aurelius-mysterious-embassy-china) · [History is Now](https://www.historyisnowmagazine.com/blog/2025/12/10/the-166-roman-envoy-mission-to-china)
 - Romance, capítulos 3, 4, 5 e 9: [Chinese Text Project](https://ctext.org/sanguo-yanyi/ch4/zhs)
 - O que é ficção no romance: [Wikipedia](https://www.wikiwand.com/en/articles/Battle_of_Hulao_Gate)
 - Xu You e o nome de infância de Cao Cao: [Wikipedia](https://en.wikipedia.org/wiki/Xu_You_(Han_dynasty))

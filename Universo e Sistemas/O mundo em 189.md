@@ -1,6 +1,6 @@
 # O MUNDO EM 189
 ### O Filho de Daqin — geografia, potências e blocos
-*Versão 3, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
+*Versão 4, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
 
 ![Mapa do mundo em 189](Mapa%20do%20mundo%20-%20189.png)
 
@@ -105,9 +105,16 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 ### Alexandre viveu mais trinta anos
 Tudo muda aqui. Alexandre não morre aos 32 anos: governa por mais trinta e deixa um Oriente grego, unido e cheio de cidades. Roma, quando chega, herda esse mundo quase pronto. É por isso que passou da Pártia, e é por isso que há colônias gregas no mar do sul.
 
-**Alexandre não envelhecia.** Morreu aos 62 anos com o rosto de um jovem, e ninguém soube explicar. Era intelectualmente superior a qualquer outro homem. É, neste mundo, o que Velaron é no Fairy Tail: o primeiro da linhagem. *(Só o jogador e o narrador fazem essa ligação; nenhum personagem conhece Velaron.)*
+**Alexandre não envelhecia.** Aos 62 anos ainda tinha o rosto de um jovem, e ninguém soube explicar. Era intelectualmente superior a qualquer outro homem. É, neste mundo, o que Velaron é no Fairy Tail: o primeiro da linhagem. *(Só o jogador e o narrador fazem essa ligação; nenhum personagem conhece Velaron.)*
 
 **O sangue dele chegou a Helena**, e por ela a Ishtar, André e Katarina. O não envelhecer vem da mãe, não dos Silverseal.
+
+- **A obra:** nos trinta anos a mais, cansou da guerra. Construiu cidades, e não conquistas.
+- **O fim:** desapareceu aos 62 anos. Nunca acharam o corpo. *(Reserva do jogador: ele pode voltar à história.)*
+- **A linhagem:** entre ele e Ishtar, só um ou dois não envelheceram, sempre no começo de uma era. Cleópatra teria sido uma deles.
+- **O que o mundo sabe:** está nos livros, e as pessoas cultas acham que é bajulação de poeta. Todos conhecem, poucos acreditam.
+- **O que isso faz com os Silverseal:** quando notarem o rosto de Helena, de Ishtar e de André, ele será tratado como prova de que descendem de Alexandre.
+- **[PROPOSTA] O perigo:** metade de Roma já foi de Alexandre. Um herdeiro provado dele ameaça qualquer imperador. Pode ter sido mais um motivo para mandar Helena e Titus para longe.
 
 ### A guerra de 163
 1. **A batalha campal de Loulan.** Titus enfrenta a cavalaria pesada e os besteiros chineses. Perde muitos homens e vence. O poderio romano assusta os oficiais do império.
@@ -128,7 +135,7 @@ Fascínio e moda. Vidro romano em Luoyang, seda em Roma. Quem é rico quer parec
 ### Linha do tempo
 | Ano | Acontecimento |
 |---|---|
-| c. 293 a.C. | Morre Alexandre, depois de reinar trinta anos a mais |
+| c. 293 a.C. | Alexandre desaparece, depois de reinar trinta anos a mais |
 | 146 a.C. | Cai Cartago; exilados fundam a potência de Aksum **[PROPOSTA]** |
 | Séc. I a.C. ao séc. II | Roma absorve o Oriente grego e avança até o Tarim **[PROPOSTA]** |
 | 163 | Batalha de Loulan e cerco de Dunhuang |
@@ -146,7 +153,6 @@ Fascínio e moda. Vidro romano em Luoyang, seda em Roma. Quem é rico quer parec
 Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. Yamatai, os reinos siberianos e os nômades perdem o centro que os mantinha juntos. Roma, a dois meses de marcha, vê o rival se partir.
 
 ## 7. Em aberto
-1. Aprovar ou mudar cada proposta.
+1. Aprovar ou mudar o que ainda está marcado como **[PROPOSTA]**.
 2. A ficha da embaixada romana.
-3. As culturas de Jiankun, Dingling e Sushen.
-4. Quem governa Germânia, Rus, Aksum, os nórdicos, a Índia e Zhangzhung.
+3. Nomes: o comandante de Loulan, o rei da Índia, o rei de guerra da Germânia, os governantes de Rus, Aksum, nórdicos, siberianos e Zhangzhung. Só quando entrarem na história.
