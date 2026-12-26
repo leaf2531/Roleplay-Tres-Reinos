@@ -152,6 +152,7 @@ André nunca o venceu, e quer encontrá-lo para resolver isso. Zhao Yun (Zilong)
 
 ### A noite da queda
 - **O pretexto:** Dong Zhuo acusa Titus de ter envenenado o imperador. Os soldados vêm prender a família, não matar, e a prisão sai do controle.
+- **Lu Bu lidera o ataque.** É a primeira vez que os dois se veem, e a rivalidade começa ali.
 - **Zhang Liao** está entre eles e acredita na acusação. Os dois lutam, André o convence de que o pai é inocente, e Zhang Liao, envergonhado, o deixa ir (ficha dos amigos, II).
 - **O que ele acredita:** viu os pais, de longe, serem golpeados e deixados no fogo. Para ele, estão mortos.
 - **Ishtar** o puxa para longe antes que ele chegue lá. Manda pegar a espada e fugir, e diz que vai ganhar tempo.

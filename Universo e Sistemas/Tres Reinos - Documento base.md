@@ -133,7 +133,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 
 - Dong Zhuo exige que o general o sirva. Ele recusa.
 - **O pretexto:** Dong Zhuo acusa Titus de ter envenenado o imperador Liu Hong. É mentira, e muita gente acredita. Quem a inventou foi **Li Ru**, o conselheiro dele.
-- **A ordem é prender a família, não matar.** A prisão sai do controle, e a casa pega fogo. André vê os pais caírem e foge com a espada do pai. Ishtar fica.
+- **A ordem é prender a família, não matar.** Lu Bu lidera a tropa, e Zhang Liao está nela. A prisão sai do controle, e a casa pega fogo. André vê os pais caírem e foge com a espada do pai. Ishtar fica.
 - **O motivo da mentira:** antes do Capítulo 1, como no romance, Li Ru já envenenou o jovem imperador deposto, Liu Bian, e a cidade cochicha. O povo procura um envenenador, e ele lhe dá um estrangeiro. (Na história real, o crime foi em 190.)
 - **[PROPOSTA] Por que a mentira cola:** Titus esteve com o imperador dois dias antes da morte, à noite, levando vinho escondido debaixo do manto, contra a ordem dos médicos. O eunuco da porta viu a jarra. A cena de amizade do "último encontro" vira a prova do crime.
 - **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo vai atrás de todos os que julga cúmplices, e a recusa do general sela a sentença. O veneno é a acusação pública.
@@ -222,7 +222,7 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 - **Chen Gong.** Vê André lutar e ouve a história dele na fogueira. Vai embora por causa do que Cao Cao faz na casa de Lü Boshe. André fica.
 - **Lu Bu (Fengxian).** O espelho: os dois do mesmo nível, os dois filhos adotivos. Primeiro, respeito. Em 192, ele mata Dong Zhuo e rouba a vingança de André, e o respeito vira ódio. Foge de Chang'an caçado por Ishtar.
 - **Ishtar.** A irmã, a rival e a mulher que ele não pode ter em público (3.6).
-- **Lü Lingqi.** Filha de Lu Bu. No romance ela existe sem nome; este vem da ficção moderna. Um possível amor de André, já com os dois adultos.
+- **Lü Lingqi.** Filha de Lu Bu. No romance ela existe sem nome; este vem da ficção moderna. Um possível amor de André, só com os dois adultos: ela nasceu em 180 e faz 18 anos em 198. **Os dois só se conhecem quando ela já é adulta.**
 - **Cao Ang.** Filho mais velho de Cao Cao, 16 anos em 189, dois a menos que André. No romance, morre em 197 salvando o pai.
 - **Sun Ce.** Quatro anos mais novo. Conheceu André nas visitas de Sun Jian à capital.
 - **Yuan Tan.** Filho de Yuan Shao, conhecido da corte.

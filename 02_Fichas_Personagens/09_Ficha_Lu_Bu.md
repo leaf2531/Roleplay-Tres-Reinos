@@ -3,6 +3,9 @@
 *Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
 
 ## I. Identidade
+- **Idade:** 29 anos em 189, nascido em 160.
+- **Altura:** 2,08 m.
+- **Família:** a esposa e uma filha, Lü Lingqi, nascida em 180. Ela tem 9 anos em 189 e faz 18 em 198.
 - Da fronteira norte. Foi filho adotivo de Ding Yuan, a quem matou, e é filho adotivo de Dong Zhuo.
 - **O cavalo:** Red Hare, vermelho como brasa, o melhor da China. Há um ditado: entre os homens, Lu Bu; entre os cavalos, Red Hare.
 - **Armas:** a alabarda *ji* de lâmina lateral, o arco e a espada.
@@ -31,5 +34,10 @@
 
 - **O defeito:** acha que todos lhe devem lealdade, e nunca entendeu por que ninguém confia nele.
 
-## IV. O fim no romance
+## IV. Com André
+- Nunca se viram antes da noite da queda.
+- **Lu Bu lidera o ataque a Daqin Di.** A rivalidade dos dois começa ali.
+- Zhang Liao está nessa tropa, sob o comando dele.
+
+## V. O fim no romance
 *Referência. Na nossa história, a narrativa decide.* Bebe com as mulheres, castiga os capitães por causa de vinho, e são eles que o amarram enquanto dorme. Pede que afrouxem as cordas. Cao Cao responde que tigre se amarra apertado. Morre insultando Liu Bei.
