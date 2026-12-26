@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 6, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 7, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -38,6 +38,7 @@ O primeiro homem que lhe estende a mão é Cao Cao.
 - Um grande guerreiro abre uma linha, mata dezenas e muda a moral dos dois lados.
 - Ele cansa, sangra, adoece e perde o cavalo. Cercado e sem apoio, cai.
 - **O duelo decide a moral. O exército decide a guerra.**
+- **Duelos** são coreografados e épicos: troca de golpes, leitura do adversário, viradas. **Batalhas** são violentas e brutais.
 - Não existe magia, energia nem golpe sobrenatural. Presságios, sonhos e taoistas existem como as pessoas da época os viviam, e a narração não confirma se são reais.
 
 **André e Lu Bu em 189:** iguais em técnica. Lu Bu tem mais força, fôlego e guerra vivida. Com 18 anos e mais dois de treino, a distância é menor do que seria aos 16, mas existe. A igualdade completa vem por volta dos 20 anos de André, em 191.
@@ -98,7 +99,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 - Irmã mais velha de André. No Fairy Tail, têm mães diferentes e só se conhecem adultos; **aqui, os dois são filhos de Helena e cresceram juntos**.
 - É a mesma Ishtar: sagaz, ardilosa, ambiciosa, paciente. Não é vilã nem vítima.
 - **[PROPOSTA] Nascimento:** em 166, no caminho para a China, cinco anos antes dele. Tem 23 anos em 189. O nome é o da deusa da Mesopotâmia, terra que o pai tinha acabado de atravessar em guerra.
-- **[PROPOSTA] Aparência:** a do Fairy Tail, sem nada de mágico. O cabelo é de um loiro tão claro que parece prata, e a corte o trata como presságio.
+- **Aparência:** cabelo preto e olhos castanhos, como André.
 - Também não envelhece. **[PROPOSTA]** Parou aos 20, em 186: quando a história começa, já faz três anos, e só ela reparou.
 
 **No palácio**
@@ -135,7 +136,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 |---|---|
 | **Nome** | André. Os chineses o chamam de An De, e ele sempre corrige |
 | **Nascimento** | 171, em Luoyang, cinco anos depois da embaixada |
-| **Aparência** | O mesmo rosto dos outros universos; traços ocidentais que chamam atenção em qualquer lugar |
+| **Aparência** | O mesmo rosto dos outros universos; cabelo preto, olhos castanhos, alto, forte e rápido. De longe passa despercebido; de perto, os traços ocidentais o denunciam |
 | **Línguas** | Chinês de corte, latim e grego |
 | **Armas** | A lança do mestre, a cavalo; a espada longa romana do pai (*spatha*), a pé |
 
@@ -144,6 +145,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 - Ambicioso. Vê Cao Cao como uma escada, sem esconder isso de si mesmo.
 - Vingativo. Dentro da raiva existe um rapaz que não chorou.
 - Gosta da guerra e tem um lado sádico. A moral pesa pouco.
+- **A cólera:** enfurece-se com facilidade, é cruel sem necessidade, e a raiva dele pode atingir aliados. Tem potencial para ser um tirano.
 - **O limite dele:** não mata quem o adotou. É o que o separa de Lu Bu.
 
 **Romano até os ossos**
