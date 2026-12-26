@@ -19,6 +19,7 @@
 - **Armadura chinesa:** placas de ferro preto amarradas com seda carmesim, fivela de tigre. É a que usa a cavalo, com a lança. ([imagem](Imagens/Andre%20-%20armadura%20chinesa%20a%20cavalo.png))
 - **Cavalo:** cinza malhado, de crina preta. Nome a definir.
 - Tudo isso fica para trás na noite da fuga.
+- **Armadura chinesa:** placas de ferro preto com cordão carmesim, fivela de tigre, lança de cavalaria e um cavalo cinza **[PROPOSTA: o cavalo]**. Também é de antes da queda. ([imagem](Imagens/Andre%20-%20armadura%20chinesa.png))
 - **Presença:** quando ele entra, a sala fica mais alegre. Por isso assusta tanto o dia em que ela fica muda.
 
 | Cicatriz | Onde | De quem |
