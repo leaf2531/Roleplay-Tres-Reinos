@@ -1,6 +1,6 @@
 # O MUNDO EM 189
 ### O Filho de Daqin — geografia, potências e blocos
-*Versão 1, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
+*Versão 2, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
 
 ![Mapa do mundo em 189](Mapa%20do%20mundo%20-%20189.png)
 
@@ -15,30 +15,45 @@ Este não é o mundo real. O passado foi outro, e as potências são maiores, ma
 | Bloco romano | Bloco chinês |
 |---|---|
 | Roma | China, com a Coreia |
-| Índia, reino fantoche e rebelde | Japão |
+| Índia, reino fantoche e rebelde | Yamatai, o Japão do norte **[PROPOSTA]** |
 | Colônias romanas e gregas no mar do sul | Reinos siberianos: Jiankun, Dingling e Sushen |
 | | Alianças com povos nômades do norte |
 
 **Cercam Roma:** Germânia, reinos nórdicos, Rus e Aksum. Nenhum pertence ao bloco chinês, mas todos ganham quando Roma tem problemas.
 
-**Por que os dois se entendem:** a China é a maior rival de Roma e vai além das terras dos Qiang, até o Pamir. Nenhuma das duas pode vencer a outra sem perder o resto do mundo. O bom relacionamento é cálculo, e a embaixada é a garantia dele.
+**Entre os blocos:** os nômades, Kuna (o Japão do sul), Zhangzhung e os Qiang no planalto do Tibete, a Caledônia e os siluros.
+
+**Por que os dois se entendem:** Roma é uma ameaça real, com legiões à vista de Dunhuang. A China é a única que poderia ferir Roma de verdade, porque Roma não tem como tirar tropas das outras fronteiras. O bom relacionamento é medo dos dois lados, e a embaixada é a garantia dele.
 
 ## 3. As potências
 
 ### Roma
-- Da Britânia ao Pamir. O maior império do mundo, e o mais cercado.
+- Da Britânia às portas de Dunhuang. O maior império do mundo, mais que o dobro da China em território, e o mais cercado.
+- **A fronteira chinesa:** Roma tem toda a bacia do Tarim. O posto principal é Loulan; do outro lado fica Dunhuang, a última cidade chinesa.
+- **Na Índia**, controla diretamente o Indo, as costas, o sul, o delta do Ganges e a ilha do Ceilão.
 - Não consegue tirar legiões de uma fronteira sem abrir outra. É por isso, e pela guerra civil, que não invade a China quando a embaixada cai.
+- **[PROPOSTA] Entre 189 e a guerra civil:** Dong Zhuo segura Roma com reféns. Enquanto disser que o embaixador vive, um ataque romano o mata.
 - **As colônias do mar do sul:** portos romanos e gregos entre a Índia e Jiaozhi. Kattigara, Takola e Sabara são nomes que os geógrafos gregos já usavam.
 - **[PROPOSTA]** Bairros de mercadores romanos em Panyu, no sul da China.
 
 ### China
-- Maior que a dos Han da nossa história: inclui a Coreia, as Regiões Ocidentais até Kashgar, as terras dos Qiang, Hainan e a ilha a leste.
+- O tamanho dos Han da nossa história, mais a Coreia inteira. Termina em Dunhuang, no corredor de Liang. O planalto do Tibete não é dela.
 - **Coreia:** governada por **Gongsun Zan**, a partir de Lelang. Com um território rico atrás de si, ele resiste muito mais a Yuan Shao.
-- **[PROPOSTA] Dong Zhuo** fez carreira na guarnição do extremo oeste, de frente para os romanos. Conhece as legiões e não tem medo delas.
+- **[PROPOSTA] Dong Zhuo** fez carreira em Liang, de frente para as legiões. Conhece os romanos e não tem medo deles.
 
 ### Japão
-- Potência e ator político muito antes do que na nossa história. Os chineses o chamam de Wa.
-- **[PROPOSTA]** Governado por **Himiko**, rainha de Yamatai. Tem cerca de 19 anos em 189.
+Dois reinos e um povo só. Os dois lados se reconhecem como a mesma gente, que os chineses chamam de Wa. É potência e ator político muito antes do que na nossa história.
+| | Yamatai, o norte | Kuna, o sul |
+|---|---|---|
+| **Terras** | Do centro ao norte de Honshu | Kyushu, Shikoku e o oeste de Honshu |
+| **Capital** | Yamato | Kikuchi |
+| **Governo [PROPOSTA]** | Himiko, rainha e xamã, cerca de 19 anos em 189 | Himikuko, o rei que não a reconhece |
+| **Lado [PROPOSTA]** | Aliado da China | Negocia com Roma pelos portos do sul |
+
+Os nomes dos dois reinos e dos dois governantes vêm das crônicas chinesas, que já contam a rivalidade entre eles.
+
+### Planalto do Tibete
+- **Zhangzhung**, no oeste, e os **Qiang**, no leste. Independentes, pobres e difíceis de atacar. Ficam entre Roma, Índia e China.
 
 ### Reinos siberianos
 Aliados da China, com culturas próprias do frio. São nomes que os cronistas chineses davam a povos dali; aqui, viraram Estados.
@@ -51,7 +66,7 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 - Quando a China se parte, a contenção se parte junto.
 
 ### Índia
-- Reino fantoche de Roma, enorme e difícil de controlar, com revoltas constantes.
+- Reino fantoche de Roma, reduzido ao norte e ao centro, quase sem mar. Difícil de controlar, com revoltas constantes.
 
 ### Germânia
 - Povos germânicos fortes e unidos, a pior fronteira de Roma.
@@ -76,22 +91,22 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 |---|---|
 | 146 a.C. | Cai Cartago; exilados fundam a potência de Aksum |
 | 117 | Trajano conquista a Pártia, e Roma não a devolve |
-| c. 140 | Roma chega ao Pamir |
-| 163 | Batalha do Pamir entre Roma e China. Ninguém vence. Titus comanda o lado romano e negocia a paz |
+| c. 140 | Roma passa o Pamir e toma a bacia do Tarim |
+| 163 | Batalha de Loulan entre Roma e China. Ninguém vence. Titus comanda o lado romano e negocia a paz |
 | 165 | Selêucia, já romana, se revolta. Abre os portões e é destruída mesmo assim |
 | 166 | A embaixada chega a Luoyang. Nasce Ishtar |
 | 189 | Dong Zhuo toma Luoyang e derruba a embaixada |
 | 192 | Morrem Dong Zhuo e Cômodo; começa a guerra civil romana |
 
 ## 5. Distâncias
-- Da fronteira romana a Luoyang: cerca de 3.400 km.
-- Mensageiro em revezamento: uns 35 dias. Exército: mais de quatro meses. São estimativas, a conferir no documento de logística.
+- De Dunhuang a Luoyang: cerca de 1.750 km.
+- Mensageiro em revezamento: uns 18 dias. Exército: pouco mais de dois meses. São estimativas, a conferir no documento de logística.
 
 ## 6. O que a queda de 189 significa para o mundo
-Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. O Japão, os reinos siberianos e os nômades perdem o centro que os mantinha juntos, e Roma perde o rival que mantinha a paz.
+Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. Yamatai, os reinos siberianos e os nômades perdem o centro que os mantinha juntos. Roma, a dois meses de marcha, vê o rival se partir.
 
 ## 7. Em aberto
 1. Aprovar ou mudar cada proposta.
 2. A ficha da embaixada romana.
 3. As culturas de Jiankun, Dingling e Sushen.
-4. Quem governa Germânia, Rus, Aksum, os nórdicos e a Índia.
+4. Quem governa Germânia, Rus, Aksum, os nórdicos, a Índia e Zhangzhung.
