@@ -21,6 +21,8 @@ Este não é o mundo real. O passado foi outro, e as potências são maiores, ma
 
 **Cercam Roma:** Germânia, reinos nórdicos, Rus e Aksum. Nenhum pertence ao bloco chinês, mas todos ganham quando Roma tem problemas.
 
+**O que une o bloco chinês:** o medo de Roma. Cada aliado sabe que sozinho não aguenta. Quando a China se parte, cada um passa a procurar outra proteção.
+
 **Entre os blocos:** os nômades, Kuna (o Japão do sul), Zhangzhung e os Qiang no planalto do Tibete, a Caledônia e os siluros.
 
 **Por que os dois se entendem:** Roma é uma ameaça real, com legiões à vista de Dunhuang. A China é a única que poderia ferir Roma de verdade, porque Roma não tem como tirar tropas das outras fronteiras. O bom relacionamento é medo dos dois lados, e a embaixada é a garantia dele.
@@ -50,7 +52,7 @@ Dois reinos e um povo só. Os dois lados se reconhecem como a mesma gente, que o
 | **Terras** | Do centro ao norte de Honshu | Kyushu, Shikoku e o oeste de Honshu |
 | **Capital** | Yamato | Kikuchi |
 | **Governo [PROPOSTA]** | Himiko, rainha e xamã, cerca de 19 anos em 189 | Himikuko, o rei que não a reconhece |
-| **Lado [PROPOSTA]** | Aliado da China | Negocia com Roma pelos portos do sul |
+| **Postura em 189** | Honra a aliança com a China | Espera para ver quem vence |
 
 Os nomes dos dois reinos e dos dois governantes vêm das crônicas chinesas, que já contam a rivalidade entre eles.
 
@@ -59,11 +61,17 @@ Os nomes dos dois reinos e dos dois governantes vêm das crônicas chinesas, que
 
 ### Reinos siberianos
 Aliados da China, com culturas próprias do frio. São nomes que os cronistas chineses davam a povos dali; aqui, viraram Estados.
-- **Jiankun**, no alto Yenisei. **Dingling**, em volta do lago Baikal. **Sushen**, no rio Amur.
-- As culturas ainda serão criadas.
+
+| Reino | Onde | Povo |
+|---|---|---|
+| **Jiankun** | Alto Yenisei | Cavaleiros e ferreiros |
+| **Dingling** | Em volta do lago Baikal | Povo do lago e dos xamãs |
+| **Sushen** | Rio Amur e litoral | Caçadores e arqueiros da floresta |
+
 
 ### Povos nômades
 - **Xianbei e Xiongnu**, ao norte da China; **Kangju e Wusun**, entre Roma, Rus e China.
+- **Em 189 ninguém manda.** Tanshihuai uniu os Xianbei e morreu no começo da década. Os herdeiros brigam, e alguém novo pode surgir.
 - São uma ameaça contida: estão cercados por Estados mais fortes. Alguns são aliados da China.
 - Quando a China se parte, a contenção se parte junto.
 
