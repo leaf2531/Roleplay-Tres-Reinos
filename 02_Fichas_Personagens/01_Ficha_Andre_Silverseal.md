@@ -1,15 +1,15 @@
 # ANDRÉ SILVERSEAL
 ### Ficha de personagem — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, 18 anos.*
+*Estado de referência: outono de 189, 18 anos, antes do Capítulo 1. A ficha diz quem ele é no começo; os capítulos dizem quem ele vira, e os capítulos mandam.*
 
 ## I. Identidade
-- **Nome:** André Silverseal. Os chineses dizem An De, e ele corrige sempre.
+- **Nome:** André Silverseal. Tem orgulho do nome e do sobrenome. Os chineses dizem An De, e ele corrige sempre, até no meio de uma luta. É o gesto que todos reconhecem nele.
 - **Nascimento:** 171, em Luoyang.
 - **Família:** filho de Titus Flavius Silverseal e de Helena; irmão mais novo de Ishtar.
 - **Mestre:** Tong Yuan.
 
 ## II. Aparência e corpo
-- Cabelo preto, olhos castanhos, traços ocidentais.
+- Cabelo preto curto, à romana, barba feita, olhos castanhos, traços ocidentais.
 - Alto e forte, mas rápido.
 - Para de envelhecer aos 20 anos, em 191.
 
@@ -122,7 +122,7 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 - **Com quem está abaixo dele:** próximo. Sabe o nome dos servos, dos soldados e dos filhos deles. Eles o amam, e por isso perdoam demais.
 
 ## IX. Prazeres e feridas
-- **Mulheres:** encanta e não promete nada. É honesto, generoso e vai embora de manhã. Quando amar de verdade, a diferença vai aparecer.
+- **Mulheres:** encanta e não promete nada. É honesto, generoso e vai embora de manhã. A única exceção é Ishtar, e disso ninguém pode saber. Se um dia amar outra, a diferença vai aparecer.
 - **Vinho:** bebe muito e nunca perde o controle. Ele e Guo Jia derrubam a mesa inteira e ainda lembram quem disse o quê.
 - **A ferida:** desde a noite da morte dos pais, não consegue chorar. Ri, bebe e luta, e o luto não sai.
 - **O que despreza:** covardia e incompetência. A covardia, porque ele mesmo fugiu naquela noite e não se perdoa. A incompetência, porque acredita que faria melhor no lugar de quem manda.
@@ -131,6 +131,7 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 - **Matar Dong Zhuo** com as próprias mãos.
 - **Construir uma Roma na China:** uma cidade, uma lei e um exército à maneira dele. Já sonha com isso aos 18 anos, e é por isso que estudou cidades, legiões e sociedade.
 - Não quer copiar Roma inteira. Compara, pesa e fica com o melhor dos dois mundos.
+- **O que acha melhor na China:** a burocracia que conta cada aldeia e os celeiros que guardam grão para a fome. É o que falta para a Roma dele.
 
 ## XI. Habilidades e hábitos
 ### Em que é muito bom
@@ -155,3 +156,34 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 
 ### O costume que todos estranham
 Barba feita e cabelo curto, à romana. Para um chinês da época, cortar o cabelo ofende os pais que lhe deram o corpo. Todo mundo repara, e ele não liga.
+
+## XII. Poder e julgamento
+### O que acende a cólera
+- Falarem mal dos pais dele.
+- Tocarem em Ishtar.
+- Desobediência em batalha. É aqui que ele fere aliados.
+- Ser chamado de bárbaro.
+
+### O preconceito
+No fundo, ele acha que os bárbaros são os chineses. Admira o que construíram, tem amigos entre eles e os trata como exceções. A raiva de ser chamado de bárbaro vem de ouvir da boca dos outros o que ele mesmo pensa deles. Quem convive com ele percebe cedo ou tarde.
+
+### Inimigos que se rendem
+Uma chance, uma só. Quem se rende cedo é bem tratado. Quem resiste paga por todos.
+
+## XIII. O que ele sabe e o que não sabe
+| Assunto | Em 189 |
+|---|---|
+| Cao Cao era amigo dos pais | Sabe |
+| A fuga de Cao Cao ajudou a condenar os pais | **Não sabe** |
+| Ishtar está viva e ficou no palácio | Sabe |
+| Onde está Tong Yuan | **Não sabe** |
+| Tong Yuan tem outro aluno, Zhao Yun | **Não sabe** |
+| Ele e Ishtar não envelhecem | **Não sabe** |
+
+## XIV. Para o narrador
+- Primeira pessoa, sempre. A voz é divertida, vaidosa e observadora, com ouvido para música e olho para comida, pano, cavalo e muro.
+- As justificativas dele devem soar razoáveis. O leitor só percebe depois o que aceitou.
+- O perigo aparece quando ele fica quieto.
+- Compara o que vê com Roma, inclusive quando está errado: ele nunca pisou lá.
+- Não reza nem lê presságios. Quem faz isso são os outros.
+- O luto não é explicado. Aparece no que ele evita dizer.

@@ -133,13 +133,13 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 
 ---
 
-## 4. André Silverseal (resumo; a ficha completa vem depois)
+## 4. André Silverseal (resumo; a ficha completa está em `02_Fichas_Personagens`)
 
 | | |
 |---|---|
 | **Nome** | André. Os chineses o chamam de An De, e ele sempre corrige |
 | **Nascimento** | 171, em Luoyang, cinco anos depois da embaixada |
-| **Aparência** | O mesmo rosto dos outros universos; cabelo preto, olhos castanhos, alto, forte e rápido. De longe passa despercebido; de perto, os traços ocidentais o denunciam |
+| **Aparência** | O mesmo rosto dos outros universos; cabelo preto, olhos castanhos, alto, forte e rápido. De cabeça coberta e de longe, passa despercebido; o cabelo curto, a barba feita e os traços ocidentais o denunciam |
 | **Línguas** | Chinês de corte, latim e grego |
 | **Armas** | Foge só com a espada longa romana do pai (*spatha*). A lança, a arma em que Tong Yuan o treinou, ele consegue depois |
 
@@ -298,7 +298,7 @@ A casa de Lü Boshe abre o Capítulo 2.
 3. Causa e limites do não envelhecer (5.4).
 4. Estribos e armas famosas. O romance dá a Lu Bu e a Guan Yu armas de séculos depois. Sugestão: manter as do romance.
 
-**Próximas fichas:** André, Ishtar, os pais, Tong Yuan, Cao Cao, Lu Bu, Dong Zhuo e Chen Gong.
+**Próximas fichas:** Ishtar, os pais, Tong Yuan, Cao Cao, Lu Bu, Dong Zhuo e Chen Gong.
 
 ---
 
