@@ -56,8 +56,14 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
 - **No domingo**, famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
 - **De quem foi a ideia** de receber todas no mesmo dia fica para a narrativa.
 - **Ishtar** recebe cada uma com perfeição e acha o defeito de todas.
-- **A pretendente que o leitor vai lembrar** é a que quer mesmo casar com André.
+- **A pretendente que o leitor vai lembrar** é a que quer mesmo casar com André: **a filha mais velha de Sun Jian, 20 anos**, personagem nossa. Não é Sun Shangxiang, que ainda é criança.
+  - Fala de barcos, rios e guerra, e trata o pedido como negócio.
+  - Sabe que o papel dela, como mulher, é casar, e aceita isso. Para ela, é mais que uma honra casar com um homem cujo legado atravessa outro império, muito maior.
+  - **[PROPOSTA]** Sun Jian tem 38 anos aqui, em vez dos 34 das fontes, para ter uma filha dessa idade.
 - **Cai Yan (Wenji),** filha do erudito Cai Yong, poeta e musicista, é uma das candidatas (ideia do jogador). As fontes dão o nascimento por volta de 170 ou de 178; aqui vale a data mais antiga, e ela tem **19 anos**. O pai foi obrigado por Dong Zhuo a servi-lo.
-- As outras famílias trazem filhas inventadas, a definir.
-- **Idade das pretendentes:** todas têm 18 anos ou mais. As filhas de Sun Jian ainda são crianças em 189, então quem ele oferece é uma irmã mais nova, já adulta **[PROPOSTA]**.
+- **As outras famílias,** com moças inventadas, todas adultas:
+  - **Ma Teng,** da fronteira oeste: uma filha que cavalga melhor que os guardas. O pai conhece Dong Zhuo e avisa Titus em voz baixa.
+  - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.
+  - **Gongsun Zan,** do nordeste e da Coreia: uma irmã e presentes que ninguém viu na capital.
+- **Idade das pretendentes:** todas têm 18 anos ou mais.
 - **[PROPOSTA]** A tentativa de Cao Cao contra Dong Zhuo e a fuga dele acontecem nos últimos dias dessa semana.
