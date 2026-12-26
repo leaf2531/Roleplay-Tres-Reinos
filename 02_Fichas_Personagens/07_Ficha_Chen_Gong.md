@@ -25,6 +25,7 @@
 7. Anos depois, serve Lu Bu contra Cao Cao. Capturado, recusa-se a pedir a vida, e Cao Cao chora e o executa. *(Referência. O destino aqui fica para a narrativa.)*
 
 ## III. Na nossa história
+- Ele e Cao Cao **juram irmandade** e fogem juntos. Uma patrulha de dez soldados os alcança, e André sai do mato e mata os dez.
 - **André, para ele:** um bárbaro culto que o deixa curioso. Começa com preconceito e termina com respeito.
 - **Na fogueira,** ouve a história de André e **não culpa Cao Cao.** Seguiu-o por um ideal: um homem arriscou a vida para matar um tirano, e a crueldade que veio depois é do tirano. Cao Cao não queria prejudicar aquela família.
 - **O que Cao Cao sente é outra coisa,** e é só dele. Chen Gong nem imagina que haja um segredo ali.

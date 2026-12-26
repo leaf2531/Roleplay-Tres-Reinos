@@ -11,7 +11,7 @@
 - Titus se recusa a ajoelhar, e Lu Bu não aceita ser ignorado. O orgulho de um contra o do outro. Ninguém planejou o massacre.
 
 ## 3. A luta
-- **Lu Bu** enfrenta os soldados romanos e Corvus.
+- **Lu Bu** enfrenta os soldados romanos e **mata Corvus**. André vê de longe. É aí que a rivalidade começa.
 - **Titus** comanda a guarda.
 - **Titus manda André proteger a irmã.** É a última ordem do pai, e ele obedece.
 
@@ -28,8 +28,22 @@
 3. **Faz Zhang Liao jurar que matou André** e levá-la prisioneira.
 4. Vai sustentar a mentira de que o irmão está morto, para que ninguém vá atrás dele.
 
-## 6. O que isso muda
+## 6. O que ele vê depois
+- André foge com esperança: vai voltar com um exército.
+- Já de longe, vê os pais serem golpeados e deixados no fogo. Acredita que morreram, e não pode contar a Ishtar.
+
+## 7. O que isso muda
 - **André é um homem morto para todo mundo.** O rapaz que corrige quem erra o nome dele não pode dizer o próprio nome.
 - **Zhang Liao** passa a ser conhecido como o homem que matou o próprio irmão de armas. Guarda a verdade e a fama ao mesmo tempo.
 - **Só Ishtar, Zhang Liao e os soldados dele** sabem que André vive. São os homens que comem com ele, e nenhum vai falar **[PROPOSTA]**.
-- **Guo Jia, Cao Ang e os outros amigos** acreditam na morte dele **[PROPOSTA]**.
+- **Guo Jia** chega tarde e acredita que Zhang Liao matou André. Amava os dois e perde os dois.
+- **Cao Ang e os outros amigos** também acreditam na morte dele **[PROPOSTA]**.
+
+## 8. A estrada
+1. Cao Cao passa dias tentando fugir, até ser capturado. O oficial responsável é Chen Gong.
+2. Os dois juram irmandade e escapam juntos.
+3. Uma patrulha de **dez soldados** os alcança.
+4. **André sai do mato e mata os dez.** Não finge ser outra pessoa. Faz aquilo porque Cao Cao era amigo do pai, porque Cao Ang era seu amigo e porque está enfurecido com a noite anterior.
+5. Vem a fogueira, e o silêncio de Cao Cao.
+
+*[PROPOSTA] Distância: Zhongmu fica longe demais de Luoyang para uma noite de viagem. A prisão de Cao Cao acontece num posto a menos de um dia da capital, sob a autoridade de Chen Gong.*
