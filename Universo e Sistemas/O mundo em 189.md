@@ -31,6 +31,8 @@ Este não é o mundo real. O passado foi outro, e as potências são maiores, ma
 - Da Britânia às portas de Dunhuang. O maior império do mundo, mais que o dobro da China em território, e o mais cercado.
 - **A fronteira chinesa:** Roma tem toda a bacia do Tarim. O posto principal é Loulan; do outro lado fica Dunhuang, a última cidade chinesa.
 - **Na Índia**, controla diretamente o Indo, as costas, o sul, o delta do Ganges e a ilha do Ceilão.
+- **Por dentro, em 189:** rica, enorme e mal governada. Cômodo se diverte na arena, e os generais das fronteiras viram reis sem coroa. A guerra civil já está no ar.
+- **As legiões de Loulan** são comandadas por um velho oficial que serviu com Titus em 163. Ele quer acreditar que o amigo está vivo, e Dong Zhuo usa isso. *Nome a definir.*
 - Não consegue tirar legiões de uma fronteira sem abrir outra. É por isso, e pela guerra civil, que não invade a China quando a embaixada cai.
 - **Por que Roma espera a partir de 189:** Dong Zhuo segura Roma com reféns. Enquanto disser que o embaixador vive, um ataque romano o mata. Quando a guerra civil começa, Roma passa a acreditar com mais facilidade nas mentiras dele, porque precisa acreditar.
 - **As colônias do mar do sul:** portos romanos e gregos entre a Índia e Jiaozhi. Kattigara, Takola e Sabara são nomes que os geógrafos gregos já usavam.
@@ -69,14 +71,15 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 - Reino fantoche de Roma, reduzido ao norte e ao centro, quase sem mar. Difícil de controlar, com revoltas constantes.
 
 ### Germânia
-- Povos germânicos fortes e unidos, a pior fronteira de Roma.
-- **[PROPOSTA]** Unidos pelos marcomanos, que enfrentaram Marco Aurélio também na nossa história.
+- Uma aliança de tribos com um rei de guerra, liderada pelos marcomanos. Só obedecem ao rei em tempo de guerra, e Roma é a guerra que nunca acaba.
+- É a pior fronteira de Roma.
 
 ### Reinos nórdicos
 - Já têm a cultura viking: navio longo, saque, comércio e exploração. Uppsala é o centro sagrado.
 
 ### Rus
 - Império extenso e avançado, com capital em Kiev. Os nórdicos o chamam de Garðaríki, o reino das cidades.
+- **Rus e nórdicos** são primos. Os reis de Kiev descendem de nórdicos que desceram os rios. Comerciam e se saqueiam, às vezes na mesma viagem.
 
 ### Aksum
 - Potência comercial do chifre da África, tão extensa quanto os Han da nossa história, de cultura parecida com a da antiga Cartago.
