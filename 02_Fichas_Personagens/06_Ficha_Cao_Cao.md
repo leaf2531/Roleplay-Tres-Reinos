@@ -10,7 +10,7 @@
 - **Filho mais velho:** Cao Ang, criado pela esposa principal, a senhora Ding.
 - **Onde mora:** a casa a oeste de Daqin Di.
 - **Saúde:** as dores de cabeça graves são dos últimos anos, por volta dos 65, como no romance. Em 189 ele é saudável. *(O romance mostra uma dor passageira antes de Guandu, quando ele tem uns 45 anos: lê o insulto de Yuan Shao, salta da cama e a dor some.)*
-- **Aparência:** a definir pelas imagens do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
+- **Aparência [PROPOSTA]:** 1,68 m, compacto, rosto largo, olhos pequenos e vivos, barba cheia até o alto do peito. O sorriso é de tio favorito, e os olhos não acompanham a piada. Em casa e entre amigos, manto preto com forro vinho e uma touca simples. A presença tem como referência o Cao Cao da série de 2010, o favorito do jogador. No romance: estatura média, olhos pequenos, barba comprida. As fontes antigas insistem que o tamanho dele não impressionava.
 
 ## II. O que cada um vê nele
 | Quem | O que vê |
@@ -84,3 +84,25 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
 - Ele nunca é só vilão nem só herói. O choro e a crueldade são verdadeiros, e às vezes acontecem na mesma cena.
 - O leitor precisa gostar dele. É divertido, rápido e generoso, e é por isso que assusta.
 - André não percebe os testes. O leitor atento percebe.
+
+## X. Prompt de aparência
+*Não precisa de imagem anexada.*
+```
+Anime illustration, clean sharp lineart, rich cel shading, defined shadows, warm lamplight. Vertical 2:3 format.
+
+SUBJECT: a Chinese nobleman and officer, 34 years old, in Luoyang, Han dynasty China, year 189. Seen from the knees up, he leans over a large wooden table filled with sand, shaped into hills and a river, with small carved wooden soldiers in formation.
+
+FACE, the top priority: a broad, slightly rounded, masculine face with strong cheekbones and warm skin. Small, narrow, very lively dark eyes with fine laugh lines, straight thick eyebrows. A full dark beard, long enough to reach the top of his chest, thick and a little untidy, with a mustache that follows the smile. He is not a pretty man, but he is magnetic.
+
+EXPRESSION: a warm, amused, friendly smile, like a favorite uncle about to tell a good story. The eyes do not join the joke: they are fixed on the viewer, calm and attentive, already measuring the answer.
+
+HAIR: black, tied in a topknot under a simple small black cloth cap, a few loose strands at the temples.
+
+BODY AND POSE: 1.68 meters tall, compact and solid, completely at ease. One forearm rests on the edge of the table. Between two fingers he holds a carved wooden Roman legionary, taken from the enemy line. The other hand holds a bronze wine cup.
+
+CLOTHES: a comfortable but expensive Han dynasty robe in black wool with a deep wine-red inner layer, crossed collar, wide sleeves, thin bronze-colored embroidery of waves along the edges. The collar is a little loose, as at a friend's house. A dark leather belt with a small leather pouch. No armor, no crown, no jewelry.
+
+SETTING: a study in a Roman house at night, year 189. Shelves with scrolls and leather-bound books, an old legionary shield on the wall, a bronze oil lamp on the table that lights his face from below and to one side, so that half of the smile is in shadow.
+
+Avoid: armor, tall official hat, crown, angry face, villain grin, white hair, old man, tall slender body, red lanterns, Japanese clothes, text.
+```
