@@ -9,6 +9,20 @@
 - **O que faz:** oficialmente, nada. Recusa cargos, e todos os segredos da cidade passam por ele.
 - **Como vive:** de favor do André, que paga a comida, o vinho e o teto sem nunca fazer conta. Quem faz as contas é Ishtar, e ela sabe o quanto ele custa **[PROPOSTA]**.
 - **Saúde:** ainda é saudável.
+- **Aparência:** a definir pela imagem do jogador.
+
+### Voz
+- Direto e calmo. Pensa em listas e compara os dois lados ponto por ponto: "Você tem três motivos para ir e um para ficar. O um ganha."
+- Com André, usa isso até para escolher o vinho.
+- Nada o abala, menos Ishtar.
+
+### O que ele vê em André
+- **Um senhor que ainda não sabe que é um.** Passou a vida procurando alguém digno de servir, e não disse ao amigo que talvez já tenha achado.
+- Se um dia vai ser André ou Cao Cao, a narrativa decide.
+
+### Na noite da queda
+- Está fora da casa. Percebe o ataque pelos sinais na cidade e corre até Daqin Di, mas chega com o portão já cercado.
+- Fica com essa culpa: ele, que vê tudo antes dos outros, viu tarde.
 
 ### O que ele sabe
 - **O romance dos irmãos:** percebeu sozinho. Nunca disse, só fez uma piada que gelou André.
