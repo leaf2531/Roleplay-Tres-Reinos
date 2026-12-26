@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 11, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 12, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -59,6 +59,7 @@ As tabelas de consumo, preço e marcha ganham um documento próprio, com fontes 
 ### 2.4 Violência, atrocidade e reputação
 - A violência é gráfica quando a cena pede, como nas outras crônicas.
 - André é capaz de atrocidades. O mundo lembra: cidades fecham os portões ou se rendem por medo, sobreviventes voltam, aliados se afastam.
+- A violência sexual existe neste mundo como crime de guerra. É narrada pelo horror e pelas consequências, e nunca como cena de sexo.
 - A narração não julga. As consequências, sim.
 
 ### 2.5 Idade

@@ -210,7 +210,7 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 - **Sozinho:** canta em latim, baixinho, as canções da mãe. Em público canta alto e outras coisas.
 
 ### A casa
-- **O veterano:** um velho legionário de Titus, ranzinza, viu André nascer e cuida da casa. Morre na noite da queda, antes que André veja os pais caírem.
+- **Gaius Valerius Brocchus:** velho legionário de Titus, ranzinza (*Brocchus* é apelido de dentes salientes). Viu André nascer e cuida da casa. Morre na noite da queda, antes que André veja os pais caírem.
 - **Os servos:** a família trata a servidão como coisa normal, como em Roma. Trata bem. André sabe o nome de todos e nunca se perguntou se queriam estar ali.
 
 ### O costume que todos estranham
@@ -227,7 +227,21 @@ Barba feita e cabelo curto, à romana. Para um chinês da época, cortar o cabel
 No fundo, ele acha que os bárbaros são os chineses. Admira o que construíram, tem amigos entre eles e os trata como exceções. A raiva de ser chamado de bárbaro vem de ouvir da boca dos outros o que ele mesmo pensa deles. Quem convive com ele percebe cedo ou tarde.
 
 ### Inimigos que se rendem
-Uma chance, uma só. Quem se rende cedo é bem tratado. Quem resiste paga por todos.
+Uma chance, uma só. Quem se rende cedo é bem tratado. Quem recusa a primeira oferta paga por todos.
+
+### O comandante
+*Em 189 ele ainda não comandou ninguém. Isto é a tendência dele, não um feito.*
+- **Como pensa:** vence antes, no grão e no terreno. Escolhe onde e quando, com o inimigo já com fome.
+- **Onde erra:**
+  - controla tudo e não delega; se ele cai ou demora, o exército para
+  - vai à frente e some no combate quando a cólera chega
+  - exige de camponeses o que exigiria de romanos
+- **A tirania:** quando a oferta é recusada, é capaz de mandar queimar aldeias e soltar a tropa sobre a população, com saque, massacre e estupro. A fama corre na frente do exército, e os mais fracos se rendem por saber o que acontece com quem não se rende.
+- **Como ele explica:** uma cidade destruída poupa dez que se rendem sem luta. A conta costuma fechar, e é isso que a torna perigosa.
+- **A contradição:** a mãe o ensinou a cuidar do povo, e ele conheceu a fome no mercado aos 7 anos. Sabe exatamente o que está fazendo e com quem.
+
+### A linha que jura não cruzar
+Abandonar os próprios homens. Já deixou alguém para trás uma vez. A outra é não matar quem o adotou.
 
 ## XIII. O que ele sabe e o que não sabe
 | Assunto | Em 189 |
@@ -245,4 +259,6 @@ Uma chance, uma só. Quem se rende cedo é bem tratado. Quem resiste paga por to
 - O perigo aparece quando ele fica quieto.
 - Compara o que vê com Roma, inclusive quando está errado: ele nunca pisou lá.
 - Não reza nem lê presságios. Quem faz isso são os outros.
+- As atrocidades têm peso: vítimas com rosto, sobreviventes que voltam, soldados que mudam depois. A violência sexual aparece como crime de guerra, pelo horror e pelas consequências, e nunca como cena de sexo.
+- Quando ele para de fazer a barba, algo quebrou. A canção em latim é o luto que ele não consegue chorar.
 - O luto não é explicado. Aparece no que ele evita dizer.
