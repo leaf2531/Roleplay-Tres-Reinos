@@ -41,8 +41,7 @@ Resumo dos *Registros dos Três Reinos* (Chen Shou) e das notas deles, para mant
 - Entendia as intenções de Cao Cao melhor que qualquer outro.
 - Adoeceu depois de uma campanha no norte, em 207, e morreu com menos de 40 anos. *(Referência. O destino aqui fica para a narrativa.)*
 
-### Prompt novo, no estilo atual
-*Anexar a imagem oficial dele.*
+### Prompt da imagem oficial
 ```
 The attached image shows the main character. Create a new portrait of the SAME man: same lean handsome face, same thick dark eyebrows, same intense brown eyes, same dark hair tied in a topknot under a blue cloth scholar's cap with loose messy strands on the forehead, same blue silk robe with a faint leaf pattern and broad dark brown borders with golden cloud scrolls.
 
@@ -61,8 +60,8 @@ SETTING: the roof of a Roman house in Luoyang, red Roman tiles under him, below 
 Avoid: beard, mustache, child or teenage look, armor, weapons, angry shouting face, neat posture, red paper lanterns, Ming or Qing dynasty buildings, Japanese clothes, text.
 ```
 
-### Prompt de aparência
-*Usado para a imagem oficial acima, com a referência do jogador anexada.*
+### Prompt da primeira versão
+*Com a referência do jogador anexada.*
 ```
 Redraw the man in the attached image in a new art style. Change only the style. Keep the man exactly as he is: same face, same hair, same clothes, same pose, same gesture, same expression.
 
@@ -94,8 +93,7 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 - **O nome:** a família trocou Nie por Zhang, por vergonha. André sabe, e é o único. O homem que tem orgulho do próprio nome guarda a vergonha do outro.
 - **Servir Dong Zhuo:** tem vergonha, mas mais de mil homens dependem dele, e com Dong Zhuo eles comem.
 
-### Prompt novo, no estilo atual
-*Anexar a imagem oficial dele.*
+### Prompt da imagem oficial
 ```
 The attached image shows the main character. Create a new portrait of the SAME man: same serious handsome face, same thick dark eyebrows, same brown eyes, same black hair in a high ponytail held by a silver ring, same loose bangs over a blue-green headband, same dark iron plate armor with brown leather borders, same worn black cloak pinned with a silver brooch, same wine-red sash.
 
@@ -212,4 +210,26 @@ HORSE: a full-sized chestnut horse with a white blaze on its face, taller than h
 SETTING: the stable yard of an aristocratic house in autumn, packed earth, straw, wooden stalls. Behind him, a tall plastered wall, and over the top of the wall, the terracotta roof tiles and one white column of the Roman house next door.
 
 Avoid: beard, mustache, armor, sword, stirrups, red lanterns, luxurious gold robes, childish proportions, oversized eyes, Japanese clothes, text.
+```
+
+### Prompt novo, no estilo atual
+*Anexar a imagem oficial dele.*
+```
+The attached image shows the main character. Create a new portrait of the SAME boy: same open and gentle face, same straight dark eyebrows, same warm dark brown eyes, same black shoulder-length hair with a small topknot tied with an ivory cloth band, same soft sage green robe with an ivory inner layer, same white jade pendant, and the same chestnut horse with a white blaze.
+
+Anime illustration, clean sharp lineart, rich cel shading, deep dramatic shadows, the last golden light of sunset from one side and blue shadows on the other. Vertical 2:3 format. ONE boy and his horse.
+
+SUBJECT: a Chinese teenage boy, 16 years old, eldest son of a noble family, in Luoyang, Han dynasty China, late autumn of the year 189. 1.72 meters tall, slim, with the relaxed posture of a born rider. Clean-shaven.
+
+EXPRESSION: a small, sincere, slightly shy smile, eyes straight at the viewer. Someone everybody trusts at first sight, and who has no idea how rare that is.
+
+POSE: seen from the knees up, he stands beside his horse in a stable yard and holds out the reins toward the viewer with an open hand, offering his own horse without thinking twice. His other hand rests on the neck of the animal, which turns its head to look at him.
+
+CLOTHES: the sage green robe is discreet and well made, sleeves tied back at the forearms with leather cords, a brown leather belt with a small roll of clean white bandage tucked into it, dark trousers, riding boots with a little mud. A hunting bow and a quiver of arrows on his back.
+
+HORSE: full-sized, 1.50 meters tall at the shoulder, healthy and calm, a simple leather bridle, a plain saddle pad with no stirrups.
+
+SETTING: the stable yard of an aristocratic Chinese house, packed earth, straw, wooden stalls in shadow. Behind him, a high plastered wall with worn footholds, as if boys had climbed it for years. Over the top of the wall, lit by the sunset, the red tiles and one white column of the Roman house next door, with warm lamplight already burning.
+
+Avoid: beard, mustache, armor, sword, stirrups, sad expression, luxurious gold robes, childish proportions, oversized eyes, red paper lanterns, Japanese clothes, text.
 ```
