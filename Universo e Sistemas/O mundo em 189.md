@@ -32,7 +32,7 @@ Este não é o mundo real. O passado foi outro, e as potências são maiores, ma
 - **A fronteira chinesa:** Roma tem toda a bacia do Tarim. O posto principal é Loulan; do outro lado fica Dunhuang, a última cidade chinesa.
 - **Na Índia**, controla diretamente o Indo, as costas, o sul, o delta do Ganges e a ilha do Ceilão.
 - Não consegue tirar legiões de uma fronteira sem abrir outra. É por isso, e pela guerra civil, que não invade a China quando a embaixada cai.
-- **[PROPOSTA] Entre 189 e a guerra civil:** Dong Zhuo segura Roma com reféns. Enquanto disser que o embaixador vive, um ataque romano o mata.
+- **Por que Roma espera a partir de 189:** Dong Zhuo segura Roma com reféns. Enquanto disser que o embaixador vive, um ataque romano o mata. Quando a guerra civil começa, Roma passa a acreditar com mais facilidade nas mentiras dele, porque precisa acreditar.
 - **As colônias do mar do sul:** portos romanos e gregos entre a Índia e Jiaozhi. Kattigara, Takola e Sabara são nomes que os geógrafos gregos já usavam.
 - **[PROPOSTA]** Bairros de mercadores romanos em Panyu, no sul da China.
 
