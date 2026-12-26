@@ -31,7 +31,9 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 ## IV. Diao Chan
 - **Amiga de Ishtar desde a infância.** É a filha de criação de Wang Yun, e Ishtar cresceu frequentando aquela casa.
 - **[PROPOSTA] Idade:** 21 anos em 189, dois a menos que Ishtar. No plano contra Dong Zhuo, em 192, tem 24.
-- **O peso disso:** o plano que derruba Dong Zhuo passa por ela. Ishtar não usa uma peça qualquer: usa a melhor amiga.
+- **O que ela é para Ishtar:** uma amiga útil. Ishtar gosta da companhia dela e nunca deixou de saber para que ela serve: a beleza, a casa de Wang Yun, a lealdade.
+- **O que Ishtar não enxerga:** Diao Chan foi a única menina da corte que ficou do lado dela, e ficou de graça. É o defeito de Ishtar em pessoa.
+- **O peso disso:** o plano que derruba Dong Zhuo passa por ela. Para Ishtar, em 189, usá-la não seria traição, e sim a razão de tê-la por perto.
 - Como a amizade sobrevive a isso, ou não, a narrativa decide.
 
 ## V. Passado
@@ -46,7 +48,15 @@ Quatro maneiras de liderar, e uma contradição que as atravessa. Os nomes são 
 - **Estratégia ampla.** Não só guerra: política, comércio, sucessão, abastecimento. Vê o tabuleiro inteiro, dez jogadas à frente.
 - **Espada.** Luta bem. Treinou com Corvus e com o irmão, e venceria a maioria dos soldados. Contra André, perde. Prefere que não precise.
 
-## VII. A rede na corte
+## VII. Voz e gesto
+- **Voz:** irônica. Quase toda frase tem duas leituras, e ela observa qual delas a pessoa entendeu. É assim que mede os outros.
+- **[PROPOSTA] Quando a ironia some, há perigo.** Com raiva ela fica fria e direta, e quem a conhece percebe na hora.
+- **Gesto:** chama o irmão pelo nome inteiro, "André Silverseal", quando está com raiva ou com medo. No resto do tempo, é só André.
+
+## VIII. O pai
+- Adora Titus e quer provar que ele errou. A frase da mesa de areia ficou: ele já esqueceu, ela não.
+
+## IX. A rede na corte
 - Criados que ouvem tudo.
 - As esposas dos nobres, amigas de Helena.
 - **Wang Yun**, que a conhece desde menina por causa de Diao Chan.
