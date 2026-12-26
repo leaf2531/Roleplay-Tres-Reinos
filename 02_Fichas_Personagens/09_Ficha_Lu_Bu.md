@@ -1,6 +1,12 @@
 # LU BU (Fengxian)
 ### Ficha de personagem — O Filho de Daqin
-*Em construção. Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
+*Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude. Na dúvida, vale o romance.*
+
+![Lu Bu](Imagens/Lu%20Bu.png)
+*Lu Bu em 189, com 29 anos e 2,08 m, ao lado de dois guardas de 1,75 m.*
+
+![Lu Bu no Red Hare](Imagens/Lu%20Bu%20-%20Red%20Hare.png)
+*Lu Bu e o Red Hare na noite da queda.*
 
 ## I. Identidade
 - **Idade:** 29 anos em 189, nascido em 160.
