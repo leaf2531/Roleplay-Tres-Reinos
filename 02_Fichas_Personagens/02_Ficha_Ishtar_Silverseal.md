@@ -166,6 +166,7 @@ Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, ci
 
 ## XII. Os homens poderosos
 - **Dong Zhuo:** um animal, e animais têm dono. Despreza o homem e já estuda como conduzi-lo.
+- **Li Ru,** conselheiro e genro de Dong Zhuo, será o maior adversário dela no começo: ocupa o lugar que ela vai precisar tomar.
 - **Cao Cao:** nunca confiou nele. Sente que ele calcula demais, porque ela faz igual. Os pais o tratam como amigo, e ela é a única da casa que o observa.
 
 ## XIII. O limite
