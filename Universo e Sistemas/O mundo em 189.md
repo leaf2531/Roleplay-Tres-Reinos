@@ -1,6 +1,6 @@
 # O MUNDO EM 189
 ### O Filho de Daqin — geografia, potências e blocos
-*Versão 4, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
+*Versão 5, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
 
 ![Mapa do mundo em 189](Mapa%20do%20mundo%20-%20189.png)
 
@@ -51,11 +51,14 @@ Dois reinos e um povo só. Os dois lados se reconhecem como a mesma gente, que o
 | | Yamatai, o norte | Kuna, o sul |
 |---|---|---|
 | **Terras** | Do centro ao norte de Honshu | Kyushu, Shikoku e o oeste de Honshu |
-| **Capital** | Yamato | Kikuchi |
-| **Governo [PROPOSTA]** | Himiko, rainha e xamã, cerca de 19 anos em 189 | Himikuko, o rei que não a reconhece |
+| **Capital** | Yamato | Satsuma, no extremo sul de Kyushu **[PROPOSTA]** |
+| **Governo** | Himiko, rainha e xamã, cerca de 19 anos em 189 **[PROPOSTA]** | **Shimazu Sakuya**, do clã Shimazu, 18 anos em 189. Jovem e muito inteligente *(o primeiro nome é **[PROPOSTA]**)* |
 | **Postura em 189** | Honra a aliança com a China | Espera para ver quem vence |
 
-Os nomes dos dois reinos e dos dois governantes vêm das crônicas chinesas, que já contam a rivalidade entre eles.
+- Os nomes dos dois reinos e o de Himiko vêm das crônicas chinesas, que já contam a rivalidade entre eles.
+- **O clã Shimazu** é real, mas aparece mil anos depois na nossa história, no mesmo lugar: Satsuma. Aqui, já governa o sul.
+- **Sakuya** vem de Konohanasakuya, a deusa das flores de cerejeira, cujas lendas se passam no sul de Kyushu.
+- Os dois Japões são governados por mulheres da mesma idade: uma pela fé, a outra pela cabeça.
 
 ### Planalto do Tibete
 - **Zhangzhung**, no oeste, e os **Qiang**, no leste. Independentes, pobres e difíceis de atacar. Ficam entre Roma, Índia e China.
