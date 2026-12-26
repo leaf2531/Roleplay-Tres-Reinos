@@ -1,11 +1,35 @@
 # O Filho de Daqin
 
-Roleplay literário baseado no *Romance dos Três Reinos*. Começa em 189, com a queda de Luoyang nas mãos de Dong Zhuo.
+Roleplay literário baseado no *Romance dos Três Reinos*. Começa em Luoyang, no outono de 189, com a queda da embaixada romana.
 
 | Pasta | Conteúdo |
 |---|---|
-| `Universo e Sistemas` | Documento base, o mundo em 189 e o mapa |
-| `02_Fichas_Personagens` | Fichas dos personagens |
-| `01_Capitulos` | Capítulos da crônica |
+| `Universo e Sistemas` | Documento base, o mundo em 189, a embaixada, a villa e a noite da queda |
+| `02_Fichas_Personagens` | Fichas, prompts e imagens dos personagens |
+| `01_Capitulos` | Plano e capítulos da crônica |
 
-**Antes de escrever um capítulo:** ler o documento base, as fichas dos personagens da cena e o registro do capítulo anterior.
+## Como o trabalho se divide
+- **Este repositório é a fonte.** As fichas e os documentos são construídos num chat, o Laboratório RTK. Os capítulos são escritos em outro.
+- **[PROPOSTA]** marca ideia do Claude ainda não confirmada. Tudo o que não tem marca foi decidido pelo jogador ou vem do romance.
+- Quando dois documentos divergirem, vale o mais específico: `A noite da queda.md` e o plano do capítulo valem sobre as fichas.
+
+## Antes de escrever o Capítulo 1
+Ler, nesta ordem:
+1. `01_Capitulos/Plano do Capitulo 1.md`
+2. `Universo e Sistemas/A noite da queda.md`
+3. `Universo e Sistemas/Tres Reinos - Documento base.md`
+4. `Universo e Sistemas/A embaixada romana - Daqin Di.md` e `A villa de Daqin Di.md`, com a planta
+5. As fichas, todas: André, Ishtar, Titus e Helena, os amigos, Dong Zhuo e Li Ru, Cao Cao, Chen Gong, a gente da embaixada e Lu Bu
+6. `Universo e Sistemas/O mundo em 189.md`
+
+## Antes dos outros capítulos
+Ler o documento base, as fichas dos personagens da cena e o registro do capítulo anterior.
+
+## Regras fixas
+- Vale o protocolo geral de narração do jogador. André em primeira pessoa; terceira pessoa só nas cenas sem ele.
+- Cada capítulo sai em três entregas contínuas, sem rótulo de parte. O registro vem só no fim da terceira.
+- Cao Cao, Dong Zhuo, Li Ru e Lu Bu seguem o romance.
+- Destinos ficam para a narrativa, salvo os já decididos: Corvus, Brocchus e Gan Xu na noite da queda, e Cao Ang em 197.
+- Todo par romântico ou sexual tem 18 anos ou mais na data da cena. André e Ishtar são amantes só desde 189, e nada anterior insinua outra coisa.
+- A violência sexual aparece como crime, pelo horror e pelas consequências, nunca como cena de sexo.
+- A cena "O grampo de prata", na ficha da Ishtar, existe só na ficha e nunca é narrada.

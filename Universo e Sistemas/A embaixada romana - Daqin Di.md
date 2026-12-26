@@ -51,9 +51,9 @@ Cerca de 200 pessoas.
 ## 8. Por que a família ficou
 O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita que a imunidade ainda vale. Helena discorda, e está certa.
 
-## 9. A última semana
-- O Capítulo 1 começa **uma semana antes da queda**. A invasão é num domingo à noite, o *dies Solis* dos romanos.
-- **No domingo**, famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
+## 9. O último dia
+- O Capítulo 1 começa **no domingo de manhã**, o *dies Solis* dos romanos. A invasão é na noite do mesmo dia.
+- **À noite,** famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
 - **De quem foi a ideia** de receber todas no mesmo dia fica para a narrativa.
 - **Ishtar** recebe cada uma com perfeição e acha o defeito de todas.
 - **A pretendente que o leitor vai lembrar** é a que quer mesmo casar com André: **Sun Jiang, a filha mais velha de Sun Jian, 20 anos**, personagem nossa. *Jiang* é "rio". Não é Sun Shangxiang, que ainda é criança.
@@ -66,7 +66,7 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
   - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.
   - **Gongsun Zan,** do nordeste e da Coreia: uma irmã e presentes que ninguém viu na capital.
 - **Idade das pretendentes:** todas têm 18 anos ou mais.
-- Cao Cao já tentou matar Dong Zhuo e está foragido desde antes da segunda-feira.
+- Cao Cao já tentou matar Dong Zhuo e está foragido há dias.
 
 ### Sun Jiang
 ![Sun Jiang](../02_Fichas_Personagens/Imagens/Sun%20Jiang.png)
