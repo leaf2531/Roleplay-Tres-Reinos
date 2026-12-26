@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 10, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 11, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -126,6 +126,8 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 - **A vingança roubada:** Lu Bu mata Dong Zhuo, mas foi Ishtar quem pôs a arma na mão dele.
 
 ### 3.7 A morte dos pais (189)
+> **Em estudo, ideia do jogador:** os pais não morrem nesta noite. André os vê de longe serem golpeados e deixados no fogo, e acredita que morreram. Na verdade, são capturados. Anos depois ele descobre que estão vivos, e então os perde de verdade.
+
 - Dong Zhuo exige que o general o sirva. Ele recusa. Os soldados matam o casal. André foge do palácio com a espada do pai, e Ishtar fica.
 - **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo manda matar todos os que ele julga cúmplices, e a recusa do general sela a sentença.
   - Na fogueira, ouvindo a história de André, Cao Cao entende que foi a própria fuga que matou aqueles pais. Não conta a André, e semanas depois o adota. Ishtar também sabe, e guarda.
@@ -279,15 +281,16 @@ Vale o protocolo geral de narração. Só para este universo:
 
 ---
 
-## 10. Capítulo 1 [PROPOSTA de roteiro]
+## 10. Capítulo 1
 
-1. **O mar e a corte (166).** O general e os navios romanos chegam com ouro, pedras, armas e presentes que ninguém na corte do imperador Huan tinha visto. Corte para 189: o filho dele treina com a lança no pátio enquanto o palácio pega fogo.
-2. **A noite.** Semanas depois do incêndio, com Dong Zhuo já dono da corte e Cao Cao recém-fugido: a recusa do general, a morte do casal, a fuga de André com a espada, Ishtar deixada para trás.
-3. **A estrada.** Dois homens cercados por soldados; um rapaz sai do mato. A fogueira, a história e o silêncio de Cao Cao.
+- **Direção do jogador:** a história começa num dia normal. André convive com o pai, a mãe, a irmã e os amigos. À noite, a tragédia.
+- **[PROPOSTA]** O dia é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. No meio do dia, chega a notícia de que Cao Cao tentou matá-lo e fugiu.
+- **[PROPOSTA]** A embaixada de 166 vira um prólogo curto ou uma história contada por Titus durante o dia.
+- Depois vêm a estrada, a emboscada, a fogueira e o silêncio de Cao Cao. A casa de Lü Boshe abre o Capítulo 2.
 
-*Ordem dos fatos: incêndio do palácio → Dong Zhuo toma Luoyang → Cao Cao tenta matá-lo e foge → morte dos pais → André encontra Cao Cao. O incêndio e a morte dos pais não cabem na mesma noite.*
+*Ordem dos fatos: incêndio do palácio → Dong Zhuo toma Luoyang → Cao Cao tenta matá-lo e foge → a noite da queda → André encontra Cao Cao.*
 
-A casa de Lü Boshe abre o Capítulo 2.
+**Fichas necessárias antes do Capítulo 1:** Titus, Helena, Ishtar, Guo Jia, Zhang Liao, Cao Cao, Chen Gong e Dong Zhuo.
 
 ---
 
@@ -298,7 +301,7 @@ A casa de Lü Boshe abre o Capítulo 2.
 3. Causa e limites do não envelhecer (5.4).
 4. Estribos e armas famosas. O romance dá a Lu Bu e a Guan Yu armas de séculos depois. Sugestão: manter as do romance.
 
-**Próximas fichas:** Ishtar, os pais, Tong Yuan, Cao Cao, Lu Bu, Dong Zhuo e Chen Gong.
+**Próximas fichas:** os pais, Ishtar, Guo Jia, Zhang Liao, Tong Yuan, Cao Cao, Lu Bu, Dong Zhuo e Chen Gong.
 
 ---
 

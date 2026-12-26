@@ -131,6 +131,12 @@ André nunca o venceu, e quer encontrá-lo para resolver isso. Zhao Yun (Zilong)
 | **Yuan Shu** | Orgulhoso do próprio sangue, não suporta um bárbaro mais admirado que ele |
 | **Maridos e credores** | São muitos. Os maridos têm razão, e os credores também |
 
+### A noite da queda
+- **O que ele acredita:** viu os pais, de longe, serem golpeados e deixados no fogo. Para ele, estão mortos.
+- **Ishtar** o puxa para longe antes que ele chegue lá. Manda pegar a espada e fugir, e diz que vai ganhar tempo.
+- **A mentira dela:** diz que tem um plano. Não tem nenhum. Só tem a certeza de que não será morta se for capturada.
+- **Em aberto, para a narrativa:** a última conversa com Titus e o caminho da fuga.
+
 ### O que leva na fuga
 - A espada do pai.
 - **Quatro códices romanos encadernados.** Ele não terminou de ler nenhum.
