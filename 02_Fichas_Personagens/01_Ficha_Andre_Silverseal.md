@@ -17,7 +17,8 @@
 - **Em duelo:** coreografado e épico. Lê o adversário e conduz a troca de golpes.
 - **Em batalha:** extremamente violento e brutal.
 - **Armas:** a *spatha* do pai, a pé, é tudo o que ele tem na fuga. A lança, a cavalo, vem depois, durante a história.
-- **Mortes antes de 189:** nenhuma. A fuga é a primeira vez que mata. Descobre no meio do horror que é muito bom nisso, e que gostou.
+- **Quem ele já matou antes da fuga:** um homem, em 189, o pretendente de Ishtar, num duelo aceito pelos costumes (VII).
+- **A fuga é outra coisa:** a primeira vez que mata sem regra, sem plateia e mais de um. Descobre no meio do horror que é muito bom nisso, e que gostou.
 - **Diante de Lu Bu, em 189:** igual em técnica, inferior em força, fôlego e guerra vivida.
 
 ## IV. Fraquezas
@@ -78,8 +79,22 @@ Helena era profundamente aristocrática. Ensinou a ele e a Ishtar:
 
 ### Ishtar
 - Inseparáveis desde sempre, melhores amigos. Os dois se amam mais do que qualquer outra coisa.
-- **O segredo:** são amantes. Começou em 189, com os dois já adultos, ele com 18 anos e ela com 23. Antes disso eram só irmãos, e nenhuma cena, lembrança ou insinuação de antes dessa idade diz outra coisa.
+- **O segredo:** são amantes desde 189, com os dois já adultos, ele com 18 anos e ela com 23. Antes disso eram só irmãos, e nenhuma cena, lembrança ou insinuação de antes dessa idade diz outra coisa.
+- **Como começou:** um nobre pediu a mão de Ishtar, e os dois perceberam que não suportavam a ideia. Numa noite de festa, tomaram uma decisão que nenhum quis desfazer.
+- **O duelo:** André desafiou o pretendente e o matou. Ninguém o julgou, porque duelos assim aconteciam. Ishtar ficou feliz, e não escondeu isso dele.
+- **Quem sabe:**
+  - **Guo Jia** percebeu sozinho. Nunca disse nada, só fez uma piada que gelou André.
+  - **Helena** sabia. Teve uma conversa só com Ishtar e apoiou os dois. **André não sabe dessa conversa [PROPOSTA].**
+- **Culpa:** nenhuma, dos dois lados. Só cuidado. Acham-se acima da regra e só temem ser descobertos.
 - Deixá-la no palácio é a pior coisa que ele já fez.
+
+### Onde os dois discordam
+| | André | Ishtar |
+|---|---|---|
+| **Tomar o poder** | Conquista à vista de todos | Manda sem ser vista |
+| **Usar o poder** | O general: comando, hierarquia, estratégia centralizada, disciplina e ordem | Cultiva, serve, desenha o sistema e rege os melhores (ver a ficha dela) |
+| **Os fracos** | Submetem-se ao forte ou perecem | Crescem se o solo for bom, desde que ela seja a dona da terra |
+| **Os chineses** | Bárbaros, com exceções que admira | Bárbaros, incapazes de se governar. Por isso ela precisa governar |
 
 ### Cao Cao, antes da adoção
 O pai de Cao Ang, amigo dos pais dele, um tio divertido. André mal reparava nele. É na estrada, depois da fuga, que o vê de verdade pela primeira vez.
