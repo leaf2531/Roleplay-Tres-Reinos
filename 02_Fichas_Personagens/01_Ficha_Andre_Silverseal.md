@@ -73,8 +73,15 @@ Titus era o mestre e o melhor amigo dele. Conversavam de igual para igual, com h
 - Cresceu rico. A fuga é a primeira vez na vida em que não tem nada.
 
 ### Amigos
-- Cao Ang, Yuan Tan e Sun Ce.
-- O amigo mais próximo: **a decidir**.
+| Quem | O que é para André |
+|---|---|
+| **Guo Jia** (Fengxiao), 19 anos | O melhor amigo |
+| **Zhang Liao** (Wenyuan), 20 anos | Irmão de armas. Treinavam juntos, e ele sabe exatamente o quanto André é habilidoso |
+| **Cao Ang**, filho de Cao Cao | Bom amigo desde antes de 189 |
+| **Yuan Tan**, filho de Yuan Shao | Conhecido da corte |
+| **Sun Ce**, 14 anos, filho de Sun Jian | Conhecido das visitas do pai à capital |
+
+**[PROPOSTA]** Pela história, Zhang Liao só chega à capital perto de 189. Na nossa versão, vem um ano antes, para a amizade ter tempo de existir.
 
 ### O que leva na fuga
 - A espada do pai.
