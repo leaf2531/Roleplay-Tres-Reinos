@@ -1,7 +1,7 @@
 # O FILHO DE DAQIN
 ### Roleplay Três Reinos — documento base
 
-*Versão 12, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
+*Versão 13, para aprovação. Daqin é o nome que os chineses davam a Roma. Começo da história: outono de 189.*
 
 **Como ler:**
 - Sem marca: decidido por você nas rodadas de perguntas, ou fato do romance e da história.
@@ -128,6 +128,8 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 
 ### 3.7 A morte dos pais (189)
 > **Em estudo, ideia do jogador:** os pais não morrem nesta noite. André os vê de longe serem golpeados e deixados no fogo, e acredita que morreram. Na verdade, são capturados. Anos depois ele descobre que estão vivos, e então os perde de verdade.
+>
+> Se Ishtar sabe disso ou não, a narrativa decide.
 
 - Dong Zhuo exige que o general o sirva. Ele recusa. Os soldados matam o casal. André foge do palácio com a espada do pai, e Ishtar fica.
 - **O segredo (aprovado):** Cao Cao visitava o casal **como amigo**. A culpa dele é indireta: não os entregou nem quis a morte deles. Quando Cao Cao falha em matar Dong Zhuo e foge, Dong Zhuo manda matar todos os que ele julga cúmplices, e a recusa do general sela a sentença.
