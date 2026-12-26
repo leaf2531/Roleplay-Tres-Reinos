@@ -1,6 +1,6 @@
 # O MUNDO EM 189
 ### O Filho de Daqin — geografia, potências e blocos
-*Versão 2, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
+*Versão 3, para aprovação. **[PROPOSTA]** marca o que é ideia do Claude. O resto é decisão do jogador.*
 
 ![Mapa do mundo em 189](Mapa%20do%20mundo%20-%20189.png)
 
@@ -86,14 +86,36 @@ Aliados da China, com culturas próprias do frio. São nomes que os cronistas ch
 - O norte da Britânia e Gales nunca caíram. Roma ora comercia, ora luta com eles.
 - As minas da família Silverseal ficam bem em frente às terras dos siluros.
 
-## 4. Linha do tempo [PROPOSTA]
+## 4. O passado
+
+### Alexandre viveu mais trinta anos
+Tudo muda aqui. Alexandre não morre aos 32 anos: governa por mais trinta e deixa um Oriente grego, unido e cheio de cidades. Roma, quando chega, herda esse mundo quase pronto. É por isso que passou da Pártia, e é por isso que há colônias gregas no mar do sul.
+
+### A guerra de 163
+1. **A batalha campal de Loulan.** Titus enfrenta a cavalaria pesada e os besteiros chineses. Perde muitos homens e vence. O poderio romano assusta os oficiais do império.
+2. **O cerco de Dunhuang.** A legião dele quase toma a cidade. Os chineses veem de perto a engenharia romana e a temem. O inverno salva a cidade, e Titus recua.
+3. **O intérprete.** Tempos depois, chega uma comitiva chinesa com um intérprete e oferece a paz, com respeito. Ao mesmo tempo, o imperador reúne um exército enorme. Os batedores de Titus dizem que é como se todas as legiões romanas tivessem vindo juntas contra eles.
+4. **A paz.** Titus é pragmático e aceita. A China manda uma embaixada a Roma, e Roma manda uma à China.
+
+**A lenda de Titus:** o romano que venceu no campo, quase tomou Dunhuang e soube parar. Os generais mais velhos ainda contam a história, e ela respinga em André e em Ishtar.
+
+### O tratado
+- **A embaixada é autônoma:** solo romano em Luoyang, com guarda própria. É o que Dong Zhuo viola.
+- **A Rota da Seda** fica aberta e dividida. Cada lado cobra imposto até a própria fronteira.
+- **Um embaixador chinês vive em Roma**, na mesma situação de Titus.
+
+### Como um povo vê o outro
+Fascínio e moda. Vidro romano em Luoyang, seda em Roma. Quem é rico quer parecer estrangeiro.
+
+### Linha do tempo
 | Ano | Acontecimento |
 |---|---|
-| 146 a.C. | Cai Cartago; exilados fundam a potência de Aksum |
-| 117 | Trajano conquista a Pártia, e Roma não a devolve |
-| c. 140 | Roma passa o Pamir e toma a bacia do Tarim |
-| 163 | Batalha de Loulan entre Roma e China. Ninguém vence. Titus comanda o lado romano e negocia a paz |
-| 165 | Selêucia, já romana, se revolta. Abre os portões e é destruída mesmo assim |
+| c. 293 a.C. | Morre Alexandre, depois de reinar trinta anos a mais |
+| 146 a.C. | Cai Cartago; exilados fundam a potência de Aksum **[PROPOSTA]** |
+| Séc. I a.C. ao séc. II | Roma absorve o Oriente grego e avança até o Tarim **[PROPOSTA]** |
+| 163 | Batalha de Loulan e cerco de Dunhuang |
+| 164 | A paz entre os impérios **[PROPOSTA de data]** |
+| 165 | Selêucia se revolta contra Roma, abre os portões e é destruída mesmo assim **[PROPOSTA]** |
 | 166 | A embaixada chega a Luoyang. Nasce Ishtar |
 | 189 | Dong Zhuo toma Luoyang e derruba a embaixada |
 | 192 | Morrem Dong Zhuo e Cômodo; começa a guerra civil romana |
