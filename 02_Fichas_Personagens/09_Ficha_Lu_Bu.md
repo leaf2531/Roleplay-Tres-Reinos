@@ -46,26 +46,24 @@
 
 ## VI. Prompts de aparência
 
-### A pé
-*Não precisa de imagem anexada.*
+### A pé, tamanho corrigido
+*Anexar a primeira imagem gerada, que saiu grande demais. Um homem de 1,75 m bate no queixo dele.*
 ```
-Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, realistic proportions, night, torchlight. Vertical 2:3 format. ONE man only.
+The attached image shows the main character. Keep the SAME man: same noble, cold face, same very long black hair with the high topknot and small golden crown, same dark lamellar armor with gilded edges, same ivory silk robe with golden pattern, same dark cloak, same halberd, same art style, same night and torchlight. Change the size, the point of view and the position of the people.
 
-SUBJECT: a Chinese warrior, 29 years old, the greatest fighter of his age, Han dynasty China, year 189. He stands at the top of the stone steps of the imperial palace in Luoyang, seen from slightly below, the whole body visible.
+THE SIZE IS THE MOST IMPORTANT THING. He is a very tall but real human being: 2.08 meters, like a tall basketball player. He is only about one head taller than the soldiers next to him.
 
-FACE: noble, handsome and cold. Long, well-proportioned face, high cheekbones, straight elegant nose, strong clean jaw, long straight black eyebrows, narrow dark eyes that look down at the viewer without interest. Smooth, clean-shaven skin. Closed mouth, a proud and calm expression. The face of a prince, not of a brute.
+POINT OF VIEW: straight and level, at the height of his chest, from a distance of six meters. No view from below. Vertical 2:3 format, whole body visible, from the crown to the boots.
 
-HAIR: very long, straight and black. The top is gathered in a high Chinese topknot held by a small, simple golden crown with three low points and a golden pin through it. The rest falls freely down his back like a cascade, to the waist.
+POSITION: he stands on a flat stone courtyard in front of the imperial palace, not on stairs. Two palace guards stand right beside him, one on each side, on the same flat ground and at exactly the same distance from the viewer, almost shoulder to shoulder with him. The guards are 1.75 meters tall. The top of their helmets reaches the height of his chin. Their shoulders are at the height of the middle of his chest. All the feet are on the same horizontal line.
 
-BODY: 2.08 meters tall, a true giant, with broad shoulders, long arms and long legs, powerful but elegant and well-proportioned, not bulky. Two palace guards of 1.72 meters stand on the steps near him, and their helmets barely reach his chest.
+BODY: natural human proportions, about eight heads tall, normal-sized head, normal-sized hands, legs not stretched. Broad shoulders, strong and elegant, not bulky.
 
-ARMOR: realistic Han dynasty lamellar armor of small dark iron plates with thin gilded edges, well fitted, covering the torso and the thighs, layered shoulder guards of the same plates, no animal faces and no spikes. Under it, a long robe of ivory white silk with a fine golden floral pattern at the borders. A wide black leather belt with a plain gold buckle. Leather bracers, black boots. A long dark cloak hanging still from the shoulders.
+HALBERD: held upright in his right hand, 2.6 meters long, its point only a little higher than his crown.
 
-WEAPON: his right hand holds a Chinese halberd upright, its end resting on the stone. Dark shaft, 2.9 meters long, a straight spear point and a single crescent blade on one side, plain polished steel, realistic size and weight.
+SETTING: flat stone courtyard, tall dark red columns and bronze braziers far behind them, the braziers no taller than a man's waist, night sky.
 
-SETTING: stone steps, tall dark red columns, bronze braziers, the night sky above the palace roofs.
-
-Avoid: long feathers on the crown, giant shoulder pads, armor with monster or animal faces, spikes, bulging cartoon muscles, angry shouting face, beard, short hair, oversized weapon, glowing eyes, fantasy armor, samurai armor, bright colors, red paper lanterns, text.
+Avoid: low camera angle, stairs, giant, tiny guards, guards in the background, small head, stretched legs, oversized weapon, feathers on the crown, animal faces on the armor, giant shoulder pads, beard, angry shouting face, text.
 ```
 
 ### Montado no Red Hare
@@ -75,11 +73,11 @@ The attached image shows the main character. Create a new illustration of the SA
 
 Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, realistic proportions, night, a burning city street behind him, drifting smoke and sparks. Vertical 2:3 format. ONE rider on ONE horse, filling most of the picture.
 
-RIDER: 2.08 meters tall, sitting very straight and completely calm. The halberd, 2.9 meters long, is held low in his right hand, the blade almost touching the ground. The left hand holds the reins loosely. His long hair and dark cloak move slowly in the hot wind. He looks down at someone in front of him, with the first hint of interest in his eyes, as if he had finally found something worth his time.
+RIDER: a very tall but real man, 2.08 meters, natural human proportions, normal-sized head and hands, sitting very straight and completely calm. The halberd, 2.9 meters long, is held low in his right hand, the blade almost touching the ground. The left hand holds the reins loosely. His long hair and dark cloak move slowly in the hot wind. He looks down at someone in front of him, with the first hint of interest in his eyes, as if he had finally found something worth his time.
 
-HORSE: a magnificent, very large stallion, 1.68 meters tall at the shoulder, big enough for a giant, with correct proportions to the rider. Its coat is deep glowing red like burning charcoal, all one color without white marks, with a darker red mane and tail. Long powerful legs, arched neck, wide nostrils breathing steam, one front hoof raised. Black leather bridle with small gold plates, a simple dark saddle cloth with a gold border. The rider's legs hang free, because stirrups do not exist yet.
+HORSE: a magnificent large stallion, 1.65 meters tall at the shoulder, with correct, realistic proportions to the rider. Seen at eye level, not from below. Its coat is deep glowing red like burning charcoal, all one color without white marks, with a darker red mane and tail. Long powerful legs, arched neck, wide nostrils breathing steam, one front hoof raised. Black leather bridle with small gold plates, a simple dark saddle cloth with a gold border. The rider's legs hang free, because stirrups do not exist yet.
 
-SETTING: a wide avenue of noble houses in Luoyang, Han dynasty, year 189, high walls and grey tiled roofs, a broken wooden gate, fire behind the walls. Behind him, out of focus, soldiers with torches keep a respectful distance, each of them much smaller than him.
+SETTING: a wide avenue of noble houses in Luoyang, Han dynasty, year 189, high walls and grey tiled roofs, a broken wooden gate, fire behind the walls. Behind him, out of focus, soldiers with torches keep a respectful distance.
 
 Avoid: long feathers on the crown, giant shoulder pads, armor with monster or animal faces, horned horse, flaming mane, glowing eyes, small horse, stirrups, angry shouting face, beard, oversized weapon, corpses, gore, samurai armor, red paper lanterns, text.
 ```
