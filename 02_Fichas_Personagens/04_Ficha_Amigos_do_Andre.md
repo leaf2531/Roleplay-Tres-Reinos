@@ -108,6 +108,16 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 
 ## III. Cao Ang (Zixiu)
 
+### Quem é em 189
+- **Idade:** 16 anos, nascido em 173. Nas fontes, nasceu por volta de 177; aqui é mais velho, para ter crescido com André.
+- **Aparência:** a definir pela imagem do jogador.
+- **No grupo:** o mais novo e o bom. Leva a culpa pelos outros: é honesto demais para mentir e leal demais para entregar.
+- **O que faz por André:** acalma-o pela bondade.
+- **Voz:** educada e sincera, sem malícia. As piadas passam por ele, e ele ri depois.
+
+### O pai
+- Admira Cao Cao e não quer ver o que ele tem de pior. É o contrário de Ishtar, que nunca confiou nele.
+
 ### O que as fontes contam
 - Filho mais velho de Cao Cao com a concubina Liu, que morreu cedo. Foi criado pela esposa principal, a senhora Ding, como filho dela.
 - Quase nada se sabe da juventude dele. Ao virar adulto, foi indicado para o serviço público pela virtude de filho.

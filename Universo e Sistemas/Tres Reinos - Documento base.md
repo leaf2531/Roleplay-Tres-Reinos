@@ -223,7 +223,7 @@ São três: André, que para aos 20 anos, em 191; Ishtar; e, no futuro, Katarina
 - **Lu Bu (Fengxian).** O espelho: os dois do mesmo nível, os dois filhos adotivos. Primeiro, respeito. Em 192, ele mata Dong Zhuo e rouba a vingança de André, e o respeito vira ódio. Foge de Chang'an caçado por Ishtar.
 - **Ishtar.** A irmã, a rival e a mulher que ele não pode ter em público (3.6).
 - **Lü Lingqi.** Filha de Lu Bu. No romance ela existe sem nome; este vem da ficção moderna. Um possível amor de André, já com os dois adultos.
-- **Cao Ang.** Filho mais velho de Cao Cao, alguns anos mais novo que André **[PROPOSTA]**. No romance, morre em 197 salvando o pai.
+- **Cao Ang.** Filho mais velho de Cao Cao, 16 anos em 189, dois a menos que André. No romance, morre em 197 salvando o pai.
 - **Sun Ce.** Quatro anos mais novo. Conheceu André nas visitas de Sun Jian à capital.
 - **Yuan Tan.** Filho de Yuan Shao, conhecido da corte.
 - **Zhao Yun.** Do norte. Os dois se conhecem na guerra, como iguais, com a mesma escola de lança e uma rivalidade: qual deles é o herdeiro de Tong Yuan.
