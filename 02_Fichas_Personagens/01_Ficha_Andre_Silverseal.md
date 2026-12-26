@@ -205,6 +205,14 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 - **Tarde:** armas e cavalo.
 - **Noite:** vinho, música, mulheres e Guo Jia.
 
+### Coisas pequenas
+- **A vaidade:** cuida do cabelo e da barba com exagero. Atrasa qualquer compromisso por causa da navalha.
+- **Sozinho:** canta em latim, baixinho, as canções da mãe. Em público canta alto e outras coisas.
+
+### A casa
+- **O veterano:** um velho legionário de Titus, ranzinza, viu André nascer e cuida da casa. Morre na noite da queda, antes que André veja os pais caírem.
+- **Os servos:** a família trata a servidão como coisa normal, como em Roma. Trata bem. André sabe o nome de todos e nunca se perguntou se queriam estar ali.
+
 ### O costume que todos estranham
 Barba feita e cabelo curto, à romana. Para um chinês da época, cortar o cabelo ofende os pais que lhe deram o corpo. Todo mundo repara, e ele não liga.
 
