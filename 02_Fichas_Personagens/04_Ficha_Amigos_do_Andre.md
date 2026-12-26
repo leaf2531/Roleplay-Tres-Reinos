@@ -142,3 +142,24 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 - Filho mais velho de Cao Cao com a concubina Liu, que morreu cedo. Foi criado pela esposa principal, a senhora Ding, como filho dela.
 - Quase nada se sabe da juventude dele. Ao virar adulto, foi indicado para o serviço público pela virtude de filho.
 - Morre em 197, em Wancheng, depois de dar o próprio cavalo ao pai.
+
+### Prompt de aparência
+```
+Anime illustration, clean sharp lineart, rich cel shading, defined shadows, soft golden morning light. Vertical 2:3 format.
+
+SUBJECT: a kind-looking Chinese teenage boy, 16 years old, the eldest son of a noble family in Luoyang, Han dynasty China, year 189. He stands in a stable yard beside his horse, seen from the knees up.
+
+FACE: open, honest and gentle. Soft but well-defined features, straight dark eyebrows, warm dark brown eyes that look straight at the viewer, a small sincere smile, slightly shy. Clean-shaven. Handsome in a simple way, like someone everybody trusts at first sight.
+
+HAIR: black, medium-long, half of it tied up in a neat small topknot with a plain ivory cloth band, the rest falling to his shoulders, a few strands loose on the forehead.
+
+BODY AND POSE: 1.72 meters tall, slim and athletic, with the relaxed posture of a rider. One hand rests on the neck of the horse, which leans its head against his shoulder. The other hand holds a rolled strip of clean white bandage cloth.
+
+CLOTHES: a well-made but discreet Han dynasty robe in soft sage green with a crossed collar and an ivory inner layer, sleeves tied back at the forearms for work, a brown leather belt, dark trousers and riding boots with a little mud. A hunting bow and a quiver of arrows on his back. No jewelry except a small piece of white jade hanging from the belt.
+
+HORSE: a full-sized chestnut horse with a white blaze on its face, taller than him at the head, calm and well cared for, with a simple leather bridle and a plain saddle pad.
+
+SETTING: the stable yard of an aristocratic house in autumn, packed earth, straw, wooden stalls. Behind him, a tall plastered wall, and over the top of the wall, the terracotta roof tiles and one white column of the Roman house next door.
+
+Avoid: beard, mustache, armor, sword, stirrups, red lanterns, luxurious gold robes, childish proportions, oversized eyes, Japanese clothes, text.
+```
