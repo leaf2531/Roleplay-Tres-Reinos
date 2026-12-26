@@ -160,6 +160,7 @@ Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, ci
 ## IX-B. Na noite da queda
 - Podia fugir com André. Entende que, fugindo, perde qualquer chance de proteger os pais, e escolhe ficar.
 - Convence o irmão a partir, faz Zhang Liao jurar que o matou e se deixa levar prisioneira.
+- **Vira indispensável:** é ela quem recebe o oficial romano, entrega o ouro e garante que está tudo bem na embaixada.
 - Sustenta a mentira da morte dele diante de Dong Zhuo e Li Ru. Chora um irmão vivo, em público, e ninguém pode desconfiar.
 
 ## X. A mãe

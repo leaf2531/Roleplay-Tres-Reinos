@@ -33,7 +33,7 @@ Cerca de 200 pessoas.
 - Titus já era rico como general, e Helena tem a própria fortuna.
 - **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan, junto com presentes para o imperador.
 - As terras que o imperador deu a Titus.
-- **[PROPOSTA] Depois da queda:** enquanto Roma acreditar que o embaixador vive, o ouro continua chegando, e quem o recebe é Dong Zhuo. É mais um motivo para manter a mentira.
+- **Depois da queda, o ouro continua chegando.** Quem traz é um oficial romano, que também confere se está tudo bem na embaixada. **Ishtar passa a recebê-lo e a entregar o ouro.** É por isso que Dong Zhuo não pode simplesmente matar todos: precisa de uma embaixada viva para mostrar a Roma.
 
 ## 5. O anel de Alexandre
 - Está sempre com Helena. É a prova física da linhagem.

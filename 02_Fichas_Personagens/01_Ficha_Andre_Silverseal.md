@@ -264,8 +264,8 @@ Abandonar os próprios homens. Já deixou alguém para trás uma vez. A outra é
 | Onde está Tong Yuan | **Não sabe** |
 | Tong Yuan tem outro aluno, Zhao Yun | **Não sabe** |
 | Ele e Ishtar não envelhecem | **Não sabe** |
-| A mãe descende de Alexandre, o Grande | Sabe, como história de família **[PROPOSTA]** |
-| Alexandre não envelhecia | Está no primeiro códice, numa parte que ele ainda não leu **[PROPOSTA]** |
+| A mãe descende de Alexandre, o Grande | Sabe, como história de família |
+| Alexandre não envelhecia | Está no primeiro códice, numa parte que ele ainda não leu |
 
 ## XIV. Para o narrador
 - Primeira pessoa, sempre. A voz é divertida, vaidosa e observadora, com ouvido para música e olho para comida, pano, cavalo e muro.

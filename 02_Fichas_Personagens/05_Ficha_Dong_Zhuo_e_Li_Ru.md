@@ -70,7 +70,7 @@
 - **Lu Bu e o Red Hare:** foi dele a ideia de comprar Lu Bu com o cavalo. Li Su levou o presente e convenceu Lu Bu a trair Ding Yuan.
 - **O imperador trocado:** insistiu até Dong Zhuo depor Liu Bian e pôr o irmão mais novo, Liu Xie, no trono. Leu ele mesmo o decreto.
 - **O veneno de verdade:** matou o imperador deposto, Liu Bian, e a mãe dele. Aconteceu antes do Capítulo 1, como no romance, e a cidade cochicha.
-- **A mentira do veneno:** acusa Titus de ter matado o imperador Liu Hong. O povo já procura um envenenador, e Li Ru lhe dá um estrangeiro.
+- **A mentira do veneno:** acusa Titus de ter matado o imperador Liu Hong. A cidade já cochicha sobre um envenenador, e Li Ru aponta para um estrangeiro. Ninguém na corte acredita, e ninguém ousa dizer.
 
 ## III. O homem, em dez traços do romance
 | Traço | Cena |

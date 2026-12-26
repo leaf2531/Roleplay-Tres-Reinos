@@ -75,7 +75,7 @@ Avoid: realistic oil painting, photorealism, 3D render, a different face, beard,
 - **Servir Dong Zhuo:** tem vergonha, mas mais de mil homens dependem dele, e com Dong Zhuo eles comem.
 
 ### Na noite da queda
-1. Juntou-se a Dong Zhuo acreditando numa mentira, inventada por Li Ru: a de que Titus envenenou o imperador.
+1. **É ingênuo.** Não mente, e não percebe quando lhe mentem. Juntou-se a Dong Zhuo acreditando numa mentira que o resto da corte engole só por medo, inventada por Li Ru: a de que Titus envenenou o imperador.
 2. Vai a Daqin Di com os soldados para **prender** a família, não para matar. Quem lidera é Lu Bu. A coisa sai do controle.
 3. Ele e André lutam. É a briga do tigre outra vez, agora a sério.
 4. Um dos soldados dele tenta agarrar Ishtar à força, e ele mesmo o mata.

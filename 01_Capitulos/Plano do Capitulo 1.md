@@ -36,10 +36,9 @@
 | **Sexta** | Um dia de fome e de cálculo. O lobo aparece | O telhado com Guo Jia, vinho e as listas dele |
 | **Sábado** | Consegue a carroça e o disfarce | André e Ishtar a sós. Helena e Ishtar conversam, em terceira pessoa |
 | **Domingo** | De manhã, é pego no portão e fica preso o dia inteiro | De manhã, a corte; à noite, as famílias; depois, os quatro cantam |
-| **Domingo, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. **O clarão de Daqin Di tira os guardas do portão** | A queda |
+| **Domingo, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. *Como* escapam fica para a narrativa | A queda |
 | **Segunda, ao amanhecer** | A patrulha os alcança | Sai do mato e mata os dez |
 
-- **O que isso cria [PROPOSTA]:** a fuga de Cao Cao ajudou a condenar os Silverseal, e o fogo dos Silverseal o salva.
 - **Na fogueira:** ele pergunta a André o que faria com um amigo que o traiu, já sabendo que é esse amigo. A resposta é do jogador.
 - **Em aberto:** se os seis dias cabem em um capítulo ou pedem dois.
 

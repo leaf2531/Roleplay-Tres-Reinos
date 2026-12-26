@@ -4,8 +4,8 @@
 
 ## 1. Antes do portão
 1. Li Ru inventa a mentira: Titus envenenou o imperador Liu Hong.
-2. Dong Zhuo manda **prender** a família, não matar.
-3. Lu Bu lidera a tropa. Zhang Liao vai junto e acredita na acusação.
+2. Dong Zhuo manda **prender** a família, não matar. Um oficial romano vem com o ouro e confere a embaixada; mortos, os Silverseal não servem para nada.
+3. Lu Bu lidera a tropa. Ninguém ali acredita na acusação, e ninguém diz isso, por medo de Dong Zhuo. **Só Zhang Liao acredita,** por ingenuidade.
 
 ## 2. O estopim
 - Titus se recusa a ajoelhar, e Lu Bu não aceita ser ignorado. O orgulho de um contra o do outro. Ninguém planejou o massacre.
