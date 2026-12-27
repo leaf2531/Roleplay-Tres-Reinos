@@ -1,12 +1,14 @@
 # PLANO DO CAPÍTULO 1
 ### O Filho de Daqin
-*Outono de 189, de domingo à sexta-feira da queda, e a estrada no sábado ao amanhecer. **[PROPOSTA]** marca o que é ideia do Claude. O capítulo é escrito em outro chat; o título é do jogador.*
+*Outono de 189, de domingo à sexta-feira da queda, e a estrada no sábado ao amanhecer. **[PROPOSTA]** marca o que é ideia do Claude. O capítulo é escrito em outro chat.*
+
+**Título, dado pelo jogador: *A-man*,** o nome de infância de Cao Cao. O motivo do título é do jogador: o narrador não o explica nem o antecipa.
 
 > **Mudança do jogador:** a história de Cao Cao é contada inteira, desde o plano, em paralelo com a rotina de André **antes** da tragédia. O objetivo é desenvolver melhor os personagens antes dos capítulos de fuga.
 >
 > **Versão 2:** o jogador escreveu a abertura, e o calendário mudou. O banquete de Wang Yun é no **domingo,** e a casa cai na **sexta.** Este calendário vale sobre qualquer outro documento.
 
-## O domingo (decidido)
+## O domingo, 2 de novembro (decidido)
 | Hora | O que acontece |
 |---|---|
 | **9h25, na corte** | A abertura do jogador: o espirro de Dong Zhuo, o convite cochichado, Cao Cao de fora, a conversa com Yuan Kui |

@@ -6,7 +6,7 @@
 ## 1. Tempo e lugar
 - **Ano 189, fim do outono,** Luoyang. Noites frias, folhas no chão, a colheita recém-guardada.
 - Cidade ocupada pelo exército da fronteira. Portões fechados à noite, com toque de recolher.
-- **5 de novembro,** domingo, 9h25, na abertura do jogador.
+- **2 de novembro,** domingo, 9h25, na abertura do jogador.
 
 ## 2. Corpo
 | Quem | Estado |
