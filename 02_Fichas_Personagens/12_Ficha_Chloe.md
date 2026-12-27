@@ -10,18 +10,45 @@
 - **Aparência (decidido pelo jogador):** pele branca, cabelo castanho-escuro, olhos castanho-claros, seios grandes, quadris normais.
 
 - **Mais bonita que o comum (decidido pelo jogador).**
+- **Por que só fala grego:** nasceu e cresceu em Alexandria, em casas de fala grega. Em Luoyang há quatro anos, só recebe ordens de Helena, Ishtar e André, e os três falam grego com ela.
 - **A coleira (decidido pelo jogador):** usa no pescoço uma coleira de ferro, fundida, sem fecho. Titus ofereceu o ferreiro da casa para cortá-la. Ela se recusa, e ninguém sabe por quê.
 
 ## II. A língua e o silêncio
 - **A língua (decidido pelo jogador):** só fala grego. Não fala latim nem chinês. Raramente fala, e só com Ishtar. Entende André, Helena e quem mais lhe falar em grego, e responde com a cabeça.
 - **Ninguém consegue interrogá-la:** depois da queda, quem quiser perguntar algo a Chloe precisa de um intérprete de grego. **[PROPOSTA]** Na corte de Dong Zhuo, a única pessoa que fala grego é Ishtar.
 
-## A ferida (em estudo, ideia do jogador)
-- Foi vendida várias vezes. Disso vêm o silêncio, a necessidade de obedecer, a obrigação de ser a melhor em tudo o que os donos mandam e o apego à coleira.
-- **[PROPOSTA] O que é essa necessidade:** um jeito de sobreviver, e não um gosto. Quem é a melhor não é vendida. Na cama também: a excelência dela é medo bem escondido, e não desejo.
-- **[PROPOSTA] Por que não deixa cortar a coleira:** trocavam a coleira a cada venda. Para ela, pescoço nu é pescoço à venda.
-- **[PROPOSTA] De onde veio:** nasceu em 165, o ano em que Roma destruiu Selêucia, cidade de fala grega. É filha de uma sobrevivente escravizada. Titus estava naquele saque e nunca contou a ninguém; quando soube de onde ela vinha, ofereceu o ferreiro. Passou só por casas de fala grega, e por isso nunca aprendeu latim.
-- **[PROPOSTA] O dia em que ela mesma pedir para cortar** é o ponto de virada dela.
+## O passado
+*Os fatos centrais são do jogador. Os detalhes marcados com **[PROPOSTA]** são do Claude.*
+
+| Ano | Idade | O que aconteceu |
+|---|---|---|
+| Antes de 165 | — | A mãe, escrava de Tessalônica usada para o sexo, é vendida de mercado em mercado até parar em Alexandria |
+| 165 | 0 | Chloe nasce em Alexandria, já escrava. A gravidez deixa a mãe sem serventia para o dono por meses, e ele nunca a perdoa pelo prejuízo |
+| Infância | — | Cresce vendo a mãe e os outros apanharem, passarem fome e sumirem de um dia para o outro. São vendidas várias vezes, sempre juntas **[PROPOSTA]** |
+| Por volta de 180 | 15 | A pior casa: uma senhora rica de Alexandria que castigava por um fio de cabelo fora do lugar. Foi ali que Chloe aprendeu a pentear |
+| 184 **[PROPOSTA]** | 19 | A morte da mãe |
+| 185 **[PROPOSTA]** | 20 | Vendida para o leste, com a coleira daquela casa no pescoço. Chega a Luoyang com um mercador que trazia muitos |
+
+### O que a mãe ensinou
+- **Ser boa.** Era a única coisa que fazia o castigo não vir. A cama feita sem ruga, o copo cheio antes do pedido, a boca fechada.
+- **Quando Chloe já era adulta,** a mãe lhe contou como se agrada a um senhor, para que ela tivesse mais segurança do que ela mesma teve. Não falou de amor. Falou como quem ensina a atravessar um rio.
+- A mãe a manteve longe dos homens daquela casa até o fim. Ninguém a tocou antes de André.
+
+### A morte da mãe
+- Chloe quebrou um frasco de vidro **[PROPOSTA]**. A mãe disse que tinha sido ela, foi castigada no lugar da filha e não resistiu.
+- **[PROPOSTA]** Na manhã seguinte, Chloe penteou a senhora. As mãos não tremeram, e não puxou nenhum fio.
+- **O que ficou:** para ela, um erro seu mata alguém. A perfeição não é vaidade, é o que mantém os outros vivos.
+- **[PROPOSTA]** No Capítulo 1, os baús de vidro atravessam o pátio, e Brocchus grita. Chloe não olha para eles.
+
+## Os Silverseal
+- **Helena a comprou, às claras (decidido pelo jogador).** Queria uma escrava jovem, de mãos hábeis, para os cuidados mais íntimos das mulheres da família: pentear, guardar as joias, vestir, ajudar no banho. O mercador mostrou muitos, e ela se interessou por Chloe.
+- **[PROPOSTA] Por que Helena parou nela:** Helena também é de Alexandria. Fazia vinte anos que não ouvia o grego da rua onde nasceu.
+- **Ela gosta de ser deles, de verdade (decidido pelo jogador).** Não é gosto pela escravidão. É gosto pela vida e pela boa vida: comida quente, cama limpa, ninguém que grite, ninguém que suma. É a primeira casa em que ser boa bastou.
+- **Ela retribui do único jeito que conhece:** sendo a melhor em tudo.
+- **[PROPOSTA] A coleira:** foi posta pela casa que matou a mãe. É o que sobrou de lá, a prova de onde ela saiu e a única coisa que veio com ela. Titus vê uma marca de escrava. Ela vê a mãe.
+
+### A dúvida que ninguém resolve
+Ela gosta da casa, e talvez goste de André. Mas nunca pôde dizer não, e o medo de perder tudo isso está sempre ali. **Nem ela sabe onde acaba o carinho e começa o medo.** O narrador não responde.
 
 ## III. O que sabe fazer
 - **É muito boa em tudo o que se propõe a fazer (decidido pelo jogador).** Helena e Ishtar gostam bastante dela por isso.
@@ -41,13 +68,14 @@
 - **O que já viu no Capítulo 1:** a cama de Ishtar sem uma ruga, a lâmpada acesa de manhã e André sozinho com a irmã. Ela entende o que vê e não diz nada.
 
 ## VII. O rumo
+- **O que a independência custa a ela:** a casa boa acaba na noite da queda. Desta vez ela foi perfeita, e tudo sumiu do mesmo jeito **[PROPOSTA]**.
 - **O rumo, decidido pelo jogador:** sobrevive junto de Ishtar e se torna aos poucos mais independente, conforme a história avança.
 - **[PROPOSTA] A independência começa pela língua:** ela aprende chinês, primeiro escondida.
 - **[PROPOSTA] O dia em que ninguém mais manda nela:** guardar o segredo deixa de ser obediência e passa a ser escolha.
 - **[PROPOSTA]** É Chloe quem um dia diz a André o que ele nunca se perguntou.
 
 ## VIII. Em aberto
-- **Em aberto:** quando e como chegou à casa (explica por que não fala latim), como sobrevive e se fica sabendo que André está vivo.
+- **Em aberto:** como sobrevive e se fica sabendo que André está vivo.
 
 ## IX. Prompts de aparência
 *A altura de 1,65 m é **[PROPOSTA]**.*
