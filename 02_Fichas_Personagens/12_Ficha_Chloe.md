@@ -4,6 +4,9 @@
 
 > **Ela sobrevive à noite da queda** (decidido pelo jogador).
 
+![Chloe](Imagens/Chloe.png)
+*Chloe em 189, com 24 anos, no quarto de Ishtar. ([outro retrato, de frente](Imagens/Chloe%20-%20de%20frente.png))*
+
 ## I. Identidade
 - **Idade:** 24 anos em 189 (decidido pelo jogador), um a mais que Ishtar.
 - **Quem é:** a criada grega que penteia Ishtar e cuida das joias dela. Começa a história como escrava da casa.
