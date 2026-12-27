@@ -96,3 +96,12 @@ SETTING: a small bright room, with stacks of bamboo slips on one side and Roman 
 
 Avoid: wizard look, long flowing sleeves of fantasy, sad expression, armor, Japanese clothes, readable text on the map.
 ```
+
+## IV. Chloe, a criada de Ishtar
+*Aparece pela primeira vez no Capítulo 1. Diferente dos três acima, **ela sobrevive à noite da queda** (decidido pelo jogador).*
+
+- **Quem é:** a criada grega que penteia Ishtar e cuida das joias dela. Começa a história como escrava da casa.
+- **Língua com Ishtar:** grego.
+- **O rumo, decidido pelo jogador:** sobrevive junto de Ishtar e se torna aos poucos mais independente, conforme a história avança.
+- **O que já viu no Capítulo 1:** a cama de Ishtar sem uma ruga, a lâmpada acesa de manhã e André sozinho com a irmã. O que ela entendeu disso: em aberto.
+- **Em aberto:** idade, origem, como sobrevive e se fica sabendo que André está vivo.
