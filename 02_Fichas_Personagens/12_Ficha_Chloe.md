@@ -38,3 +38,68 @@
 
 ## VIII. Em aberto
 - **Em aberto:** quando e como chegou à casa (explica por que não fala latim), como sobrevive e se fica sabendo que André está vivo.
+
+## IX. Prompts de aparência
+*A altura de 1,65 m é **[PROPOSTA]**.*
+
+### 1. Retrato oficial
+*Gerar primeiro. Não precisa de imagem anexada.*
+```
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, cold morning light from a window mixed with the last warm glow of an oil lamp. Vertical 2:3 format. ONE woman only.
+
+SUBJECT: a Greek handmaid, 24 years old, clearly an adult woman, in the house of a Roman family in Luoyang, China, year 189. Seen from the knees up, standing beside a bronze mirror.
+
+FACE, the top priority: a mature, beautiful Greek face, oval, with a straight nose, a calm full mouth without lipstick and soft dark eyebrows. Light brown eyes, large and very attentive, with slightly lowered eyelids. Pale skin, a faint shadow of tiredness under the eyes.
+
+EXPRESSION: almost none. The face is quiet and closed, like a still lake. Only the eyes are awake: they see everything and tell nothing.
+
+HAIR: dark brown, thick and wavy, parted in the middle and gathered in a low simple Greek bun, tied with a plain cream ribbon, two loose strands beside the face.
+
+BODY AND POSE: 1.65 meters tall, natural adult proportions, a full bust and normal hips under loose, modest clothes. Very straight back. Both hands hold an ivory comb in front of her waist, with great care, as if waiting for an order that has not come yet.
+
+CLOTHES: a simple Greek dress of undyed cream wool that covers her from the neck to the feet, long sleeves for the cold, pinned at the shoulders with two small plain bronze pins, a thin brown cord at the waist, a faded blue-grey wool shawl over one shoulder. No jewelry at all.
+
+SETTING: the room of a rich young lady in a Roman house: a round bronze mirror, an open jewelry box full of gold and amethysts that is not hers, a wooden lattice window with an oil lamp whose flame has just been put out, a thin line of smoke rising.
+
+Avoid: cleavage, transparent or tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, slave collar, chains, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
+```
+
+### 2. Chloe e Ishtar no espelho
+*Anexar a imagem oficial de Chloe e a de Ishtar.*
+```
+The first attached image shows Chloe, the second shows Ishtar. Create one new illustration with BOTH women. Keep each one exactly as in her image: same face, same hair color, same eyes, same art style.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, soft grey morning light. Vertical 2:3 format. TWO women only.
+
+SCENE: the bedroom of a Roman house in Luoyang, China, late autumn of the year 189. Ishtar, 23 years old, sits on a low stool in front of a large round bronze mirror. Chloe, 24 years old, stands behind her and combs her hair.
+
+ISHTAR: she wears her deep purple silk robe with golden phoenixes, closed high at the neck. For once her jet-black hair is completely loose, extremely long, falling over her back down to the floor. Dark brown eyes, chin raised. In the mirror, her reflection is not looking at itself: it is watching Chloe, with a small unreadable smile.
+
+CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
+
+COMPOSITION: seen from the side and slightly behind, so that the bronze mirror shows both faces, Ishtar's sharp and bright, Chloe's half in shadow. The distance between the two is small, and they look very far from each other.
+
+SETTING: a neatly made bed that nobody slept in, stacks of wax tablets, a weiqi board with an unfinished game, an oil lamp still burning in the window although it is already day.
+
+Avoid: cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, slave collar, glass mirror, red paper lanterns, Japanese clothes, text.
+```
+
+### 3. A primeira coisa que é só dela
+***[PROPOSTA]:** depois da queda, ela aprende chinês escondida. Anexar a imagem oficial de Chloe.*
+```
+The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same art style. She is 24 years old, an adult.
+
+Anime illustration for adults, clean sharp lineart, rich cel shading, very deep shadows, the light of a single small oil lamp in a dark room. Vertical 2:3 format. ONE woman only.
+
+SCENE: late at night in the imperial palace of Luoyang, winter of the year 189. She kneels on a reed mat behind a wooden screen, in a storeroom where nobody comes, and secretly teaches herself to write Chinese.
+
+EXPRESSION: for the first time her face is not closed. Lips parted, trying to form a word without a sound, eyebrows drawn together, light brown eyes shining with concentration. It is not happiness yet. It is hunger.
+
+POSE: seen from the front, a little from above, from the knees up. She holds a Chinese writing brush the wrong way, like a Greek reed pen. Her other hand protects the flame of the lamp, so that no light escapes under the door. Ink stains on her fingers.
+
+CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, too large for her, long sleeves tied back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon.
+
+DETAILS: broken bamboo slips picked from the trash lie on the mat, covered with clumsy practice strokes, the same simple character repeated many times. The bottom of the screen shows the shadow of two boots passing in the corridor.
+
+Avoid: cleavage, bare shoulders, seductive pose, smile, tears, slave collar, chains, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
+```
