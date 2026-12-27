@@ -1,46 +1,50 @@
 # PLANO DO CAPÍTULO 1
 ### O Filho de Daqin
-*Outono de 189, de terça-feira ao domingo da queda, e a estrada na manhã seguinte. **[PROPOSTA]** marca o que é ideia do Claude. O capítulo é escrito em outro chat; o título é do jogador.*
+*Outono de 189, de domingo à sexta-feira da queda, e a estrada no sábado ao amanhecer. **[PROPOSTA]** marca o que é ideia do Claude. O capítulo é escrito em outro chat; o título é do jogador.*
 
 > **Mudança do jogador:** a história de Cao Cao é contada inteira, desde o plano, em paralelo com a rotina de André **antes** da tragédia. O objetivo é desenvolver melhor os personagens antes dos capítulos de fuga.
+>
+> **Versão 2:** o jogador escreveu a abertura, e o calendário mudou. O banquete de Wang Yun é no **domingo,** e a casa cai na **sexta.** Este calendário vale sobre qualquer outro documento.
 
-## A manhã de domingo (decidida)
-- Domingo de manhã. André é acordado cedo, ao lado de uma mulher.
-- **Quem o acorda é Titus.** Os servos não tiveram coragem: André reage mal quando o acordam cedo.
-- **Por que tão cedo:** a família vai à corte entregar os presentes do Império Romano, e André ainda precisa ser preparado para a noite, quando vêm as famílias com os pedidos de casamento.
-- **A mulher:** Yuan Zhen, 22 anos, viúva, prima de Yuan Shu. O nome quer dizer "casta". **Naquela mesma noite, Yuan Shu a oferece em casamento a André,** com toda a solenidade, sem saber de nada.
+## O domingo (decidido)
+| Hora | O que acontece |
+|---|---|
+| **9h25, na corte** | A abertura do jogador: o espirro de Dong Zhuo, o convite cochichado, Cao Cao de fora, a conversa com Yuan Kui |
+| **Manhã, em Daqin Di** | Titus acorda André, que dorme ao lado de Yuan Zhen, com um jarro de vinho virado. Depois, a preparação dos presentes. Titus fica ocupado; os outros têm tempo livre até as 14 horas |
+| **14 horas, na corte** | Os presentes de Roma, trazidos por **Sextus Cornelius.** Antes, os soldados romanos marcham pelas ruas em formação, com Titus à frente. É a **primeira vez de André** e o quinto ano de Ishtar |
+| **Noite** | O banquete na casa de Wang Yun. Cao Cao não foi convidado e aparece. Todos choram, ele ri e pede a espada das sete joias |
 
-## O domingo
-| Momento | O que acontece | Situação |
-|---|---|---|
-| **Manhã** | O despertar, a casa, a preparação | Decidido |
-| **Manhã, na corte** | Os presentes de Roma diante do imperador menino, Liu Xie. Dong Zhuo e Li Ru estão lá. Liu Bian e a imperatriz He já estão mortos; Helena sorri para o assassino da amiga, com a fita preta no pulso. Lu Bu não está: caça Cao Cao | Decidido |
-| **Na corte ou logo depois** | Dong Zhuo exige que Titus o sirva, e Titus recusa | O lugar é **[PROPOSTA]** |
-| **Noite** | As famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma | Decidido |
-| **Depois da festa** | Os quatro cantam juntos, em latim | Cena decidida; a hora é **[PROPOSTA]**: a última coisa antes do portão |
-| **Noite alta** | A queda | `Universo e Sistemas/A noite da queda.md` |
-| **Manhã seguinte** | A estrada, os dez soldados, a fogueira | O mesmo documento, parte 8 |
+- **Quem acorda André é Titus.** Os servos não tiveram coragem: ele reage mal quando o acordam cedo.
+- **A mulher:** Yuan Zhen, 22 anos, viúva, prima de Yuan Shu. O nome quer dizer "casta". **Na sexta à noite, Yuan Shu a oferece em casamento a André,** com toda a solenidade, sem saber de nada.
+- **Na sessão das 14 horas:**
+  - Liu Xie no trono, Dong Zhuo e Li Ru ao lado. Liu Bian e a imperatriz He já estão mortos; Helena sorri para o assassino da amiga, com a fita preta no pulso.
+  - **Lu Bu não está:** cumpre uma ordem de Dong Zhuo fora da cidade. André só o vê pela primeira vez na noite da queda.
+  - **Dong Zhuo não exige nada de Titus.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
 
-## Em paralelo: Cao Cao
-*Terceira pessoa, com os pensamentos dele entre parênteses. O jogador quer narrar a história inteira dele, desde o plano, em paralelo com a rotina de André.*
+## Sextus Cornelius
+- Traz os presentes do imperador e o carregamento de ouro. Chega antes do domingo e **parte na segunda, com os 480 soldados.**
+- Na sexta à noite, está a quatro dias de marcha, uns 100 km a oeste.
+- **Por que André não corre até ele [PROPOSTA]:** a estrada do oeste e os passos são de Dong Zhuo, e a notícia de um ataque romano mataria quem ficou refém.
+- Volta em seis meses, e é aí que Ishtar o recebe com a história do incêndio na cozinha. Ele conheceu a família inteira viva, e por isso é mais difícil de enganar.
+
+## A semana
+*Cao Cao aparece em terceira pessoa, com os pensamentos dele entre parênteses. O dia do banquete, o da partida de Sextus e o da queda são decisão do jogador. A distribuição do resto é **[PROPOSTA]**.*
 
 **O que o romance diz do tempo:** o banquete é à noite, e o atentado vem logo depois. Ele foge na mesma hora. O texto não conta os dias até a prisão. Preso, é interrogado por volta da meia-noite, e ele e Chen Gong partem juntos.
 
-**Calendário [PROPOSTA]: seis dias do plano à fuga, cinco desde o atentado.**
-
 | Dia | Cao Cao | André |
 |---|---|---|
-| **Terça** | De dia, o vizinho divertido passa em Daqin Di: a mesa de areia com Titus, uma frase gentil demais que só Ishtar nota. À noite, o banquete de Wang Yun: todos choram, ele ri e pede a espada das sete joias | A casa, o treino com Corvus, o jantar |
-| **Quarta** | O atentado, o espelho, a fuga a cavalo. Os portões se fecham antes de ele sair | O treino com Zhang Liao e a briga do tigre. À noite, a notícia; Ishtar fica furiosa por não ter previsto |
-| **Quinta** | Escondido na cidade. Retratos dele nas esquinas | A casa ao lado é revistada, e Cao Ang some. André não sabe do porão |
-| **Sexta** | Um dia de fome e de cálculo. O lobo aparece | O telhado com Guo Jia, vinho e as listas dele |
-| **Sábado** | Consegue a carroça e o disfarce | André e Ishtar a sós. Helena e Ishtar conversam, em terceira pessoa |
-| **Domingo** | De manhã, é pego no portão e fica preso o dia inteiro | De manhã, a corte; à noite, as famílias; depois, os quatro cantam |
-| **Domingo, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. *Como* escapam fica para a narrativa | A queda |
-| **Segunda, ao amanhecer** | A patrulha os alcança | Sai do mato e mata os dez |
+| **Domingo** | A corte de manhã; o banquete e a espada à noite | O despertar, a casa, o desfile, os presentes |
+| **Segunda** | O atentado, o espelho, a fuga a cavalo. Os portões se fecham antes de ele sair | Sextus parte. O treino com Zhang Liao e a briga do tigre. À noite, a notícia; Ishtar fica furiosa por não ter previsto |
+| **Terça** | Escondido na cidade. Retratos dele nas esquinas | A casa ao lado é revistada, e Cao Ang some. André não sabe do porão |
+| **Quarta** | Um dia de fome e de cálculo. O lobo aparece | O telhado com Guo Jia, vinho e as listas dele. Helena e Ishtar conversam, em terceira pessoa |
+| **Quinta** | Consegue a carroça e o disfarce | Com os romanos já longe, Dong Zhuo exige que Titus o sirva, e Titus recusa. André e Ishtar a sós |
+| **Sexta** | De manhã, é pego no portão e fica preso o dia inteiro | À noite, as famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Depois, os quatro cantam em latim |
+| **Sexta, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. *Como* escapam fica para a narrativa | A queda: `Universo e Sistemas/A noite da queda.md` |
+| **Sábado, ao amanhecer** | A patrulha os alcança | Sai do mato e mata os dez |
 
 - **Na fogueira:** ele pergunta a André o que faria com um amigo que o traiu, já sabendo que é esse amigo. A resposta é do jogador.
-- **Em aberto:** se os seis dias cabem em um capítulo ou pedem dois.
+- **Em aberto:** se a semana cabe em um capítulo ou pede mais.
 
 ## O que não pode faltar
 - André e Zhang Liao treinando, com a briga do tigre.

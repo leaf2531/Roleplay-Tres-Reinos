@@ -25,7 +25,7 @@
 
 - **O defeito:** é corajoso como se nada pudesse atingi-lo.
 
-## III. No domingo
+## III. Na sexta-feira, a noite das famílias
 - Vem oferecer a filha mais velha a André. **O que quer:** o ouro romano. Tem exército e falta dinheiro para alimentá-lo.
 - É o mais honesto dos quatro pais: diz isso a Titus na cara.
 - **Com André:** fala dele com Titus como se ele não estivesse na sala. André o desafia, ali mesmo. Sun Jian vê que o rapaz tem culhões e aceita.

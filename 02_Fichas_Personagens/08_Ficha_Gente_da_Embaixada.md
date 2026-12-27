@@ -2,7 +2,7 @@
 ### Corvus, Brocchus e Gan Xu — O Filho de Daqin
 *Estado de referência: outono de 189, antes do Capítulo 1. **[PROPOSTA]** marca o que é ideia do Claude.*
 
-> **Os três morrem na noite da queda** (decidido pelo jogador). O leitor tem um dia para gostar deles. Mostrar sem nunca anunciar.
+> **Os três morrem na noite da queda** (decidido pelo jogador). O leitor tem uma semana para gostar deles. Mostrar sem nunca anunciar.
 
 ## I. Lucius Valerius Corvus, o centurião
 
@@ -74,7 +74,7 @@ Avoid: noble or heroic look, armor, sword, handsome face, sinister expression, m
 - **Quem é:** um homem de dois mundos, que não pertence a nenhum. Os chineses o chamam de romano, e os romanos, de chinês.
 - **Para os irmãos:** ensinou-lhes a língua, e a Ishtar, a ironia.
 - **Para o narrador:** ele é o que André vai virar.
-- **O mapa do avô:** termina no mar. Gan Ying parou na praia, com medo da travessia, e a folha acaba na água. Ele pode dá-lo a André naquele domingo.
+- **O mapa do avô:** termina no mar. Gan Ying parou na praia, com medo da travessia, e a folha acaba na água. Ele pode dá-lo a André naquela semana.
 - **Aparência:** 68 anos, 1,65 m, magro, barba branca e rala, uma sobrancelha sempre erguida. Veste manto chinês com uma capa romana por cima.
 
 ```

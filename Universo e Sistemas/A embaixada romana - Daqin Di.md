@@ -33,7 +33,7 @@ Cerca de 200 pessoas.
 - Titus já era rico como general, e Helena tem a própria fortuna.
 - **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan a cada seis meses, **50 mil áureos por vez** (uns 360 kg), junto com presentes para o imperador. As contas estão em `Economia e Logistica.md`, parte 13.
 - As terras que o imperador deu a Titus.
-- **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano, com **480 soldados** (uma coorte) para proteger o ouro e os presentes. Ele também confere se está tudo bem na embaixada. **Ishtar passa a recebê-lo e a entregar o ouro.**
+- **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano, com **480 soldados** (uma coorte) para proteger o ouro e os presentes. Ele também confere se está tudo bem na embaixada. Esteve em Luoyang na semana da queda e partiu na segunda-feira, quatro dias antes; conheceu a família viva. **Ishtar passa a recebê-lo e a entregar o ouro.**
   - **O que ele vê:** uma casa em obras. "Um incêndio na cozinha."
   - **O embaixador:** está doente, diz Ishtar, e mostra uma carta com o selo dele. A letra é dela.
   - É por isso que Dong Zhuo não pode simplesmente matar todos: precisa de uma embaixada viva para mostrar a Roma.
@@ -69,7 +69,7 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
   - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.
   - **Gongsun Zan,** do nordeste e da Coreia: uma irmã e presentes que ninguém viu na capital.
 - **Idade das pretendentes:** todas têm 18 anos ou mais.
-- Cao Cao já tentou matar Dong Zhuo e está foragido há dias.
+- Cao Cao já tentou matar Dong Zhuo e está foragido desde segunda-feira.
 
 ### Sun Jiang
 ![Sun Jiang](../02_Fichas_Personagens/Imagens/Sun%20Jiang.png)

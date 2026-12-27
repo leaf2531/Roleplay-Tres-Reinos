@@ -75,8 +75,8 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
 - Um avaliador de talentos disse que ele governaria bem na paz e desordenaria o mundo no caos. Ficou encantado.
 
 ## VIII. No Capítulo 1
-*A história dele corre em paralelo com o domingo de André, em terceira pessoa.*
-1. **Já é um foragido há dias quando o capítulo começa.** Tentou matar Dong Zhuo com a espada das sete joias, dada por Wang Yun, falhou e fugiu. Ishtar não previu, e está furiosa.
+*A história dele corre em paralelo com a semana de André, em terceira pessoa.*
+1. **O capítulo abre com ele na corte, no domingo de manhã:** é coronel da cavalaria, nomeado por Dong Zhuo, e os velhos ministros o tratam como lacaio. À noite, no banquete de Wang Yun, ri do choro deles e recebe a espada das sete joias. Na segunda, tenta matar Dong Zhuo, falha e foge. Ishtar não previu, e fica furiosa.
 2. Passa dias escondido na cidade. Tenta sair por um portão disfarçado de carroceiro, é reconhecido e preso.
 3. O oficial responsável é Chen Gong. Os dois juram irmandade e escapam juntos.
 4. Uma patrulha de dez soldados os alcança, e André sai do mato e mata os dez.

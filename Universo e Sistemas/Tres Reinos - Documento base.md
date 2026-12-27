@@ -293,8 +293,8 @@ Vale o protocolo geral de narração. Só para este universo:
 
 ## 10. Capítulo 1
 
-- **Direção do jogador:** a história começa alguns dias antes da queda, com a vida normal de André e, em paralelo, a história inteira de Cao Cao desde o plano contra Dong Zhuo. No domingo, a entrega dos presentes de Roma na corte, os pedidos de casamento à noite e a tragédia. O plano está em `01_Capitulos/Plano do Capitulo 1.md`.
-- O dia é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. Cao Cao já é procurado, e a história dele corre em paralelo.
+- **Direção do jogador:** a história começa alguns dias antes da queda, com a vida normal de André e, em paralelo, a história inteira de Cao Cao desde o plano contra Dong Zhuo. No domingo, a entrega dos presentes de Roma na corte e o banquete de Wang Yun; na sexta, os pedidos de casamento à noite e a tragédia. O plano está em `01_Capitulos/Plano do Capitulo 1.md`.
+- O dia é normal numa cidade ocupada: Dong Zhuo já manda em Luoyang, com soldados da fronteira em cada esquina. Cao Cao vira foragido na segunda-feira, e a história dele corre em paralelo.
 - **[PROPOSTA]** A embaixada de 166 vira um prólogo curto ou uma história contada por Titus durante o dia.
 - Depois vêm a estrada, a emboscada, a fogueira e o silêncio de Cao Cao. A casa de Lü Boshe abre o Capítulo 2, como no romance, e **André participa do massacre** ao lado de Cao Cao e Chen Gong (decisão do jogador).
 
