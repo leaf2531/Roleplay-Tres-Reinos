@@ -100,12 +100,17 @@ Avoid: wizard look, long flowing sleeves of fantasy, sad expression, armor, Japa
 ## IV. Chloe, a criada de Ishtar
 *Aparece pela primeira vez no Capítulo 1. Diferente dos três acima, **ela sobrevive à noite da queda** (decidido pelo jogador).*
 
+- **Idade:** 24 anos em 189 (decidido pelo jogador), um a mais que Ishtar.
 - **Quem é:** a criada grega que penteia Ishtar e cuida das joias dela. Começa a história como escrava da casa.
 - **Língua com Ishtar:** grego.
 - **O rumo, decidido pelo jogador:** sobrevive junto de Ishtar e se torna aos poucos mais independente, conforme a história avança.
-- **André (decidido pelo jogador):** em 189, ele se deita com ela. Chloe é adulta, com 18 anos ou mais. Não foi uma escolha livre: ela é escrava, e ele é um dos senhores dela. André acha que ela quis.
+- **André (decidido pelo jogador):** em 189, ele se deita com ela. Não foi uma escolha livre: ela é escrava, e ele é um dos senhores dela. André acha que ela quis.
 - **Ishtar sabe e não a pune (decidido pelo jogador):** entende que Chloe não podia recusar.
 - **Na narração:** é um fato da casa, dito com esse peso. Nunca vira cena de sexo.
+- **Os banhos (decidido pelo jogador):** em 189, André vive pedindo que ela o ajude nos banhos privados. Ela só acena com a cabeça. Para ele, é um sim. Para ela, é obedecer ao senhor.
+- **A provocação (decidido pelo jogador):** quando os três estão sozinhos, ele a abraça por trás, beija-lhe o pescoço e diz a Ishtar que vai roubar Chloe por algumas horas. Ishtar fica furiosa. Chloe deixa, e ele acha que ela deixa porque gosta dele.
+- **Como narrar:** é André quem conta, e ele lê tudo errado. O leitor vê o que ele descreve sem entender: a cabeça baixa, as mãos paradas, a voz que não muda, o olhar que ela procura ou evita. O narrador não corrige André.
+- **[PROPOSTA] Ela sabe do romance dos irmãos.** Ishtar toma cuidado na frente dela; André não, porque não conta uma escrava como testemunha.
 - **[PROPOSTA]** É Chloe quem um dia diz a André o que ele nunca se perguntou.
 - **O que já viu no Capítulo 1:** a cama de Ishtar sem uma ruga, a lâmpada acesa de manhã e André sozinho com a irmã. O que ela entendeu disso: em aberto.
-- **Em aberto:** idade exata, origem, como sobrevive e se fica sabendo que André está vivo.
+- **Em aberto:** origem, como sobrevive e se fica sabendo que André está vivo.
