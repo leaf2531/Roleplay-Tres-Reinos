@@ -3,7 +3,7 @@
 *Estado de referência: outono de 189, 23 anos, antes do Capítulo 1. A ficha diz quem ela é no começo; os capítulos dizem quem ela vira, e os capítulos mandam.*
 
 ![Ishtar](Imagens/Ishtar.png)
-*Ishtar em 189, com 23 anos, diante do weiqi. ([outro retrato](Imagens/Ishtar%20-%20lua%20cheia.png))*
+*Ishtar em 189, com 23 anos, diante do weiqi. ([outro retrato](Imagens/Ishtar%20-%20lua%20cheia.png); [com Chloe, no espelho](Imagens/Chloe%20e%20Ishtar.png))*
 
 ## I. Identidade
 - **Nome:** Ishtar Silverseal.

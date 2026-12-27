@@ -65,6 +65,9 @@ Ela gosta da casa, e talvez goste de André. Mas nunca pôde dizer não, e o med
 - **Como narrar:** é André quem conta, e ele lê tudo errado. O leitor vê o que ele descreve sem entender: a cabeça baixa, as mãos paradas, o silêncio, o olhar que ela procura ou evita. O narrador não corrige André.
 
 ## V. Ishtar
+![Chloe e Ishtar](Imagens/Chloe%20e%20Ishtar.png)
+*Chloe, com 24 anos, penteia Ishtar, com 23. Daqin Di, outono de 189.*
+
 - **Ishtar sabe e não a pune (decidido pelo jogador):** entende que Chloe não podia recusar.
 
 ## VI. O segredo
