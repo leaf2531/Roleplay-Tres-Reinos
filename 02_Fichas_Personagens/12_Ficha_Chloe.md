@@ -9,9 +9,19 @@
 - **Quem é:** a criada grega que penteia Ishtar e cuida das joias dela. Começa a história como escrava da casa.
 - **Aparência (decidido pelo jogador):** pele branca, cabelo castanho-escuro, olhos castanho-claros, seios grandes, quadris normais.
 
+- **Mais bonita que o comum (decidido pelo jogador).**
+- **A coleira (decidido pelo jogador):** usa no pescoço uma coleira de ferro, fundida, sem fecho. Titus ofereceu o ferreiro da casa para cortá-la. Ela se recusa, e ninguém sabe por quê.
+
 ## II. A língua e o silêncio
 - **A língua (decidido pelo jogador):** só fala grego. Não fala latim nem chinês. Raramente fala, e só com Ishtar. Entende André, Helena e quem mais lhe falar em grego, e responde com a cabeça.
 - **Ninguém consegue interrogá-la:** depois da queda, quem quiser perguntar algo a Chloe precisa de um intérprete de grego. **[PROPOSTA]** Na corte de Dong Zhuo, a única pessoa que fala grego é Ishtar.
+
+## A ferida (em estudo, ideia do jogador)
+- Foi vendida várias vezes. Disso vêm o silêncio, a necessidade de obedecer, a obrigação de ser a melhor em tudo o que os donos mandam e o apego à coleira.
+- **[PROPOSTA] O que é essa necessidade:** um jeito de sobreviver, e não um gosto. Quem é a melhor não é vendida. Na cama também: a excelência dela é medo bem escondido, e não desejo.
+- **[PROPOSTA] Por que não deixa cortar a coleira:** trocavam a coleira a cada venda. Para ela, pescoço nu é pescoço à venda.
+- **[PROPOSTA] De onde veio:** nasceu em 165, o ano em que Roma destruiu Selêucia, cidade de fala grega. É filha de uma sobrevivente escravizada. Titus estava naquele saque e nunca contou a ninguém; quando soube de onde ela vinha, ofereceu o ferreiro. Passou só por casas de fala grega, e por isso nunca aprendeu latim.
+- **[PROPOSTA] O dia em que ela mesma pedir para cortar** é o ponto de virada dela.
 
 ## III. O que sabe fazer
 - **É muito boa em tudo o que se propõe a fazer (decidido pelo jogador).** Helena e Ishtar gostam bastante dela por isso.
@@ -49,7 +59,9 @@ Anime illustration for adults, clean sharp lineart, rich cel shading, deep drama
 
 SUBJECT: a Greek handmaid, 24 years old, clearly an adult woman, in the house of a Roman family in Luoyang, China, year 189. Seen from the knees up, standing beside a bronze mirror.
 
-FACE, the top priority: a mature, beautiful Greek face, oval, with a straight nose, a calm full mouth without lipstick and soft dark eyebrows. Light brown eyes, large and very attentive, with slightly lowered eyelids. Pale skin, a faint shadow of tiredness under the eyes.
+FACE, the top priority: strikingly beautiful, the kind of beauty that makes a room go quiet, without any makeup and without knowing it. A mature oval Greek face with perfect balance: high cheekbones, a fine straight nose, full soft lips in their natural color, elegant dark eyebrows. Large, luminous light brown eyes, almost amber in the light, with long dark lashes and slightly lowered eyelids. Flawless pale skin. She is the most beautiful woman in the house and the only one who is not dressed for it.
+
+COLLAR, an important detail: a plain iron slave collar around her neck, a narrow smooth ring welded shut, with no lock, no chain and no decoration, old and worn shiny by the years. It sits above the neckline of the dress and is clearly visible, like a scar she no longer notices.
 
 EXPRESSION: almost none. The face is quiet and closed, like a still lake. Only the eyes are awake: they see everything and tell nothing.
 
@@ -57,11 +69,11 @@ HAIR: dark brown, thick and wavy, parted in the middle and gathered in a low sim
 
 BODY AND POSE: 1.65 meters tall, natural adult proportions, a full bust and normal hips under loose, modest clothes. Very straight back. Both hands hold an ivory comb in front of her waist, with great care, as if waiting for an order that has not come yet.
 
-CLOTHES: a simple Greek dress of undyed cream wool that covers her from the neck to the feet, long sleeves for the cold, pinned at the shoulders with two small plain bronze pins, a thin brown cord at the waist, a faded blue-grey wool shawl over one shoulder. No jewelry at all.
+CLOTHES: a simple Greek dress of undyed cream wool that covers her from the base of the neck to the feet, long sleeves for the cold, pinned at the shoulders with two small plain bronze pins, a thin brown cord at the waist, a faded blue-grey wool shawl over one shoulder. No jewelry at all.
 
 SETTING: the room of a rich young lady in a Roman house: a round bronze mirror, an open jewelry box full of gold and amethysts that is not hers, a wooden lattice window with an oil lamp whose flame has just been put out, a thin line of smoke rising.
 
-Avoid: cleavage, transparent or tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, slave collar, chains, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
+Avoid: cleavage, transparent or tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, chain or leash, leather or modern collar, necklace, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
 ```
 
 ### 2. Chloe e Ishtar no espelho
@@ -75,19 +87,19 @@ SCENE: the bedroom of a Roman house in Luoyang, China, late autumn of the year 1
 
 ISHTAR: she wears her deep purple silk robe with golden phoenixes, closed high at the neck. For once her jet-black hair is completely loose, extremely long, falling over her back down to the floor. Dark brown eyes, chin raised. In the mirror, her reflection is not looking at itself: it is watching Chloe, with a small unreadable smile.
 
-CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
+CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry, and the same plain welded iron collar around her neck, clearly visible above the dress. She is as beautiful as Ishtar, in a silent way. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
 
-COMPOSITION: seen from the side and slightly behind, so that the bronze mirror shows both faces, Ishtar's sharp and bright, Chloe's half in shadow. The distance between the two is small, and they look very far from each other.
+COMPOSITION: seen from the side and slightly behind, so that the bronze mirror shows both faces, Ishtar's sharp and bright, Chloe's half in shadow, the iron at her neck next to the gold and amethysts of the other. The distance between the two is small, and they look very far from each other.
 
 SETTING: a neatly made bed that nobody slept in, stacks of wax tablets, a weiqi board with an unfinished game, an oil lamp still burning in the window although it is already day.
 
-Avoid: cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, slave collar, glass mirror, red paper lanterns, Japanese clothes, text.
+Avoid: cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, chain or leash, leather or modern collar, glass mirror, red paper lanterns, Japanese clothes, text.
 ```
 
 ### 3. A primeira coisa que é só dela
 ***[PROPOSTA]:** depois da queda, ela aprende chinês escondida. Anexar a imagem oficial de Chloe.*
 ```
-The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same art style. She is 24 years old, an adult.
+The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same striking beauty, same plain welded iron collar around her neck, same art style. She is 24 years old, an adult.
 
 Anime illustration for adults, clean sharp lineart, rich cel shading, very deep shadows, the light of a single small oil lamp in a dark room. Vertical 2:3 format. ONE woman only.
 
@@ -97,9 +109,9 @@ EXPRESSION: for the first time her face is not closed. Lips parted, trying to fo
 
 POSE: seen from the front, a little from above, from the knees up. She holds a Chinese writing brush the wrong way, like a Greek reed pen. Her other hand protects the flame of the lamp, so that no light escapes under the door. Ink stains on her fingers.
 
-CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, too large for her, long sleeves tied back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon.
+CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, too large for her, long sleeves tied back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon. The iron collar catches the light of the lamp above the collar of the robe.
 
 DETAILS: broken bamboo slips picked from the trash lie on the mat, covered with clumsy practice strokes, the same simple character repeated many times. The bottom of the screen shows the shadow of two boots passing in the corridor.
 
-Avoid: cleavage, bare shoulders, seductive pose, smile, tears, slave collar, chains, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
+Avoid: cleavage, bare shoulders, seductive pose, smile, tears, chain or leash, leather or modern collar, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
 ```
