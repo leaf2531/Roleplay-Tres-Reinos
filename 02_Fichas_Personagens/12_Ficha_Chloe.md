@@ -95,13 +95,13 @@ EXPRESSION: almost none. The face is quiet and closed, like a still lake. Only t
 
 HAIR: dark brown, thick and wavy, parted in the middle and gathered in a low simple Greek bun, tied with a plain cream ribbon, two loose strands beside the face.
 
-BODY AND POSE: 1.65 meters tall, natural adult proportions, a full bust and normal hips under loose, modest clothes. Very straight back. Both hands hold an ivory comb in front of her waist, with great care, as if waiting for an order that has not come yet.
+BODY AND POSE: 1.65 meters tall, the figure of a grown woman: a large, full bust, generous but natural and in proportion to her body, a defined waist and normal hips. The shape is clear under the wool of the dress, without being exposed. Very straight back. Both hands hold an ivory comb in front of her waist, with great care, as if waiting for an order that has not come yet.
 
-CLOTHES: a simple Greek dress of undyed cream wool that covers her from the base of the neck to the feet, long sleeves for the cold, pinned at the shoulders with two small plain bronze pins, a thin brown cord at the waist, a faded blue-grey wool shawl over one shoulder. No jewelry at all.
+CLOTHES: a simple Greek dress of undyed cream wool that covers her from the base of the neck to the feet, long sleeves for the cold, pinned at the shoulders with two small plain bronze pins, a thin brown cord tied just under the bust in the Greek way, so that the wool falls in long soft folds and follows her figure, a faded blue-grey wool shawl over one shoulder. No jewelry at all.
 
 SETTING: the room of a rich young lady in a Roman house: a round bronze mirror, an open jewelry box full of gold and amethysts that is not hers, a wooden lattice window with an oil lamp whose flame has just been put out, a thin line of smoke rising.
 
-Avoid: cleavage, transparent or tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, chain or leash, leather or modern collar, necklace, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
+Avoid: exaggerated or gigantic breasts, flat chest, cleavage, transparent or skin-tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, chain or leash, leather or modern collar, necklace, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
 ```
 
 ### 2. Chloe e Ishtar no espelho
@@ -115,19 +115,19 @@ SCENE: the bedroom of a Roman house in Luoyang, China, late autumn of the year 1
 
 ISHTAR: she wears her deep purple silk robe with golden phoenixes, closed high at the neck. For once her jet-black hair is completely loose, extremely long, falling over her back down to the floor. Dark brown eyes, chin raised. In the mirror, her reflection is not looking at itself: it is watching Chloe, with a small unreadable smile.
 
-CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry, and the same plain welded iron collar around her neck, clearly visible above the dress. She is as beautiful as Ishtar, in a silent way. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
+CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry, and the same plain welded iron collar around her neck, clearly visible above the dress. She is as beautiful as Ishtar, in a silent way, with a large, full bust, natural and in proportion, clear under the wool, a cord tied just under it. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
 
 COMPOSITION: seen from the side and slightly behind, so that the bronze mirror shows both faces, Ishtar's sharp and bright, Chloe's half in shadow, the iron at her neck next to the gold and amethysts of the other. The distance between the two is small, and they look very far from each other.
 
 SETTING: a neatly made bed that nobody slept in, stacks of wax tablets, a weiqi board with an unfinished game, an oil lamp still burning in the window although it is already day.
 
-Avoid: cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, chain or leash, leather or modern collar, glass mirror, red paper lanterns, Japanese clothes, text.
+Avoid: exaggerated or gigantic breasts, cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, chain or leash, leather or modern collar, glass mirror, red paper lanterns, Japanese clothes, text.
 ```
 
 ### 3. A primeira coisa que é só dela
 ***[PROPOSTA]:** depois da queda, ela aprende chinês escondida. Anexar a imagem oficial de Chloe.*
 ```
-The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same striking beauty, same plain welded iron collar around her neck, same art style. She is 24 years old, an adult.
+The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same striking beauty, same full-figured body with a large, natural bust, same plain welded iron collar around her neck, same art style. She is 24 years old, an adult.
 
 Anime illustration for adults, clean sharp lineart, rich cel shading, very deep shadows, the light of a single small oil lamp in a dark room. Vertical 2:3 format. ONE woman only.
 
@@ -137,9 +137,9 @@ EXPRESSION: for the first time her face is not closed. Lips parted, trying to fo
 
 POSE: seen from the front, a little from above, from the knees up. She holds a Chinese writing brush the wrong way, like a Greek reed pen. Her other hand protects the flame of the lamp, so that no light escapes under the door. Ink stains on her fingers.
 
-CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, too large for her, long sleeves tied back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon. The iron collar catches the light of the lamp above the collar of the robe.
+CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, a little too long for her, tied with a cloth sash at the waist, long sleeves held back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon. The iron collar catches the light of the lamp above the collar of the robe.
 
 DETAILS: broken bamboo slips picked from the trash lie on the mat, covered with clumsy practice strokes, the same simple character repeated many times. The bottom of the screen shows the shadow of two boots passing in the corridor.
 
-Avoid: cleavage, bare shoulders, seductive pose, smile, tears, chain or leash, leather or modern collar, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
+Avoid: exaggerated or gigantic breasts, cleavage, bare shoulders, seductive pose, smile, tears, chain or leash, leather or modern collar, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
 ```
