@@ -83,25 +83,31 @@ Ela gosta da casa, e talvez goste de André. Mas nunca pôde dizer não, e o med
 ### 1. Retrato oficial
 *Gerar primeiro. Não precisa de imagem anexada.*
 ```
-Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, cold morning light from a window mixed with the last warm glow of an oil lamp. Vertical 2:3 format. ONE woman only.
+Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows. Vertical 2:3 format. ONE woman only, seen from the waist up, facing the viewer.
 
-SUBJECT: a Greek handmaid, 24 years old, clearly an adult woman, in the house of a Roman family in Luoyang, China, year 189. Seen from the knees up, standing beside a bronze mirror.
+SUBJECT: a stunningly beautiful Greek woman, 24 years old, a slave and personal handmaid in a rich Roman house in Luoyang, China, year 189.
 
-FACE, the top priority: strikingly beautiful, the kind of beauty that makes a room go quiet, without any makeup and without knowing it. A mature oval Greek face with perfect balance: high cheekbones, a fine straight nose, full soft lips in their natural color, elegant dark eyebrows. Large, luminous light brown eyes, almost amber in the light, with long dark lashes and slightly lowered eyelids. Flawless pale skin. She is the most beautiful woman in the house and the only one who is not dressed for it.
+THE COLLAR, the most important object in the picture: a THICK, HEAVY iron slave collar around her neck.
+- It is a solid band of dark forged iron, 4 centimeters tall and 1 centimeter thick, covering about half of the height of her neck.
+- In the exact center of the front hangs ONE strong round iron ring, 4 centimeters wide, attached to the band by a thick iron loop. The ring is empty: nothing is tied to it.
+- It has no lock and no hinge: it was closed forever by a blacksmith. The surface shows hammer marks, and the edges are worn smooth and shiny by years of use.
+- It looks heavy and real, and it rests on the base of her neck, above the dress, fully visible and well lit. Nothing covers it: no hair, no shawl.
 
-COLLAR, the most important detail after the face: a THICK, HEAVY iron slave collar around her neck. It is a solid band of dark forged iron, 3 centimeters tall and 1 centimeter thick, welded shut, with visible hammer marks, no lock and no decoration. In the exact center of the front, one thick round iron ring, 3 centimeters wide, hangs from a small welded loop, empty, with no chain. The metal is old, dark, worn smooth at the edges by the years. The collar rests heavily at the base of her neck, above the neckline of the dress, fully visible, not covered by hair or cloth. It must look like a blacksmith's work, not like jewelry.
+FACE: a mature, perfectly balanced oval face, high cheekbones, fine straight nose, full lips in their natural color, elegant dark eyebrows, large luminous light brown eyes with long dark lashes. Flawless pale skin. Extraordinary beauty, without makeup.
 
-EXPRESSION: almost none. The face is quiet and closed, like a still lake. Only the eyes are awake: they see everything and tell nothing.
+EXPRESSION: calm and closed, no smile and no sadness. She looks straight at the viewer, attentive, waiting for an order.
 
-HAIR: dark brown, thick and wavy, parted in the middle and gathered in a low simple Greek bun, tied with a plain cream ribbon, two loose strands beside the face.
+HAIR: dark brown, thick, wavy, parted in the middle and gathered in a low Greek bun with a plain cream ribbon, so that the whole neck is visible. Two loose strands beside the face.
 
-BODY AND POSE: 1.65 meters tall, the figure of a grown woman: a large, full bust, generous but natural and in proportion to her body, a defined waist and normal hips. The shape is clear under the wool of the dress, without being exposed. Very straight back. Both hands hold an ivory comb in front of her waist, with great care, as if waiting for an order that has not come yet.
+BODY: the figure of a grown woman, with a large, full, natural bust in proportion to her body, a defined waist and straight shoulders.
 
-CLOTHES: a simple Greek dress of undyed cream wool that covers her from the base of the neck to the feet, long sleeves for the cold, pinned at the shoulders with two small plain bronze pins, a thin brown cord tied just under the bust in the Greek way, so that the wool falls in long soft folds and follows her figure, a faded blue-grey wool shawl over one shoulder. No jewelry at all.
+CLOTHES: a simple Greek dress of cream wool with a round neckline that begins just below the collar, long sleeves, two small plain bronze pins on the shoulders, a thin brown cord tied under the bust, soft folds that follow her figure. No jewelry.
 
-SETTING: the room of a rich young lady in a Roman house: a round bronze mirror, an open jewelry box full of gold and amethysts that is not hers, a wooden lattice window with an oil lamp whose flame has just been put out, a thin line of smoke rising.
+POSE: standing very straight, both hands in front of her waist, holding an ivory comb with great care.
 
-Avoid: exaggerated or gigantic breasts, flat chest, cleavage, transparent or skin-tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, chain or leash, thin collar, delicate necklace, choker, leather or modern collar, necklace, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
+SETTING: a lady's bedroom in the early morning. Behind her, out of focus, a round bronze mirror, an open box of gold and amethyst jewels, and a lattice window with an oil lamp just put out, a line of smoke rising. Cold blue light from the window on one side, warm light on the other, a clear highlight on the iron.
+
+Avoid: thin collar, wire, choker, necklace, leather collar, gold or silver collar, collar without the front ring, several rings, chain, leash, padlock, spikes, cleavage, bare shoulders, transparent clothes, exaggerated breasts, seductive pose, smile, childish face, East Asian features, maid uniform, Japanese clothes, text.
 ```
 
 ### 1b. Só trocar a coleira
@@ -109,7 +115,7 @@ Avoid: exaggerated or gigantic breasts, flat chest, cleavage, transparent or ski
 ```
 Edit the attached image. Change ONLY the collar on her neck. Keep everything else exactly the same: same face, same expression, same hair, same body, same dress, same pose, same background, same light, same art style.
 
-Replace the thin collar with a THICK, HEAVY iron slave collar: a solid band of dark forged iron, 3 centimeters tall and 1 centimeter thick, welded shut, with visible hammer marks, no lock and no decoration. In the exact center of the front, one thick round iron ring, 3 centimeters wide, hangs from a small welded loop, empty, with no chain. Old dark metal, worn smooth at the edges. It rests heavily at the base of her neck, above the neckline of the dress, fully visible, with a soft shadow on the skin below it. It must look like a blacksmith's work, not like jewelry.
+Replace the thin collar with a THICK, HEAVY iron slave collar: a solid band of dark forged iron, 4 centimeters tall and 1 centimeter thick, welded shut, with visible hammer marks, no lock and no decoration. In the exact center of the front, one thick round iron ring, 4 centimeters wide, hangs from a small welded loop, empty, with no chain. Old dark metal, worn smooth at the edges. It rests heavily at the base of her neck, above the neckline of the dress, fully visible, with a soft shadow on the skin below it. It must look like a blacksmith's work, not like jewelry.
 
 Avoid: thin collar, delicate necklace, choker, gold or silver, leather, gems, padlock, chain, spikes, any other change to the image.
 ```
