@@ -17,7 +17,7 @@
 - **É muito boa em tudo o que se propõe a fazer (decidido pelo jogador).** Helena e Ishtar gostam bastante dela por isso.
 
 ## IV. André
-- **André (decidido pelo jogador):** em 189, ele se deita com ela. Não foi uma escolha livre: ela é escrava, e ele é um dos senhores dela. Nunca se deitou com mais ninguém. Atende de pronto a tudo o que ele pede, e ele a considera a melhor amante que já teve. Toma por desejo o que é obediência bem-feita.
+- **André (decidido pelo jogador):** em 189, ele se deita com ela. Não foi uma escolha livre: ela é escrava, e ele é um dos senhores dela. Nunca se deitou com mais ninguém. Atende de pronto a tudo o que ele pede, e ele a considera a melhor amante que já teve, Chloe é excepcional em toda tarefa doméstica que lhe é dada, e no caso de André ela é a melhor boqueteira que André ja teve, ela faz sexo oral como nenhum mulher, sabe usar seus peitos e seu corpo muito bem, porém ela própria não gême, ela quase não demonstra emoções enquanto faz amor e isso é algo que André sempre achou estranho. Toma por desejo o que é obediência bem-feita.
 - **Os banhos (decidido pelo jogador):** em 189, André vive pedindo que ela o ajude nos banhos privados. Ela só acena com a cabeça. Para ele, é um sim. Para ela, é obedecer ao senhor.
 - **A provocação (decidido pelo jogador):** quando os três estão sozinhos, ele a abraça por trás, beija-lhe o pescoço e diz a Ishtar que vai roubar Chloe por algumas horas. Ishtar fica furiosa. Chloe deixa, e ele acha que ela deixa porque gosta dele.
 - **Na narração:** é um fato da casa, dito com esse peso. Nunca vira cena de sexo.
