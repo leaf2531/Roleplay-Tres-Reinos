@@ -110,7 +110,8 @@ Avoid: wizard look, long flowing sleeves of fantasy, sad expression, armor, Japa
 - **Os banhos (decidido pelo jogador):** em 189, André vive pedindo que ela o ajude nos banhos privados. Ela só acena com a cabeça. Para ele, é um sim. Para ela, é obedecer ao senhor.
 - **A provocação (decidido pelo jogador):** quando os três estão sozinhos, ele a abraça por trás, beija-lhe o pescoço e diz a Ishtar que vai roubar Chloe por algumas horas. Ishtar fica furiosa. Chloe deixa, e ele acha que ela deixa porque gosta dele.
 - **Como narrar:** é André quem conta, e ele lê tudo errado. O leitor vê o que ele descreve sem entender: a cabeça baixa, as mãos paradas, a voz que não muda, o olhar que ela procura ou evita. O narrador não corrige André.
-- **[PROPOSTA] Ela sabe do romance dos irmãos.** Ishtar toma cuidado na frente dela; André não, porque não conta uma escrava como testemunha.
+- **Ela sabe do romance dos irmãos, e é quem melhor guarda o segredo (decidido pelo jogador).** O motivo é o mesmo de tudo o que André toma por afeto: é escrava e não pode desobedecer. Ishtar toma cuidado na frente dela; André não, porque não conta uma escrava como testemunha.
+- **[PROPOSTA] O dia em que ninguém mais manda nela:** guardar o segredo deixa de ser obediência e passa a ser escolha.
 - **[PROPOSTA]** É Chloe quem um dia diz a André o que ele nunca se perguntou.
-- **O que já viu no Capítulo 1:** a cama de Ishtar sem uma ruga, a lâmpada acesa de manhã e André sozinho com a irmã. O que ela entendeu disso: em aberto.
+- **O que já viu no Capítulo 1:** a cama de Ishtar sem uma ruga, a lâmpada acesa de manhã e André sozinho com a irmã. Ela entende o que vê e não diz nada.
 - **Em aberto:** origem, como sobrevive e se fica sabendo que André está vivo.

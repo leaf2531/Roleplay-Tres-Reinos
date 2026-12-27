@@ -63,7 +63,7 @@
 ## 7. Segredos em jogo
 | Segredo | Quem sabe |
 |---|---|
-| André e Ishtar são amantes | Os dois; Helena, por conversa com Ishtar; Guo Jia, que percebeu sozinho |
+| André e Ishtar são amantes | Os dois; Helena, por conversa com Ishtar; Guo Jia, que percebeu sozinho; Chloe, que vê tudo e não pode falar |
 | Ishtar mandou matar Tao Ying | Ishtar e Quintus Naevius. Guo Jia sabe e não contou **[PROPOSTA]** |
 | Liu Bian e a imperatriz He foram envenenados por Li Ru | Dong Zhuo, Li Ru; a cidade cochicha |
 | O rolo com o selo do imperador | Titus |
