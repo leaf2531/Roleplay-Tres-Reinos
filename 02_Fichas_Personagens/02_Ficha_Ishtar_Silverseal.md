@@ -72,6 +72,8 @@ Desde que os dois são amantes, em 189, o que acontece com uma mulher que se env
 | **Uma plebeia qualquer** | Manda matar, em segredo, às vezes com requintes de crueldade |
 | **Uma nobre** | Faz o máximo para afastá-la com discrição, e dificilmente consegue |
 
+**A exceção é Chloe,** a criada dela (decidido pelo jogador): Ishtar sabe que André se deita com ela e não a pune, porque uma escrava não pode recusar um dos senhores.
+
 É o lado mais feio dela, e segue o preço que ela dá a cada pessoa. A mesma Ishtar que cuida dos seus como quem serve não conta como gente quem está fora da conta.
 
 - **Até o Capítulo 1, mandou matar uma:** Tao Ying, 22 anos, cantora de uma casa de vinho.

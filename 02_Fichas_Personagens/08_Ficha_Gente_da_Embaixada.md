@@ -103,5 +103,9 @@ Avoid: wizard look, long flowing sleeves of fantasy, sad expression, armor, Japa
 - **Quem é:** a criada grega que penteia Ishtar e cuida das joias dela. Começa a história como escrava da casa.
 - **Língua com Ishtar:** grego.
 - **O rumo, decidido pelo jogador:** sobrevive junto de Ishtar e se torna aos poucos mais independente, conforme a história avança.
+- **André (decidido pelo jogador):** em 189, ele se deita com ela. Chloe é adulta, com 18 anos ou mais. Não foi uma escolha livre: ela é escrava, e ele é um dos senhores dela. André acha que ela quis.
+- **Ishtar sabe e não a pune (decidido pelo jogador):** entende que Chloe não podia recusar.
+- **Na narração:** é um fato da casa, dito com esse peso. Nunca vira cena de sexo.
+- **[PROPOSTA]** É Chloe quem um dia diz a André o que ele nunca se perguntou.
 - **O que já viu no Capítulo 1:** a cama de Ishtar sem uma ruga, a lâmpada acesa de manhã e André sozinho com a irmã. O que ela entendeu disso: em aberto.
-- **Em aberto:** idade, origem, como sobrevive e se fica sabendo que André está vivo.
+- **Em aberto:** idade exata, origem, como sobrevive e se fica sabendo que André está vivo.
