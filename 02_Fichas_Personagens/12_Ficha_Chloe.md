@@ -11,7 +11,7 @@
 
 - **Mais bonita que o comum (decidido pelo jogador).**
 - **Por que só fala grego:** nasceu e cresceu em Alexandria, em casas de fala grega. Em Luoyang há quatro anos, só recebe ordens de Helena, Ishtar e André, e os três falam grego com ela.
-- **A coleira (decidido pelo jogador):** usa no pescoço uma coleira de ferro, fundida, sem fecho. Titus ofereceu o ferreiro da casa para cortá-la. Ela se recusa, e ninguém sabe por quê.
+- **A coleira (decidido pelo jogador):** usa no pescoço uma coleira de ferro grossa e pesada, fundida, sem fecho, com um elo na frente, bem no meio. Titus ofereceu o ferreiro da casa para cortá-la. Ela se recusa, e ninguém sabe por quê.
 
 ## II. A língua e o silêncio
 - **A língua (decidido pelo jogador):** só fala grego. Não fala latim nem chinês. Raramente fala, e só com Ishtar. Entende André, Helena e quem mais lhe falar em grego, e responde com a cabeça.
@@ -89,7 +89,7 @@ SUBJECT: a Greek handmaid, 24 years old, clearly an adult woman, in the house of
 
 FACE, the top priority: strikingly beautiful, the kind of beauty that makes a room go quiet, without any makeup and without knowing it. A mature oval Greek face with perfect balance: high cheekbones, a fine straight nose, full soft lips in their natural color, elegant dark eyebrows. Large, luminous light brown eyes, almost amber in the light, with long dark lashes and slightly lowered eyelids. Flawless pale skin. She is the most beautiful woman in the house and the only one who is not dressed for it.
 
-COLLAR, an important detail: a plain iron slave collar around her neck, a narrow smooth ring welded shut, with no lock, no chain and no decoration, old and worn shiny by the years. It sits above the neckline of the dress and is clearly visible, like a scar she no longer notices.
+COLLAR, the most important detail after the face: a THICK, HEAVY iron slave collar around her neck. It is a solid band of dark forged iron, 3 centimeters tall and 1 centimeter thick, welded shut, with visible hammer marks, no lock and no decoration. In the exact center of the front, one thick round iron ring, 3 centimeters wide, hangs from a small welded loop, empty, with no chain. The metal is old, dark, worn smooth at the edges by the years. The collar rests heavily at the base of her neck, above the neckline of the dress, fully visible, not covered by hair or cloth. It must look like a blacksmith's work, not like jewelry.
 
 EXPRESSION: almost none. The face is quiet and closed, like a still lake. Only the eyes are awake: they see everything and tell nothing.
 
@@ -101,7 +101,17 @@ CLOTHES: a simple Greek dress of undyed cream wool that covers her from the base
 
 SETTING: the room of a rich young lady in a Roman house: a round bronze mirror, an open jewelry box full of gold and amethysts that is not hers, a wooden lattice window with an oil lamp whose flame has just been put out, a thin line of smoke rising.
 
-Avoid: exaggerated or gigantic breasts, flat chest, cleavage, transparent or skin-tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, chain or leash, leather or modern collar, necklace, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
+Avoid: exaggerated or gigantic breasts, flat chest, cleavage, transparent or skin-tight clothes, bare shoulders, bare legs, seductive pose, smile, maid uniform, apron, chain or leash, thin collar, delicate necklace, choker, leather or modern collar, necklace, bruises, jewelry on her, purple clothes, childish face, East Asian features, blonde or black hair, Japanese clothes, text.
+```
+
+### 1b. Só trocar a coleira
+*Anexar a imagem já gerada.*
+```
+Edit the attached image. Change ONLY the collar on her neck. Keep everything else exactly the same: same face, same expression, same hair, same body, same dress, same pose, same background, same light, same art style.
+
+Replace the thin collar with a THICK, HEAVY iron slave collar: a solid band of dark forged iron, 3 centimeters tall and 1 centimeter thick, welded shut, with visible hammer marks, no lock and no decoration. In the exact center of the front, one thick round iron ring, 3 centimeters wide, hangs from a small welded loop, empty, with no chain. Old dark metal, worn smooth at the edges. It rests heavily at the base of her neck, above the neckline of the dress, fully visible, with a soft shadow on the skin below it. It must look like a blacksmith's work, not like jewelry.
+
+Avoid: thin collar, delicate necklace, choker, gold or silver, leather, gems, padlock, chain, spikes, any other change to the image.
 ```
 
 ### 2. Chloe e Ishtar no espelho
@@ -115,19 +125,19 @@ SCENE: the bedroom of a Roman house in Luoyang, China, late autumn of the year 1
 
 ISHTAR: she wears her deep purple silk robe with golden phoenixes, closed high at the neck. For once her jet-black hair is completely loose, extremely long, falling over her back down to the floor. Dark brown eyes, chin raised. In the mirror, her reflection is not looking at itself: it is watching Chloe, with a small unreadable smile.
 
-CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry, and the same plain welded iron collar around her neck, clearly visible above the dress. She is as beautiful as Ishtar, in a silent way, with a large, full bust, natural and in proportion, clear under the wool, a cord tied just under it. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
+CHLOE: cream wool dress that covers her from the neck to the feet, faded blue-grey shawl, dark brown hair in a low bun, light brown eyes, no jewelry, and the same thick, heavy welded iron collar around her neck, with one round iron ring hanging in the center of the front, clearly visible above the dress. She is as beautiful as Ishtar, in a silent way, with a large, full bust, natural and in proportion, clear under the wool, a cord tied just under it. She holds a long lock of the black hair in one hand and an ivory comb in the other. Her eyes are lowered to her work, her face shows nothing.
 
 COMPOSITION: seen from the side and slightly behind, so that the bronze mirror shows both faces, Ishtar's sharp and bright, Chloe's half in shadow, the iron at her neck next to the gold and amethysts of the other. The distance between the two is small, and they look very far from each other.
 
 SETTING: a neatly made bed that nobody slept in, stacks of wax tablets, a weiqi board with an unfinished game, an oil lamp still burning in the window although it is already day.
 
-Avoid: exaggerated or gigantic breasts, cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, chain or leash, leather or modern collar, glass mirror, red paper lanterns, Japanese clothes, text.
+Avoid: exaggerated or gigantic breasts, cleavage, transparent clothes, bare shoulders, romantic or seductive mood between them, the same face on both, childish faces, chain or leash, thin collar, delicate necklace, choker, leather or modern collar, glass mirror, red paper lanterns, Japanese clothes, text.
 ```
 
 ### 3. A primeira coisa que é só dela
 ***[PROPOSTA]:** depois da queda, ela aprende chinês escondida. Anexar a imagem oficial de Chloe.*
 ```
-The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same striking beauty, same full-figured body with a large, natural bust, same plain welded iron collar around her neck, same art style. She is 24 years old, an adult.
+The attached image shows the main character. Create a new illustration of the SAME woman: same face, same light brown eyes, same dark brown wavy hair, same pale skin, same striking beauty, same full-figured body with a large, natural bust, same thick, heavy welded iron collar with one round iron ring in the center of the front, same art style. She is 24 years old, an adult.
 
 Anime illustration for adults, clean sharp lineart, rich cel shading, very deep shadows, the light of a single small oil lamp in a dark room. Vertical 2:3 format. ONE woman only.
 
@@ -137,9 +147,9 @@ EXPRESSION: for the first time her face is not closed. Lips parted, trying to fo
 
 POSE: seen from the front, a little from above, from the knees up. She holds a Chinese writing brush the wrong way, like a Greek reed pen. Her other hand protects the flame of the lamp, so that no light escapes under the door. Ink stains on her fingers.
 
-CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, a little too long for her, tied with a cloth sash at the waist, long sleeves held back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon. The iron collar catches the light of the lamp above the collar of the robe.
+CLOTHES: a plain dark blue Han dynasty servant's robe with a crossed collar closed at the neck, a little too long for her, tied with a cloth sash at the waist, long sleeves held back with a cord. The hem of her old cream Greek dress, burnt at one edge, shows underneath. Her hair is loose, tied only with the same cream ribbon. The thick iron collar and its empty ring catch the light of the lamp above the neckline of the robe.
 
 DETAILS: broken bamboo slips picked from the trash lie on the mat, covered with clumsy practice strokes, the same simple character repeated many times. The bottom of the screen shows the shadow of two boots passing in the corridor.
 
-Avoid: exaggerated or gigantic breasts, cleavage, bare shoulders, seductive pose, smile, tears, chain or leash, leather or modern collar, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
+Avoid: exaggerated or gigantic breasts, cleavage, bare shoulders, seductive pose, smile, tears, chain or leash, thin collar, delicate necklace, choker, leather or modern collar, bruises, childish face, East Asian features, modern books, paper notebook, red paper lanterns, Japanese clothes, readable text.
 ```
