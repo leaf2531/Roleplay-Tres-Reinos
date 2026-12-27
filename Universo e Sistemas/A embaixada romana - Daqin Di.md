@@ -21,7 +21,7 @@ Cerca de 200 pessoas.
 - **Lucius Valerius Corvus, o centurião:** veterano de Dunhuang, quase tomou a cidade ao lado de Titus. Treinou André na espada.
 - **Gan Xu, o intérprete da paz:** neto de Gan Ying, o enviado chinês que tentou chegar a Roma no ano 97. Um chinês velho e irônico, o maior amigo de Titus na China. Foi quem levou a oferta de paz em 163. Vive na embaixada e ensinou chinês a André e a Ishtar.
 - **Gaius Valerius Brocchus:** o legionário que cuida da casa. Ele e Corvus têm o mesmo nome de família; são primos.
-- **Chloe:** a criada grega de Ishtar. Sobrevive à queda (ficha da gente da embaixada, IV).
+- **Chloe:** a criada grega de Ishtar. Sobrevive à queda (`12_Ficha_Chloe.md`).
 - **O espião:** um servo a mando dos eunucos. A família sabe quem é, e Helena o alimenta com mentiras. Quando os eunucos morrem, em 189, ele fica sem dono, e Dong Zhuo o compra.
 
 ## 3. A escravidão na casa

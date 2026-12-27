@@ -101,7 +101,7 @@ Helena era profundamente aristocrática. Ensinou a ele e a Ishtar:
 - **Quem sabe:**
   - **Guo Jia** percebeu sozinho. Nunca disse nada, só fez uma piada que gelou André.
   - **Helena** sabia. Teve uma conversa só com Ishtar e apoiou os dois. **André não sabe dessa conversa [PROPOSTA].**
-  - **Chloe,** a criada de Ishtar, sabe e guarda, porque não pode desobedecer (ficha da gente da embaixada, IV).
+  - **Chloe,** a criada de Ishtar, sabe e guarda, porque não pode desobedecer (`12_Ficha_Chloe.md`).
 - **Culpa:** nenhuma, dos dois lados. Só cuidado. Acham-se acima da regra e só temem ser descobertos.
 - Deixá-la no palácio é a pior coisa que ele já fez.
 
