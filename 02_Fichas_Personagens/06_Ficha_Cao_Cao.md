@@ -8,7 +8,7 @@
 *Cao Cao em 189, com 34 anos.*
 
 ## I. Identidade
-- **Idade:** 34 anos em 189, nascido em 155. Nome de infância: A-man.
+- **Idade:** 34 anos em 189, nascido em 155. Nome de infância: Aman.
 - **Família:** o pai, Cao Song, nasceu Xiahou e foi adotado por um eunuco poderoso, Cao Teng. Cao Cao carrega a origem como uma mancha que todos conhecem e ninguém diz na frente dele.
 - **Filho mais velho:** Cao Ang, criado pela esposa principal, a senhora Ding.
 - **Onde mora:** a casa a oeste de Daqin Di.

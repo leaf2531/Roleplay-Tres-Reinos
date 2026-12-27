@@ -2,7 +2,7 @@
 ### O Filho de Daqin
 *Outono de 189, de domingo à sexta-feira da queda, e a estrada no sábado ao amanhecer. **[PROPOSTA]** marca o que é ideia do Claude. O capítulo é escrito em outro chat.*
 
-**Título, dado pelo jogador: *A-man*,** o nome de infância de Cao Cao. O motivo do título é do jogador: o narrador não o explica nem o antecipa.
+**Título, dado pelo jogador: *Aman*,** o nome de infância de Cao Cao. O motivo do título é do jogador: o narrador não o explica nem o antecipa.
 
 > **Mudança do jogador:** a história de Cao Cao é contada inteira, desde o plano, em paralelo com a rotina de André **antes** da tragédia. O objetivo é desenvolver melhor os personagens antes dos capítulos de fuga.
 >
