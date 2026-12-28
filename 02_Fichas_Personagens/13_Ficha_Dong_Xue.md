@@ -4,6 +4,9 @@
 
 > No romance, Dong Zhuo oferece uma filha a Sun Jian para comprar a aliança dele. Ela não tem nome nem fala. Esta é a nossa versão dela.
 
+![Dong Xue](Imagens/Dong%20Xue.png)
+*Dong Xue em 189, com 20 anos, na noite das famílias, em Daqin Di.*
+
 ## I. Identidade
 - **Nome:** Dong Xue. *Xue* é "neve": nasceu durante uma nevasca, no inverno de 169.
 - **Idade:** 20 anos em 189. A caçula.
