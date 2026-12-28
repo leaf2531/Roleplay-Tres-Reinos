@@ -43,8 +43,13 @@
 | **Explica demais.** Ninguém acusou o pai, e ela já o está defendendo | Então sabe que há o que defender |
 | **Não aceita um não.** Pede de novo, com carinho, até ouvir sim | É filha dele |
 
-### O grampo [PROPOSTA]
-Usa um grampo de ouro em forma de fênix, presente do pai. Era da imperatriz He. **Helena o reconhece** assim que a moça entra. Xue conta, contente, que o pai o achou no palácio. Helena diz que lhe cai muito bem.
+### O grampo da imperatriz (decidido pelo jogador)
+Usa um grampo de ouro em forma de fênix, presente do pai. Era da imperatriz He, assassinada por ordem dele.
+- **Todo chinês na sala nota.** A fênix é da imperatriz, e ninguém mais a usa. As conversas falham por um instante e recomeçam mais altas. Ninguém diz nada.
+- **Titus não gosta quando vê.** Respeitava muito o imperador Liu Hong, e aquele ouro era da mulher do amigo. É a única hora da noite em que a piada dele não sai. **[PROPOSTA]** Continua sendo um anfitrião perfeito, e só quem o conhece percebe.
+- **Helena** o reconhece como de uma amiga, e não de uma imperatriz. Xue conta, contente, que o pai o achou no palácio, e Helena diz que lhe cai muito bem.
+- **[PROPOSTA] André** repara primeiro no rosto do pai, e só depois no grampo.
+- **[PROPOSTA] Xue** percebe os olhares e acha que estão admirando.
 
 ## V. Na noite das famílias
 - **Ishtar (decidido pelo jogador):** Xue quer ser amiga dela. Senta-se ao lado, elogia e pede conselhos sobre André justamente a ela. Ishtar sorri e responde a tudo.

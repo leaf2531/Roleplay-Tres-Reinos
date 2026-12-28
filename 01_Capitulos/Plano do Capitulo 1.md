@@ -21,7 +21,7 @@
 | **14 horas, na corte** | Os presentes de Roma, trazidos por **Sextus Cornelius.** Antes, os soldados romanos marcham pelas ruas em formação, com Titus à frente. É a **primeira vez de André** e o quinto ano de Ishtar. A corte inteira está presente. Yuan Kui e Cao Cao falam com Titus e com André |
 | **Fim da tarde** | Titus e André, de homem para homem: as pretendentes desta noite e o dever com Roma. O sol se põe às 17h08; às 17h30 já é noite, com meia-lua |
 | **18 horas** | Cao Cao se arruma e conversa com Cao Ang. Não se narra a ida |
-| **Noite, em Daqin Di** | As famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Dong Zhuo bebe à mesa de Titus e traz Dong Xue |
+| **Noite, em Daqin Di** | As famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Dong Zhuo bebe à mesa de Titus e traz Dong Xue, com o grampo da imperatriz He no cabelo. Todo chinês nota, e Titus não gosta |
 | **Noite, na casa de Wang Yun** | O banquete. Cao Cao não foi convidado e aparece. Todos choram, ele ri e pede a espada das sete joias |
 
 - **Quem acorda André é Titus.** Os servos não tiveram coragem: ele reage mal quando o acordam cedo.
