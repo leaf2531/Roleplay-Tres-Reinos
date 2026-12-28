@@ -9,8 +9,8 @@
 - **Idade:** 20 anos em 189. A caçula.
 - **Mãe (decidido pelo jogador):** a esposa principal de Dong Zhuo, chinesa, de boa família da fronteira. Xue é filha legítima, e casar com ela é entrar na família de quem governa.
 - **De onde vem:** Lintao, no oeste gelado. Foi criada lá, perto da avó **[PROPOSTA]**. Chegou a Luoyang há poucas semanas.
-- **Aparência (decidido pelo jogador):** pele muito branca, de quem nasceu na neve, e roupa azul.
-  - Detalhes do Claude **[PROPOSTA]**: 1,72 m, corpo forte e cheio, rosto aberto, olhos castanho-escuros, cabelo preto em duas tranças grossas com contas de turquesa.
+- **Aparência (decidido pelo jogador):** pele muito branca, de quem nasceu na neve, roupa azul e cabelo de dama da corte.
+  - Detalhes do Claude **[PROPOSTA]**: 1,72 m, corpo forte e cheio, rosto aberto, olhos castanho-escuros, cabelo preto preso num coque alto e cheio, repartido no meio, com o grampo de fênix um pouco torto. Uma criada levou a manhã inteira para fazer o penteado, e uma mecha já escapou.
 - **O calor [PROPOSTA]:** para ela, o outono de Luoyang é quente. Arregaça as mangas e abre as janelas dos outros.
 
 ## II. O pai
@@ -61,7 +61,7 @@ Usa um grampo de ouro em forma de fênix, presente do pai. Era da imperatriz He.
 - O destino fica para a narrativa.
 
 ## VIII. Prompt de aparência
-*Versão 2: pele branca, roupa azul, sem pele de carneiro. Não precisa de imagem anexada.*
+*Versão 3: pele branca, roupa azul, penteado de corte, sem pele de carneiro. Não precisa de imagem anexada.*
 ```
 Anime illustration for adults, clean sharp lineart, rich cel shading, deep dramatic shadows, cool blue moonlight mixed with warm golden lamplight. Vertical 2:3 format. ONE woman in focus.
 
@@ -71,7 +71,7 @@ FACE: a luminous, open, memorable adult beauty. Very fair, snow-white skin, smoo
 
 EXPRESSION: she has just finished laughing. A wide, warm, honest smile, eyes fixed on the viewer with open admiration that she does not know how to hide.
 
-HAIR: jet black, very thick, long and glossy, strong contrast with the white skin, in two heavy braids that fall over the front of her shoulders, tied at the ends with small turquoise and silver beads. A few loose strands around the face. One large, precious golden hairpin in the shape of a phoenix, far too grand for her, placed slightly crooked.
+HAIR: jet black, very thick and glossy, strong contrast with the white skin, in the formal hairstyle of a Han dynasty court lady: parted in the middle, combed smoothly over the ears and gathered in a high, full, elegant bun on top of the head, held by two thin silver combs. One large, precious golden hairpin in the shape of a phoenix, far too grand for her, placed slightly crooked in the bun. One single loose strand has escaped beside her cheek. Small sapphire blue earrings.
 
 BODY AND POSE: 1.72 meters tall, healthy, strong and full-figured, with elegant shoulders and a naturally confident posture. She holds a bronze wine cup close to her chest with both hands, like a soldier would. Clean, strong hands with short nails.
 
@@ -79,5 +79,5 @@ CLOTHES: an expensive, light, fully covering Han dynasty silk robe in clear ice 
 
 SETTING: the reception hall of a rich house at night, dark wooden columns, small bronze oil lamps, low tables with food and wine out of focus. An open lattice window behind her shows a deep blue night sky with a half moon. Far in the background, blurred, two elegant ladies whisper behind their sleeves.
 
-Avoid: tanned skin, dark skin, red clothes, fur, sheepskin, leather, wide open mouth, closed eyes, masculine face, child or teenage look, cleavage, bare shoulders, bare legs, heavy makeup, lipstick, armor, weapons, glass lanterns, red paper lanterns, Ming or Qing dynasty clothes, Japanese kimono, text.
+Avoid: braids, ponytail, loose long hair, bangs, tanned skin, dark skin, red clothes, fur, sheepskin, leather, wide open mouth, closed eyes, masculine face, child or teenage look, cleavage, bare shoulders, bare legs, heavy makeup, lipstick, armor, weapons, glass lanterns, red paper lanterns, Ming or Qing dynasty clothes, Japanese kimono, text.
 ```
