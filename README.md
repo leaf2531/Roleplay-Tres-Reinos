@@ -28,6 +28,7 @@ Ler o documento base, as fichas dos personagens da cena, o registro do capítulo
 
 ## Regras fixas
 - Usar as skills `rtk-narrativa-e-universo` e `rtk-economia-e-registro`, se estiverem instaladas.
+- **Línguas nas falas:** tudo em português brasileiro. Latim, grego ou chinês de verdade só numa palavra solta, ou quando alguém fala para que outro presente não entenda; aí, com a tradução embaixo.
 - Vale o protocolo geral de narração do jogador. André em primeira pessoa; terceira pessoa só nas cenas sem ele.
 - Cada capítulo sai em três entregas contínuas, sem rótulo de parte. O registro vem só no fim da terceira.
 - Cao Cao, Dong Zhuo, Li Ru e Lu Bu seguem o romance.

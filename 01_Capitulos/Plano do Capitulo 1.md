@@ -6,14 +6,18 @@
 
 > **Mudança do jogador:** a história de Cao Cao é contada inteira, desde o plano, em paralelo com a rotina de André **antes** da tragédia. O objetivo é desenvolver melhor os personagens antes dos capítulos de fuga.
 >
+> **Versão 3:** a primeira parte vai até as **18 horas** do domingo e está sendo refeita, mais extensa. A base é `Rascunho - Aman, primeira parte.md`. O banquete de Wang Yun fica para a parte seguinte.
+>
 > **Versão 2:** o jogador escreveu a abertura, e o calendário mudou. O banquete de Wang Yun é no **domingo,** e a casa cai na **sexta.** Este calendário vale sobre qualquer outro documento.
 
 ## O domingo, 2 de novembro (decidido)
 | Hora | O que acontece |
 |---|---|
 | **9h25, na corte** | A abertura do jogador: o espirro de Dong Zhuo, o convite cochichado, Cao Cao de fora, a conversa com Yuan Kui |
-| **Manhã, em Daqin Di** | Titus acorda André, que dorme ao lado de Yuan Zhen, com um jarro de vinho virado. Depois, a preparação dos presentes. Titus fica ocupado; os outros têm tempo livre até as 14 horas |
+| **Manhã, em Daqin Di** | Titus acorda André, que dorme ao lado de Yuan Zhen, com um jarro de vinho virado. Depois, a preparação dos presentes. Titus fica ocupado; os outros têm tempo livre até as 14 horas. A rotina de Ishtar aparece em cena |
+| **Meio-dia** | Ishtar, Chloe e André. Em seguida, Helena e Ishtar conversam sobre o romance, em terceira pessoa. Era na quarta; o jogador trouxe para o domingo |
 | **14 horas, na corte** | Os presentes de Roma, trazidos por **Sextus Cornelius.** Antes, os soldados romanos marcham pelas ruas em formação, com Titus à frente. É a **primeira vez de André** e o quinto ano de Ishtar |
+| **Fim da tarde** | Titus e André, de homem para homem: as pretendentes de sexta e o dever com Roma. O sol se põe às 17h08; às 17h30 já é noite, com meia-lua |
 | **Noite** | O banquete na casa de Wang Yun. Cao Cao não foi convidado e aparece. Todos choram, ele ri e pede a espada das sete joias |
 
 - **Quem acorda André é Titus.** Os servos não tiveram coragem: ele reage mal quando o acordam cedo.
@@ -22,6 +26,14 @@
   - Liu Xie no trono, Dong Zhuo e Li Ru ao lado. Liu Bian e a imperatriz He já estão mortos; Helena sorri para o assassino da amiga, com a fita preta no pulso.
   - **Lu Bu não está:** cumpre uma ordem de Dong Zhuo fora da cidade. André só o vê pela primeira vez na noite da queda.
   - **Dong Zhuo não exige nada de Titus.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
+
+## Ideias para o domingo **[PROPOSTA]**
+*Só valem se aparecerem no capítulo.*
+- **A mentira de Ishtar:** deixa o espião ouvir que os 480 vão acampar a um dia da cidade a semana inteira. Explica por que Dong Zhuo espera até quinta para exigir e até sexta para agir.
+- **A theriaca:** entre os presentes há o remédio romano contra venenos, feito com carne de víbora. É o que dá a Li Ru a mentira do veneno.
+- **As treze taças:** Diao Chan as pede emprestadas a Ishtar para o falso aniversário. Ishtar manda catorze.
+- **O pedido de Helena:** que os filhos partam com Sextus na segunda. Titus recusa.
+- **O rolo do imperador:** Titus o mostra a André no domingo. Na noite da queda, é ele que convence Zhang Liao.
 
 ## Sextus Cornelius
 - Traz os presentes do imperador e o carregamento de ouro. Chega antes do domingo e **parte na segunda, com os 480 soldados.**
@@ -39,7 +51,7 @@
 | **Domingo** | A corte de manhã; o banquete e a espada à noite | O despertar, a casa, o desfile, os presentes |
 | **Segunda** | O atentado, o espelho, a fuga a cavalo. Os portões se fecham antes de ele sair | Sextus parte. O treino com Zhang Liao e a briga do tigre. À noite, a notícia; Ishtar fica furiosa por não ter previsto |
 | **Terça** | Escondido na cidade. Retratos dele nas esquinas | A casa ao lado é revistada, e Cao Ang some. André não sabe do porão |
-| **Quarta** | Um dia de fome e de cálculo. O lobo aparece | O telhado com Guo Jia, vinho e as listas dele. Helena e Ishtar conversam, em terceira pessoa |
+| **Quarta** | Um dia de fome e de cálculo. O lobo aparece | O telhado com Guo Jia, vinho e as listas dele |
 | **Quinta** | Consegue a carroça e o disfarce | Com os romanos já longe, Dong Zhuo exige que Titus o sirva, e Titus recusa. André e Ishtar a sós |
 | **Sexta** | De manhã, é pego no portão e fica preso o dia inteiro | À noite, as famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Depois, os quatro cantam em latim |
 | **Sexta, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. *Como* escapam fica para a narrativa | A queda: `Universo e Sistemas/A noite da queda.md` |
