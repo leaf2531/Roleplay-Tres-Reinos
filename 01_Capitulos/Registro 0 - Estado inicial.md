@@ -74,7 +74,7 @@
 ## 8. Favores e dívidas de honra
 - Dong Zhuo deve a vida a Titus, desde Dunhuang, em 163.
 - Wang Yun abriu a casa a Ishtar desde menina.
-- Quatro famílias vêm pedir casamento na sexta: Sun Jian, Ma Teng, Yuan Shu e Gongsun Zan.
+- Quatro famílias vêm pedir casamento no domingo à noite: Sun Jian, Ma Teng, Yuan Shu e Gongsun Zan.
 
 ## 9. Mudanças em relação ao romance
 - Existe uma embaixada romana em Luoyang.
@@ -84,4 +84,5 @@
 ## 10. Prazos
 - **Domingo, 14 horas:** os presentes de Roma na corte.
 - **Segunda:** Sextus parte com os 480 soldados.
-- **Sexta à noite:** as famílias.
+- **Domingo à noite:** as famílias, em Daqin Di, e o banquete de Wang Yun.
+- **Sexta à noite:** a queda (só o narrador sabe).
