@@ -21,7 +21,7 @@
 | **14 horas, na corte** | Os presentes de Roma, trazidos por **Sextus Cornelius.** Antes, os soldados romanos marcham pelas ruas em formação, com Titus à frente. É a **primeira vez de André** e o quinto ano de Ishtar. A corte inteira está presente. Yuan Kui e Cao Cao falam com Titus e com André |
 | **Fim da tarde** | Titus e André, de homem para homem: as pretendentes desta noite e o dever com Roma. O sol se põe às 17h08; às 17h30 já é noite, com meia-lua |
 | **18 horas** | Cao Cao se arruma e conversa com Cao Ang. Não se narra a ida |
-| **Noite, em Daqin Di** | As famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Dong Zhuo bebe à mesa de Titus |
+| **Noite, em Daqin Di** | As famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Dong Zhuo bebe à mesa de Titus e traz Dong Xue |
 | **Noite, na casa de Wang Yun** | O banquete. Cao Cao não foi convidado e aparece. Todos choram, ele ri e pede a espada das sete joias |
 
 - **Quem acorda André é Titus.** Os servos não tiveram coragem: ele reage mal quando o acordam cedo.
@@ -30,7 +30,7 @@
   - Liu Xie no trono, Dong Zhuo e Li Ru ao lado. Liu Bian e a imperatriz He já estão mortos; Helena sorri para o assassino da amiga, com a fita preta no pulso.
   - **Lu Bu não está:** cumpre uma ordem de Dong Zhuo fora da cidade. André só o vê pela primeira vez na noite da queda.
   - **Dong Zhuo trata Titus como o melhor aliado do Império** (decidido pelo jogador): conta com o ouro, que acaba no bolso dele. Gosta de André e o convida para beber. Titus diz que é a noite de escolher a noiva, e ele se convida.
-  - **[PROPOSTA]** Leva a própria filha, de 20 anos, para concorrer. Ameaça o lugar de Li Ru, o genro que ele tem hoje, e torna o "não" perigoso. A filha de Lu Bu não entra: tem 9 anos em 189.
+  - Leva a própria filha, **Dong Xue,** de 20 anos, para concorrer (`13_Ficha_Dong_Xue.md`). Ameaça o lugar de Li Ru, o genro que ele tem hoje, e torna o "não" perigoso. A filha de Lu Bu não entra: tem 9 anos em 189.
   - **Dong Zhuo não exige nada de Titus neste dia.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
 
 ## Ideias para o domingo **[PROPOSTA]**

@@ -12,7 +12,7 @@
 
 ## I. Identidade
 - **Idade:** 50 anos em 189 (as fontes dão o nascimento por volta de 139). De Lintao, na fronteira oeste.
-- **Família:** a mãe, muito idosa, ainda vive. Um irmão, Dong Min. Genros: Li Ru e Niu Fu. Lu Bu é filho adotivo.
+- **Família:** a mãe, muito idosa, ainda vive. Um irmão, Dong Min. Genros: Li Ru e Niu Fu. A filha caçula, Dong Xue, 20 anos, tem ficha própria (`13_Ficha_Dong_Xue.md`). Lu Bu é filho adotivo.
 - **Corpo no romance:** muito gordo. Precisa deitar-se durante o dia e não consegue correr atrás de ninguém. Debaixo disso está um homem de força enorme, que jovem atirava com arco dos dois lados do cavalo.
 - **Roma:** esteve na muralha de Dunhuang em 163, jovem oficial, contra Titus. Respeita-o como a ninguém mais.
 - **A dívida:** em Dunhuang, frente a frente na muralha, Titus podia matá-lo e o deixou viver. Dong Zhuo deve a vida ao homem que vai destruir.

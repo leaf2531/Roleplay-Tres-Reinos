@@ -19,7 +19,7 @@ Ler, nesta ordem:
 2. `Universo e Sistemas/A noite da queda.md`
 3. `Universo e Sistemas/Tres Reinos - Documento base.md`
 4. `Universo e Sistemas/A embaixada romana - Daqin Di.md` e `A villa de Daqin Di.md`, com a planta
-5. As fichas, todas: André, Ishtar, Titus e Helena, os amigos, Dong Zhuo e Li Ru, Cao Cao, Chen Gong, a gente da embaixada, Chloe e Lu Bu
+5. As fichas, todas: André, Ishtar, Titus e Helena, os amigos, Dong Zhuo e Li Ru, Cao Cao, Chen Gong, a gente da embaixada, Chloe, Lu Bu e Dong Xue
 6. `Universo e Sistemas/O mundo em 189.md`
 7. `Universo e Sistemas/Economia e Logistica.md` e `01_Capitulos/Registro 0 - Estado inicial.md`
 
