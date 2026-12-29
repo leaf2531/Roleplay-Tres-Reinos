@@ -2,6 +2,18 @@
 ### O Filho de Daqin — roteiro do fim do Capítulo 1
 *Decidido pelo jogador, salvo o que leva **[PROPOSTA]**. Este documento manda sobre o que as fichas diziam antes.*
 
+## 0. O motivo e a desculpa (decidido pelo jogador)
+- **O motivo:** no domingo, na festa das famílias, Dong Zhuo, bêbado, tenta agarrar Ishtar à força. André o arranca de cima dela e lhe dá uma surra. Romanos e homens de Dong Zhuo lutam, há sangue, e Li Ru o convence a recuar. Dong Zhuo foi humilhado e quer vingança.
+- **A desculpa:** na segunda, Cao Cao, vizinho e amigo de Titus, tenta matá-lo. É o que permite acusar a família.
+- **A ordem é prender, não matar. Só de André ele quer a cabeça.** Ishtar sabe disso, e é por isso que ela manda o irmão fugir.
+
+**[PROPOSTA] do Claude:**
+- **As duas acusações se completam.** O atentado abre o portão. O veneno no imperador Liu Hong serve para anular o tratado, que protege a embaixada de um chanceler, mas não de um regicídio.
+- **A prova contra Titus** aparece na casa de Cao Cao: o *Sun Tzu* copiado para ele, com dedicatória, sem o capítulo dos espiões.
+- **A prova de que André morreu** é o elmo dele, com a crista mastigada pelo leão. A corte inteira o viu, e o imperador o cheirou.
+- **Por que só na sexta:** Dong Zhuo está de cama e acredita na mentira dos 480 soldados por perto. Lu Bu também precisa voltar.
+- **A culpa trocada:** na fogueira, André acha que foi a surra que matou os pais. Cao Cao sabe que foi o atentado, e se cala.
+
 ## 1. Antes do portão
 1. Li Ru inventa a mentira: Titus envenenou o imperador Liu Hong.
 2. Dong Zhuo manda **prender** a família, não matar. Um oficial romano vem com o ouro e confere a embaixada; mortos, os Silverseal não servem para nada.
@@ -26,9 +38,10 @@
 
 ## 5. A decisão de Ishtar
 1. Ela entende que, se fugir, perde qualquer chance de proteger os pais.
-2. Convence André a escapar sozinho: ele só pode salvá-los de longe, juntando soldados ou buscando ajuda na fronteira.
-3. **Faz Zhang Liao jurar que matou André** e levá-la prisioneira.
-4. Vai sustentar a mentira de que o irmão está morto, para que ninguém vá atrás dele.
+2. **Dong Zhuo quer os pais e ela vivos, e quer a cabeça de André** (decidido pelo jogador). Se ele ficar, morre naquela noite.
+3. Convence André a escapar sozinho: ele só pode salvá-los de longe, juntando soldados ou buscando ajuda na fronteira.
+4. **Faz Zhang Liao jurar que matou André** e levá-la prisioneira.
+5. Vai sustentar a mentira de que o irmão está morto, para que ninguém vá atrás dele.
 
 ## 6. O que ele vê depois
 - André foge com esperança: vai voltar com um exército.
