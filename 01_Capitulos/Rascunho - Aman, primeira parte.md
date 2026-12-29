@@ -1,4 +1,6 @@
-> **Rascunho, não é cânone ainda.** Segunda versão da primeira parte, da corte até o meio-dia, com a cena de Chloe encaixada e as falas em português. Serve de base para a versão nova, que vai até as 18 horas. Quando a versão final existir, ela vale sobre esta.
+> **Substituído por `Capitulo 1 - Aman.md`, que é o texto oficial.** Fica só como histórico.
+>
+> **Rascunho, não é cânone.** Segunda versão da primeira parte, da corte até o meio-dia, com a cena de Chloe encaixada e as falas em português. Serve de base para a versão nova, que vai até as 18 horas. Quando a versão final existir, ela vale sobre esta.
 
 # Aman
 

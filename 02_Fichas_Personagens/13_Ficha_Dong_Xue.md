@@ -45,7 +45,7 @@
 
 ### O grampo da imperatriz (decidido pelo jogador)
 Usa um grampo de ouro em forma de fênix, presente do pai. Era da imperatriz He, assassinada por ordem dele.
-- **Todo chinês na sala nota.** A fênix é da imperatriz, e ninguém mais a usa. As conversas falham por um instante e recomeçam mais altas. Ninguém diz nada.
+- **Todo chinês na sala nota.** Uma fênix bordada na seda, como a de Ishtar, qualquer casa rica pode ter. Aquele grampo de ouro é outra coisa: a corte inteira o viu durante anos na cabeça da imperatriz. As conversas falham por um instante e recomeçam mais altas. Ninguém diz nada.
 - **Titus não gosta quando vê.** Respeitava muito o imperador Liu Hong, e aquele ouro era da mulher do amigo. É a única hora da noite em que a piada dele não sai. **[PROPOSTA]** Continua sendo um anfitrião perfeito, e só quem o conhece percebe.
 - **Helena** o reconhece como de uma amiga, e não de uma imperatriz. Xue conta, contente, que o pai o achou no palácio, e Helena diz que lhe cai muito bem.
 - **[PROPOSTA] André** repara primeiro no rosto do pai, e só depois no grampo.

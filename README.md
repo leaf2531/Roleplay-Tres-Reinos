@@ -15,7 +15,7 @@ Roleplay literário baseado no *Romance dos Três Reinos*. Começa em Luoyang, n
 
 ## Antes de escrever o Capítulo 1
 Ler, nesta ordem:
-1. `01_Capitulos/Plano do Capitulo 1.md`
+1. `01_Capitulos/Capitulo 1 - Aman.md`, o texto oficial até agora, e `01_Capitulos/Plano do Capitulo 1.md`
 2. `Universo e Sistemas/A noite da queda.md`
 3. `Universo e Sistemas/Tres Reinos - Documento base.md`
 4. `Universo e Sistemas/A embaixada romana - Daqin Di.md` e `A villa de Daqin Di.md`, com a planta

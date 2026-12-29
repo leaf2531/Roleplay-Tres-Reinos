@@ -6,9 +6,11 @@
 
 > **Mudança do jogador:** a história de Cao Cao é contada inteira, desde o plano, em paralelo com a rotina de André **antes** da tragédia. O objetivo é desenvolver melhor os personagens antes dos capítulos de fuga.
 >
+> **Texto oficial:** `Capitulo 1 - Aman.md`, da corte até logo depois do meio-dia. Ele vale sobre este plano. A continuação começa na cena da navalha e vai até as 18 horas.
+>
 > **Versão 4:** a noite das famílias passou da sexta para o **domingo,** na mesma hora do banquete de Wang Yun, e **Dong Zhuo vai beber em Daqin Di.** A casa continua caindo na sexta.
 >
-> **Versão 3:** a primeira parte vai até as **18 horas** do domingo e está sendo refeita, mais extensa. A base é `Rascunho - Aman, primeira parte.md`. O banquete de Wang Yun fica para a parte seguinte.
+> **Versão 3:** a primeira parte vai até as **18 horas** do domingo e foi refeita, mais extensa. O banquete de Wang Yun fica para a parte seguinte.
 >
 > **Versão 2:** o jogador escreveu a abertura, e o calendário mudou. O banquete de Wang Yun é no **domingo,** e a casa cai na **sexta.** Este calendário vale sobre qualquer outro documento.
 
@@ -33,6 +35,21 @@
   - Leva a própria filha, **Dong Xue,** de 20 anos, para concorrer (`13_Ficha_Dong_Xue.md`). Ameaça o lugar de Li Ru, o genro que ele tem hoje, e torna o "não" perigoso. A filha de Lu Bu não entra: tem 9 anos em 189.
   - **Dong Zhuo não exige nada de Titus neste dia.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
 
+## O que o texto oficial já estabeleceu
+- **André** acha que a festa é a despedida de Sextus. Falta um pedaço da barba, e todos viram menos ele.
+- **As taças:** eram cinquenta, Ishtar emprestou catorze a Diao Chan e ficou com trinta e seis, o número exato de lugares desta noite.
+- **O espião** é Luo Shun, que enche as lamparinas. Saiu para "comprar pavio" com a mentira dos 480 soldados: sete dias acampados, na estrada do oeste. Ishtar apostou dois jarros com Gan Xu que a mentira chega ao palácio antes da noite.
+- **O óleo da lâmpada:** Luo Shun reparou no quanto o quarto de Ishtar gasta. Helena respondeu que a filha tem medo do escuro.
+- **Quem sabe do romance,** segundo Helena: os dois, ela e Guo Jia. Chloe estava na sala, e Ishtar percebeu que ela também sabe.
+- **Guo Jia** recebeu uma carta de Yuan Shao, queimou-a e decidiu ficar.
+- **O filho da senhora Geng** se chama Geng Ping. Foi levado há nove dias para carregar grão no acampamento de Li Jue, e Zhang Liao vai pedir a lista ao próprio Li Jue.
+- **Zhang Liao e André** marcaram treino de lança para segunda, ao meio-dia.
+- **Ishtar** já sabe que Yuan Zhen é a moça que Yuan Shu traz. Yuan Zhen não sabe.
+- **Cao Cao:** Ishtar soube do grito no pátio e concluiu que foi por diversão.
+- **Titus** conta a piada do barbeiro quando está triste. Cao Ang percebeu.
+- **Naevius** está de botas novas.
+- **O recibo de Sextus** foi escrito por Ishtar com a letra do pai.
+
 ## Ideias para o domingo **[PROPOSTA]**
 *Só valem se aparecerem no capítulo.*
 - **As duas festas se explicam:** os velhos ministros só ousam se reunir porque Dong Zhuo está bebendo em outro lugar.
@@ -41,7 +58,7 @@
 - **O veneno que ninguém acredita:** na sexta, Li Ru acusa Titus de envenenar um imperador. Cinco dias antes, Dong Zhuo comeu e bebeu na casa dele sem provador.
 - **A mentira de Ishtar:** deixa o espião ouvir que os 480 vão acampar a um dia da cidade a semana inteira. Explica por que Dong Zhuo espera até quinta para exigir e até sexta para agir.
 - **A theriaca:** entre os presentes há o remédio romano contra venenos, feito com carne de víbora. É o que dá a Li Ru a mentira do veneno.
-- **As treze taças:** Diao Chan as pede emprestadas a Ishtar para o falso aniversário. Ishtar manda catorze.
+- **As treze taças:** já aconteceu. A que sobra pode ser a de Cao Cao, no banquete.
 - **O pedido de Helena:** que os filhos partam com Sextus na segunda. Titus recusa.
 - **O rolo do imperador:** Titus o mostra a André no domingo. Na noite da queda, é ele que convence Zhang Liao.
 
