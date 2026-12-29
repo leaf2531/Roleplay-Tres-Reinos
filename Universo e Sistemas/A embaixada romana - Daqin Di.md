@@ -32,6 +32,12 @@ Cerca de 200 pessoas.
 
 ## 4. O dinheiro
 - Titus já era rico como general, e Helena tem a própria fortuna.
+- **O salário (decidido pelo jogador):** Titus é o Representante de Roma na China e ganha o mesmo que o governador de uma província, porque a China é um ponto estratégico para o Império. Valor **[PROPOSTA]**: 10 mil áureos por ano.
+- **Os empréstimos (decidido pelo jogador):** boa parte da nobreza de Luoyang deve dinheiro à casa. Quem cuida é Ishtar, e os contratos ficam no cofre.
+  - **[PROPOSTA]** São 35 famílias e uns 40 mil áureos. Os Yuan devem mais que todos. Wang Yun não deve nada.
+  - **[PROPOSTA]** Quando a casa cai, a dívida some. É um dos motivos por que ninguém os defende.
+- **O comércio (decidido pelo jogador):** vidro, púrpura, âmbar e coral do oeste entram na China por eles.
+- **É a família mais rica em ouro da China.** Os governadores vêm de longe atrás de uma aliança.
 - **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan a cada seis meses, **50 mil áureos por vez** (uns 360 kg), junto com presentes para o imperador. As contas estão em `Economia e Logistica.md`, parte 13.
 - As terras que o imperador deu a Titus.
 - **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano, com **480 soldados** (uma coorte) para proteger o ouro e os presentes. Ele também confere se está tudo bem na embaixada. Esteve em Luoyang na semana da queda e partiu na segunda-feira, quatro dias antes; conheceu a família viva. **Ishtar passa a recebê-lo e a entregar o ouro.**
@@ -47,6 +53,14 @@ Cerca de 200 pessoas.
 - Tudo ali vira assunto: os banhos quentes, os banquetes, os treinos da centúria, o luxo da família.
 - **Por dentro:** arquitetura diferente de tudo o que há na China e objetos de muitos povos, como peles e couros de animais exóticos, crânios, armas e pergaminhos.
 - A planta, os cômodos e os prompts de imagem estão em `A villa de Daqin Di.md`.
+
+## 6b. O soldado romano, visto pelos chineses (decidido pelo jogador)
+- **A armadura é de aço,** em lâminas curvas que se movem com o corpo. A chinesa é de placas de ferro, mais pesada. As armas também são melhores.
+- **A disciplina** é o que mais assusta: oitenta homens que se movem como um.
+- **O tamanho:** são maiores e mais fortes. A centúria foi escolhida a dedo, homens de 1,80 a 1,95 m **[PROPOSTA]**.
+- **Lu Bu** (2,08 m) é um gigante para os chineses. Para um legionário, é um homem alto.
+- **Dong Zhuo se sente pequeno perto deles,** e não esquece.
+- **O que os romanos respeitam [PROPOSTA]:** a besta chinesa, que atravessa o aço de perto, e a cavalaria da fronteira. Titus aprendeu isso em Dunhuang.
 
 ## 7. Titus e Dong Zhuo
 - Lutaram em lados opostos em Dunhuang, em 163. Dong Zhuo era um jovem oficial na muralha.

@@ -24,7 +24,7 @@
 | **Fim da tarde** | Titus e André, de homem para homem: as pretendentes desta noite e o dever com Roma. O sol se põe às 17h08; às 17h30 já é noite, com meia-lua |
 | **18 horas** | Cao Cao se arruma e conversa com Cao Ang. Não se narra a ida |
 | **Noite, em Daqin Di** | As famílias: Sun Jian com Sun Jiang, Ma Teng, Yuan Shu e Gongsun Zan. Ishtar recebe todas com perfeição e acha o defeito de cada uma. Dong Zhuo bebe à mesa de Titus e traz Dong Xue, com o grampo da imperatriz He no cabelo. Todo chinês nota, e Titus não gosta |
-| **Noite, na casa de Wang Yun** | O banquete. Cao Cao não foi convidado e aparece. Todos choram, ele ri e pede a espada das sete joias |
+| **Noite, na casa de Wang Yun** | O banquete. Cao Cao não foi convidado e aparece. Todos choram, ele ri e pede a adaga das sete estrelas |
 
 - **Quem acorda André é Titus.** Os servos não tiveram coragem: ele reage mal quando o acordam cedo.
 - **A mulher:** Yuan Zhen, 22 anos, viúva, prima de Yuan Shu. O nome quer dizer "casta". **Na mesma noite de domingo, Yuan Shu a oferece em casamento a André,** com toda a solenidade, sem saber de nada.
@@ -34,6 +34,26 @@
   - **Dong Zhuo trata Titus como o melhor aliado do Império** (decidido pelo jogador): conta com o ouro, que acaba no bolso dele. Gosta de André e o convida para beber. Titus diz que é a noite de escolher a noiva, e ele se convida.
   - Leva a própria filha, **Dong Xue,** de 20 anos, para concorrer (`13_Ficha_Dong_Xue.md`). Ameaça o lugar de Li Ru, o genro que ele tem hoje, e torna o "não" perigoso. A filha de Lu Bu não entra: tem 9 anos em 189.
   - **Dong Zhuo não exige nada de Titus neste dia.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
+
+## As duas partes que faltam do domingo (decidido pelo jogador)
+**Segunda parte, da navalha até Dong Zhuo chegar ao portão**
+1. A navalha, a marcha e a corte, às 14 horas.
+2. A volta para casa. Helena e Titus. Titus e André na mesa de areia, enquanto escurece.
+3. Cao Cao se arruma e fala com Cao Ang.
+4. **O começo da festa,** metade romana e metade chinesa: comida, vinho, música, bebedeira. As famílias já estão lá e se divertem, mas as moças ainda não foram apresentadas.
+5. **Dong Zhuo chega,** e a parte acaba ali.
+
+**Terceira parte, à noite**
+1. **Corta para Cao Cao,** que chega à casa de Wang Yun. Os ministros choram pela dinastia, ele ri e faz piada do luto, e é expulso.
+2. Do lado de fora, um servo de Wang Yun pede que ele espere num cômodo. É lá que ele vê a **adaga das sete estrelas.**
+3. Wang Yun aparece. Cao Cao pede a adaga para matar Dong Zhuo.
+4. **Volta para a festa.** As pretendentes são apresentadas, uma a uma, com muita atmosfera:
+   - **Sun Jian,** governador de Changsha, no sul, descendente de Sun Tzu, apresenta a filha, Sun Jiang.
+   - **Gongsun Zan,** que governa o norte e a Coreia, apresenta a irmã.
+   - **Ma Teng,** que governa o oeste, além de Xiliang, apresenta a filha.
+   - **Yuan Shu** apresenta a prima, Yuan Zhen.
+   - **Dong Zhuo** apresenta a filha, Dong Xue.
+- Vieram de muito longe por uma chance de aliança com a família de Daqin, a mais rica em ouro da China.
 
 ## O que o texto oficial já estabeleceu
 - **André** acha que a festa é a despedida de Sextus. Falta um pedaço da barba, e todos viram menos ele.

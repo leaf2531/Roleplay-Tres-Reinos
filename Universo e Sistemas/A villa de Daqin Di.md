@@ -2,6 +2,8 @@
 ### O Filho de Daqin — planta, cômodos e prompts de imagem
 *Estado de referência: outono de 189. Completa a ficha da embaixada. **[PROPOSTA]** marca o que é ideia do Claude.*
 
+> **Versão 2:** o terreno continua com 80 por 100 metros (decidido pelo jogador). A casa ficou mais luxuosa por dentro e ganhou torres, salão de banquetes, cofre, observatório e o leão. A vista aérea abaixo ainda é a antiga, sem as torres; vale a planta.
+
 ![Daqin Di vista do sul](Daqin%20Di%20-%20vista%20aerea.png)
 
 ![Planta de Daqin Di](Planta%20de%20Daqin%20Di.png)
@@ -9,10 +11,13 @@
 ## 1. A ideia da casa
 - 80 por 100 metros, com a entrada ao sul, como nas casas nobres chinesas.
 - **Frente chinesa, fundo romano.** O visitante entra na China e, a cada pátio, chega mais perto de Roma. Quanto mais fundo, mais íntimo.
+- **Não é a maior casa da cidade, e não precisa ser.** Já é maior que a de Wang Yun. O que impressiona é a arquitetura: a rua vê uma casa nobre chinesa atrás de um muro de fortaleza, e quem entra até o fim está em Roma.
+- **O que mais espanta são os soldados.** A villa mostra, numa porção pequena, o que é o exército romano.
 - As medidas servem para simular a noite da queda.
 
 ## 2. A defesa
 - **O muro:** alto, com caminho para sentinelas em toda a volta.
+- **As quatro torres:** uma em cada canto, no estilo romano, brancas e de telha vermelha, com 11 metros **[PROPOSTA]**. À noite, há fogo aceso em todas. Do bairro inteiro se veem as torres antes da casa.
 - **O portão duplo:** quem passa pela primeira porta fica preso entre as duas.
 - **Poço e celeiro próprios:** a casa aguenta um cerco de semanas. Titus nunca esqueceu Dunhuang.
 - **O perímetro:** 360 metros de muro para 80 homens. Com todos de pé, dá um soldado a cada 4,5 metros. Em turnos, um a cada 13 ou 14. Forte contra um ataque pequeno, fraco contra um exército.
@@ -31,8 +36,18 @@
 - **Os quartos de André e Ishtar** ficam de frente um para o outro, com o pátio no meio. Uma luz acesa na janela é um recado que só os dois e Helena sabem ler.
 - **O telhado de André,** em cima do quarto dele. É onde canta em latim e bebe com Guo Jia. Dali se vê o palácio.
 - **O pátio de treino de Titus,** com a sala da mesa de areia ao lado. Os soldados de madeira da infância dos filhos ainda estão lá.
+- **O salão de banquetes:** 17 metros de largura, divãs romanos, paredes pintadas e piso aquecido. As portas se dobram por inteiro, e o salão vira um lugar só com o pátio de colunas. Nas festas, o jantar é na sala do mosaico, e a noite acaba ali.
+- **A biblioteca e o observatório:** rolos, códices e livros de bambu. Uma escada leva a um terraço com esfera armilar e um mapa chinês do céu. É ao lado do quarto de André, e quem mais sobe ali é Ishtar.
+- **O cofre:** debaixo da sala da mesa de areia, com porta de carvalho e ferro. Guarda o ouro e, na parede do fundo, **os contratos de dívida da nobreza.** Todo convidado sabe que ele existe. Ninguém de fora sabe onde fica.
 - **O jardim de Helena:** oliveiras que quase não sobrevivem ao inverno de Luoyang. Ela cuida delas com as próprias mãos. É a saudade dela plantada.
 - **Os banhos:** sala fria, sala morna e sala quente, com o piso aquecido por baixo. O forno e os dutos são de verdade.
+
+### O leão (decidido pelo jogador)
+- É da casa, forte, saudável e domesticado. Come feito um leão.
+- **Nome [PROPOSTA]:** Catulus, "filhotinho" em latim. Chegou pequeno, num cesto, e ninguém trocou o nome. Pesa uns 220 quilos.
+- **A casa dele** fica no fim do pátio de treino, mas ele dorme onde o piso é quente. Dorme quase o dia inteiro, e por isso muita visita passa pela casa sem saber dele.
+- **Com a família é um gato. Com estranhos, observa.** Cao Ang é o único de fora que põe a mão nele **[PROPOSTA]**.
+- **Na noite da queda,** pode aparecer defendendo a família (ideia do jogador; a narrativa decide).
 
 ## 5. O fundo
 - **Os quartos dos escravos:** bons, limpos e trancados à noite. Na noite do fogo, alguém tem de se lembrar dessa porta.
@@ -46,7 +61,7 @@
 No estilo fotorrealista do BattleTech. Cada prompt é completo e pode ser usado sozinho. Para manter a mesma casa em todas as imagens, gere primeiro a vista aérea e anexe-a como referência nas outras.
 
 ### 7.1 Vista aérea da propriedade
-*Anexar a planta (`Planta de Daqin Di.png`).*
+*Versão 2, com as torres. Anexar a planta nova (`Planta de Daqin Di.png`).*
 ```
 The attached image is a floor plan. Use it as the exact layout of the estate. South, with the gate, is at the bottom and closest to the viewer. Do not draw the labels, the colors or the paper of the plan.
 
@@ -56,6 +71,8 @@ SIZE: a rectangle 80 meters wide and 100 meters deep. Every person is 1.75 meter
 
 THE WALL: thick rammed earth faced with grey brick, 6 meters high, with a narrow walkway on top where a few Roman sentries in red cloaks walk.
 
+THE TOWERS: at each of the four corners, one square Roman watchtower, 6 meters wide and 11 meters high, white plaster walls, a small open gallery under a low terracotta roof, a fire basket and one sentry. They are the first thing seen from the whole district.
+
 FRONT HALF, CHINESE, grey tiled roofs with straight, gently sloping eaves:
 - In the middle of the south wall, a massive double gatehouse with a small closed yard between its two doors. A stable on the right, a guard house on the left.
 - Behind it, a garden courtyard with a large oval carp pond, crossed in the middle by a straight wooden bridge.
@@ -63,8 +80,8 @@ FRONT HALF, CHINESE, grey tiled roofs with straight, gently sloping eaves:
 - Closing the courtyard, a long timber reception hall.
 
 BACK HALF, ROMAN, terracotta roofs and white plaster walls:
-- In the center, a single-story Roman house built around a rectangular courtyard with white columns on all four sides and a round fountain in the middle.
-- On the left, an open sandy training yard with wooden posts, where about twenty legionaries drill in line with red shields.
+- In the center, a single-story Roman house built around a rectangular courtyard with white columns on all four sides and a round fountain in the middle. On its north side, a wide banquet hall opens completely onto the courtyard. On its southwest corner, a small roof terrace with a bronze armillary sphere.
+- On the left, an open sandy training yard with wooden posts, where about twenty legionaries drill in line with red shields. At the south end of the yard, a low stone house with a wide open door and a male lion asleep in the sun in front of it.
 - On the right, a bathhouse with steam rising from its roof, and north of it a small walled garden with seven little olive trees.
 - Along the back wall, three plain service buildings: servants' quarters, a granary and a forge with a glowing fire. A stone well in front of them.
 
@@ -185,4 +202,128 @@ SCALE: the two men are small in the lower third of the image; the city fills eve
 DETAILS: moonlight on the tiles, breath in the cold air, a sleeping street below, torches of patrolling soldiers at a crossroads.
 
 Avoid: curved Ming or Qing dynasty roofs, red lanterns, skyscraper-like towers, faces turned to the viewer, cartoon style, text.
+```
+
+### 7.10 A noite da festa, vista da rua
+*Anexar a vista aérea nova.*
+```
+Use the attached image as the exact reference for the architecture of the estate.
+
+Photorealistic night photograph, wide horizontal 3:2 format, seen from across a broad aristocratic street of Luoyang, Han dynasty China, late autumn of the year 189. Clear dark blue sky, a half moon high on the left, cold air, dozens of torches and oil lamps.
+
+SUBJECT: the front of the Roman embassy on the night of a great feast. A thick grey brick wall, 6 meters high, with Roman sentries on top. At both corners, square Roman watchtowers 11 meters high, white plaster and terracotta roof, a fire burning in an iron basket on each one. In the middle, the massive double gate stands wide open under a grey Han dynasty tiled roof, warm golden light pouring out onto the street.
+
+THE ARRIVAL: the delegations of powerful regional lords fill the street: horse-drawn carriages with curtains, lacquered gift chests, frontier riders in worn leather and iron, southern soldiers in dark teal, northern horsemen in white. Each group keeps its distance from the others.
+
+THE ROMANS: two perfect lines of legionaries, twenty on each side of the gate, completely still, in polished segmented steel armor, red tunics and large curved red shields. They are clearly taller and broader than the Chinese soldiers around them. Every head in the street is turned toward them.
+
+DETAILS: horses' breath in the cold, torchlight sliding over steel, trampled mud, a servant running with an armful of cushions.
+
+SCALE: Chinese soldiers 1.70 meters tall, legionaries 1.85 meters tall, gate 4 meters high.
+
+Avoid: curved Ming or Qing dynasty roofs, red paper lanterns, fantasy armor, plumes on every helmet, cartoon style, readable text.
+```
+
+### 7.11 A sala do mosaico pronta para o jantar
+```
+Photorealistic interior photograph of a grand reception hall in the Roman embassy in Luoyang, Han dynasty China, year 189, at nightfall, moments before the guests enter. Horizontal 3:2 format, seen from the entrance, camera at eye level.
+
+SPACE: a long timber hall, 36 meters wide, 10 meters deep and 7 meters high, dark lacquered columns, exposed beam ceiling in early Chinese style. The walls are dressed with long falls of deep blue silk.
+
+FLOOR: an enormous Roman mosaic showing a map of the known world, with blue seas and ochre lands. The Mediterranean Sea is in the center, empty and shining.
+
+THE TABLES: thirty-six low black lacquered Chinese tables, each for one person, placed in a wide oval around the Mediterranean, so that every seat faces the sea and no seat is the head. On each table, a black and red two-handled lacquer cup, bronze chopsticks and a Roman silver dish side by side. Silk cushions on the floor.
+
+THE COLLECTION: a huge tiger skin with the head in the place of honor on the back wall, a complete elephant skull with tusks, racks of weapons from many peoples, shelves of colored Roman glass that catch the light.
+
+LIGHT: about sixty small bronze oil lamps on tall stands, warm and golden, reflected on the lacquer and on the polished stones of the sea.
+
+PEOPLE FOR SCALE: a tall Roman servant straightens one cushion. A Greek maid checks a cup against the light. Everyone 1.7 meters tall.
+
+Avoid: chairs, high tables, candles, red paper lanterns, curved Ming or Qing decoration, modern objects, cartoon style, text on the map.
+```
+
+### 7.12 O salão de banquetes e o pátio, no auge da festa
+*Anexar a imagem do pátio de colunas, se já existir.*
+```
+Photorealistic night photograph of a feast that is half Roman and half Chinese, inside the Roman house of the embassy in Luoyang, late autumn of the year 189. Horizontal 3:2 format, seen from one corner of the courtyard.
+
+SPACE: a courtyard 17 meters wide and 23 meters long with white stone columns 4 meters tall on all sides and a round fountain in the middle. On the far side, tall folding doors stand wide open and join the courtyard to a Roman banquet hall 17 meters wide, with Pompeian red walls painted with garden scenes and a marble floor. Hot air rises through the floor and turns to thin mist where it meets the cold night.
+
+THE FEAST: Roman dining couches with cushions in the hall, low lacquered Chinese tables along the colonnade. Two whole roasted pigs, mountains of grapes, flat bread, steamed fish, bronze wine vessels next to Roman glass jugs. Bronze braziers glow between the columns.
+
+THE GUESTS: about sixty people. Han dynasty lords with silk robes and black caps, already red from the wine, one of them trying to lie down on a Roman couch without dignity. Off-duty legionaries laugh with a frontier general in a drinking contest. Two musicians face each other, a Chinese woman with a long seven-string zither and an old Roman with a lyre, trying to play the same song. A few couples and friends dance around the fountain.
+
+LIGHT: hundreds of oil lamps, warm gold against a deep blue sky with a half moon.
+
+DETAILS: spilled wine on the marble, a forgotten sandal in the fountain, steam from the food, real faces, real fabric.
+
+Avoid: nudity, orgy, palace-sized columns, gold statues, red paper lanterns, Ming or Qing dynasty clothes, cartoon style, text.
+```
+
+### 7.13 A centúria em forma
+```
+Photorealistic photograph, late afternoon in autumn, low golden sun, front courtyard of the Roman embassy in Luoyang, Han dynasty China, year 189. Horizontal 3:2 format, low camera near the ground.
+
+SUBJECT: eighty Roman legionaries in perfect formation on both sides of a stone path, absolutely still. Hand-picked veterans, very tall and broad, 1.80 to 1.95 meters, faces from many provinces, scars, short hair, shaved chins. Polished segmented steel armor, steel helmets with cheek guards, red wool tunics, large curved rectangular red shields, javelins held at exactly the same angle. A stern old centurion with a transverse crest and a vine stick stands in front.
+
+THE CONTRAST: in the middle of the path walks a heavy, powerful Chinese warlord, about 50 years old, 1.72 meters tall, thick beard, dark silk robe, a grey wolf fur over his shoulders and a sword at his belt. Twenty of his own frontier soldiers follow him in dark iron lamellar armor. He looks up at the nearest legionary, who is a full head taller and does not look back. For the first time in the picture of his life, he looks small, and he knows it.
+
+BACKGROUND: a carp pond with a wooden bridge, grey Han dynasty roofs with straight eaves, a white Roman watchtower with a terracotta roof behind the wall.
+
+DETAILS: sunlight as a single line along eighty shields, breath in the cold air, dust, worn straps, old dents hammered flat.
+
+Avoid: giants, fantasy armor, muscle cuirasses, plumes on every helmet, movie-poster poses, curved Ming or Qing dynasty roofs, cartoon style, text.
+```
+
+### 7.14 O cofre
+```
+Photorealistic interior photograph of an underground strongroom beneath a Roman house, year 189. Vertical 2:3 format, seen from the last step of a narrow stone staircase.
+
+SPACE: a vaulted chamber 6 meters wide, 9 meters long and only 2.4 meters high, brick arches and thick stone walls, dry and cold. A heavy iron-bound oak door stands open in the foreground, with a complicated Roman lock.
+
+THE GOLD: rows of low wooden chests reinforced with iron along both walls, each one with a lead seal. Two are open: thousands of small Roman gold coins with the profile of an emperor, dense and heavy, not overflowing. On a stone shelf, wrapped bundles of purple cloth, blocks of amber, boxes of colored glass packed in straw.
+
+THE DEBTS: on the back wall, a tall wooden rack with hundreds of bamboo slips tied in rolls, each with a small wooden tag. They look more carefully kept than the gold.
+
+PEOPLE FOR SCALE: a young woman seen from behind, 1.7 meters tall, long black hair tied high with a purple ribbon, dark purple robe, holds an oil lamp up to the bamboo rolls and ignores the gold completely.
+
+LIGHT: one single warm flame, deep shadows, small points of gold in the dark.
+
+Avoid: piles of treasure, dragon hoard, crowns, gemstones everywhere, giant vault, skeletons, modern safe, cartoon style, readable text.
+```
+
+### 7.15 A biblioteca e o observatório
+```
+Photorealistic night photograph of a small private Roman library with an open observatory above it, in Luoyang, year 189. Vertical 2:3 format, seen from inside the room, looking up toward an open stair and a square opening to the sky.
+
+SPACE: a room 7 meters wide and 9 meters long, warm and crowded. Wooden shelves up to the ceiling with papyrus scrolls in leather cases, Roman codices with worn covers, Chinese bamboo books tied with silk. A steep wooden stair leads to a small roof terrace with a low wall.
+
+ON THE TERRACE: a bronze armillary sphere 80 centimeters wide on a stone base, a Roman sundial, a Chinese star map painted on silk and held down with a cup. Above, a very clear autumn sky full of stars, with the seven stars of the Big Dipper sharp and bright.
+
+THE TABLE: a low table with a game of weiqi left unfinished, an oil lamp, an open codex face down, half an orange-colored persimmon, ink still wet.
+
+LIGHT: one oil lamp below, cold starlight above, the two meeting on the stairs.
+
+DETAILS: dust, wax drops, a wool blanket thrown over the rail, the grey roofs of the city beyond the wall.
+
+Avoid: people, telescope, magic glow, giant library, candles everywhere, fantasy instruments, cartoon style, readable text.
+```
+
+### 7.16 O leão da casa
+*Anexar a imagem do pátio de colunas, se já existir.*
+```
+Photorealistic photograph of the colonnaded courtyard of a Roman house in Luoyang, late afternoon, autumn of the year 189. Horizontal 3:2 format, eye level, soft golden light.
+
+SUBJECT: a magnificent adult male lion, healthy and very well fed, about 220 kilos, thick dark golden mane, shining coat, lying across the warm stone floor in front of the fountain as if he owned the house. He wears a wide plain leather collar with a bronze ring, and no chain. One huge paw rests on a child's old wooden toy soldier. His eyes are half closed, content, completely awake.
+
+PEOPLE: a big old Roman steward with a round belly and a ring of keys tries to step over the lion's tail with a tray of meat, annoyed, not afraid. At the far door, two Chinese noblemen in silk robes have stopped dead, one hiding behind the other.
+
+SPACE: white stone columns 4 meters tall, Pompeian red walls, a round fountain, terracotta roof edge, grey Chinese roofs beyond.
+
+DETAILS: scratches on one of the columns, a chewed bone, tufts of golden hair on the floor, warm breath in the cold air.
+
+SCALE: the lion is 2.7 meters long with the tail and 1.15 meters tall at the shoulder; people are 1.75 meters tall.
+
+Avoid: roaring pose, cage, chains, thin or sad animal, circus look, fantasy size, blood, cartoon style, text.
 ```

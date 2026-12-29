@@ -15,6 +15,8 @@
 - **Titus** comanda a guarda.
 - **Titus manda André proteger a irmã.** É a última ordem do pai, e ele obedece.
 
+- **O leão da casa** pode entrar na luta para defender a família (ideia do jogador; a narrativa decide).
+
 ## 4. Zhang Liao
 1. André chega até Ishtar. Zhang Liao os intercepta com um grupo de soldados.
 2. André luta.

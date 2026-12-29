@@ -5,7 +5,7 @@
 # PARTE 1. WANG YUN (Zishi)
 
 ![Wang Yun](Imagens/Wang%20Yun.png)
-*Wang Yun em 189, com 52 anos, e a espada das sete joias.*
+*Wang Yun em 189, com 52 anos, e a adaga das sete estrelas.*
 
 ## I. Identidade
 - **Idade:** 52 anos em 189, nascido em 137. De Taiyuan, no norte, de família de altos funcionários. Entrou no serviço público aos 19.
@@ -19,7 +19,7 @@
 |---|---|
 | **Responde sem se comprometer** | Perguntam o que fazer com Dong Zhuo, e ele diz: "Vamos conversar sobre isso." |
 | **Reúne gente com um pretexto** | Inventa um aniversário para juntar os ministros fiéis em casa |
-| **Chora de verdade, e o choro também serve** | Chora pela dinastia diante de todos. Só Cao Cao ri, e é a Cao Cao que ele entrega a espada das sete joias |
+| **Chora de verdade, e o choro também serve** | Chora pela dinastia diante de todos. Só Cao Cao ri, e é a Cao Cao que ele entrega a adaga das sete estrelas |
 | **Elogia como quem envenena** | Diz a Dong Zhuo que ele merece o trono, e a Lu Bu que não há herói igual |
 | **Vende a mesma promessa duas vezes** | Oferece Diao Chan a Lu Bu e, dias depois, a Dong Zhuo |
 | **Sabe onde dói** | Convence Lu Bu com uma palavra: aquele homem nunca o tratou como pai |
