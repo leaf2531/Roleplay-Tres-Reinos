@@ -16,6 +16,12 @@
 - As medidas servem para simular a noite da queda.
 
 ## 2. A defesa
+
+![Noite da festa - rua](Imagens%20da%20villa/Noite%20da%20festa%20-%20rua.jpg)
+*A rua dos nobres na noite das famílias, domingo, 2 de novembro de 189.*
+
+![Centuria em forma](Imagens%20da%20villa/Centuria%20em%20forma.jpg)
+*A centúria no primeiro pátio. No meio, Dong Zhuo e a escolta dele.*
 - **O muro:** alto, com caminho para sentinelas em toda a volta.
 - **As quatro torres:** uma em cada canto, no estilo romano, brancas e de telha vermelha, com 11 metros **[PROPOSTA]**. À noite, há fogo aceso em todas. Do bairro inteiro se veem as torres antes da casa.
 - **O portão duplo:** quem passa pela primeira porta fica preso entre as duas.
@@ -23,6 +29,9 @@
 - **O perímetro:** 360 metros de muro para 80 homens. Com todos de pé, dá um soldado a cada 4,5 metros. Em turnos, um a cada 13 ou 14. Forte contra um ataque pequeno, fraco contra um exército.
 
 ## 3. A parte chinesa
+
+![Sala do mosaico](Imagens%20da%20villa/Sala%20do%20mosaico.jpg)
+*A sala de recepção, com as mesas em volta do Mediterrâneo.*
 - **O açude das carpas:** o primeiro pátio, com uma ponte de madeira. Todo convidado passa por cima dele.
 - **Escribas e hóspedes:** a ala leste, onde trabalha a papelada do tratado.
 - **A sala de recepção:** a última sala chinesa e a primeira romana.
@@ -32,6 +41,18 @@
   - **Armas de todos os povos:** machado germânico, arco siberiano, espada indiana, uma besta chinesa trazida de Dunhuang.
 
 ## 4. A parte romana
+
+![Patio de colunas](Imagens%20da%20villa/Patio%20de%20colunas.jpg)
+*O pátio de colunas ao anoitecer.*
+
+![Festa no patio](Imagens%20da%20villa/Festa%20no%20patio.jpg)
+*A mesma casa, na noite da festa.*
+
+![Biblioteca e observatorio](Imagens%20da%20villa/Biblioteca%20e%20observatorio.jpg)
+*A biblioteca. Lá em cima, as sete estrelas da Ursa Maior.*
+
+![Cofre](Imagens%20da%20villa/Cofre.jpg)
+*Ishtar no cofre, com os contratos da nobreza.*
 - **O pátio de colunas:** o coração da casa, com a fonte no meio. É ali que a família janta no verão, canta e briga.
 - **Os quartos de André e Ishtar** ficam de frente um para o outro, com o pátio no meio. Uma luz acesa na janela é um recado que só os dois e Helena sabem ler.
 - **O telhado de André,** em cima do quarto dele. É onde canta em latim e bebe com Guo Jia. Dali se vê o palácio.
@@ -43,6 +64,9 @@
 - **Os banhos:** sala fria, sala morna e sala quente, com o piso aquecido por baixo. O forno e os dutos são de verdade.
 
 ### O leão (decidido pelo jogador)
+
+![Leao da casa](Imagens%20da%20villa/Leao%20da%20casa.jpg)
+*Catulus, Brocchus e duas visitas que ninguém avisou.*
 - É da casa, forte, saudável e domesticado. Come feito um leão.
 - **Nome [PROPOSTA]:** Catulus, "filhotinho" em latim. Chegou pequeno, num cesto, e ninguém trocou o nome. Pesa uns 220 quilos.
 - **A casa dele** fica no fim do pátio de treino, mas ele dorme onde o piso é quente. Dorme quase o dia inteiro, e por isso muita visita passa pela casa sem saber dele.
@@ -54,6 +78,9 @@
 - Celeiro, poço, forja, oficinas e enfermaria.
 
 ## 5b. A pedra (decidido pelo jogador)
+
+![Depois do incendio](Imagens%20da%20villa/Depois%20do%20incendio.jpg)
+*Depois do incêndio de Luoyang: a casa de pedra, o mosaico a céu aberto e Sun Jian. É o futuro da história.*
 - **Em Luoyang se constrói com madeira.** Pedra é para muro, base e túmulo. Uma casa de pedra onde gente viva dorme é coisa que ninguém ali tinha visto. Os mais velhos dizem que Titus mora num mausoléu.
 - **Colunas gregas** de mármore branco, com folhas de acanto no alto. Piso de mármore, paredes de pedra e reboco, telha vermelha.
 - **De onde veio [PROPOSTA]:** a pedra branca é da região, cortada por pedreiros romanos. Os mármores de cor, verde, amarelo e púrpura, vieram de navio, em placas finas.
