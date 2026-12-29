@@ -34,6 +34,9 @@
 - Impaciente com reunião e com choro. Diz em uma frase o que os outros discutem a noite inteira.
 - Testa as pessoas fingindo que era brincadeira. Provoca, assusta, observa a reação e ri: "Era só um teste."
 - Fala de coisas terríveis com calma e educação.
+- **O "Anh?" (decidido pelo jogador).** Quando debate, interroga ou confronta alguém, ele termina as frases com um **"Anh?" quase gritado.** É assim que encurrala o outro: pergunta, grita o "Anh?" e espera a resposta. Em sequência, um "Anh?" pode vir atrás do outro.
+  - Só nesse modo. Em conversa mansa, com o filho, com Titus à mesa ou quando está mesmo com medo, ele não aparece.
+  - A grafia é sempre "Anh?". A narração não explica a mania.
 
 ## V. O homem, em doze traços do romance
 Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrador saber como ele reagiria.

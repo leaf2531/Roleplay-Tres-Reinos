@@ -29,6 +29,11 @@ Ler o documento base, as fichas dos personagens da cena, o registro do capítulo
 ## Regras fixas
 - Usar as skills `rtk-narrativa-e-universo` e `rtk-economia-e-registro`, se estiverem instaladas.
 - **Línguas nas falas:** tudo em português brasileiro. Latim, grego ou chinês de verdade só numa palavra solta, ou quando alguém fala para que outro presente não entenda; aí, com a tradução embaixo.
+- **Falas escritas pelo jogador** (decidido por ele). Ele manda assim: `Wang Yun: "primeira fala" "segunda fala" "terceira fala"`.
+  - **O espaço entre duas aspas é uma pausa, e quem a preenche é o narrador:** um gesto, uma ação, um silêncio, um olhar, a reação de quem ouve, algo que acontece na sala.
+  - A ordem e o conteúdo das falas são dele. Corrigir só ortografia, concordância e pontuação. Não cortar, não resumir e não acrescentar ideias à fala.
+  - No texto final, a fala vai com travessão, sem o nome antes.
+  - Variar o que preenche cada pausa. O gesto mostra quem fala e o que ele quer, e não repete o que a fala já disse.
 - Vale o protocolo geral de narração do jogador. André em primeira pessoa; terceira pessoa só nas cenas sem ele.
 - Cada capítulo sai em três entregas contínuas, sem rótulo de parte. O registro vem só no fim da terceira.
 - Cao Cao, Dong Zhuo, Li Ru e Lu Bu seguem o romance.
