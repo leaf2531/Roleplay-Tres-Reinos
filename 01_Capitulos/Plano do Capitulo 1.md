@@ -71,6 +71,12 @@
 13. **Ir ou ficar.** Guo Jia parte nesta noite e aconselha a família a fazer o mesmo. Helena quer ir. Titus fica: eles são a voz do imperador de Roma, e ninguém ousaria. Ishtar convence a mãe de que o pai tem razão, mas aconselha o pai a entrar na coalizão.
 
 **Detalhes decididos pelo jogador**
+- **A cena de Wang Yun** já está escrita pelo jogador, em falas. São **treze convidados,** e cada um bebe numa taça de ouro de Ishtar. Wang Yun bebe numa taça simples, da casa dele. A décima quarta fica com Cao Cao, e o guarda a derruba: **volta para Ishtar com a borda amassada.**
+  - **O título se justifica aqui:** os ministros o chamam de "Cao Aman" por desprezo.
+  - Cao Cao promete a morte de Dong Zhuo "em três dias, no máximo".
+  - Ele arrisca a vida da família inteira e sabe disso. Cao Ang não é a prioridade dele. **Cao Cao ainda não repara direito em André.**
+  - Wu Fu já tinha tentado matar Dong Zhuo em Chang'an, no verão, e a armadura por baixo da roupa o salvou.
+  - Cao Cao é oficial experiente, mas não é um guerreiro.
 - **Os dotes** (ver `Mapa da China - Tres Reinos.png`): Sun Jian, o porto de Ba Qiu, no lago Dong Ting. Ma Teng, os pastos de Wu Wei e a estrada das caravanas. Gongsun Zan, um castelo em You Bei Ping e 300 cavalos brancos. Yuan Shu, terras da família em Ru Nan. Dong Zhuo, **Xu Chang.**
 - **O cofre** é contado em terceira pessoa, com Ishtar. Dong Zhuo primeiro tenta seduzi-la com posses. Ela responde que está prometida a um nobre de Roma. Ele diz que é quase o imperador. Ela recusa, ele agarra, ela luta, e ele é mais forte.
 - **André mata um só,** de forma brutal. É isso que todos lembram, e não a técnica. Só Li Jue vê como ele luta de verdade, e não conta, por orgulho. Os outros mortos são entre os homens de Xiliang e os guardas de Sun Jian e Gongsun Zan.

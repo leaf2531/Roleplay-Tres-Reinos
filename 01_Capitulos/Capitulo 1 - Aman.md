@@ -50,9 +50,9 @@ O eunuco balançou a cabeça que não e puxou a fita do sapato.
 
 O rapaz assentiu e passou ao par seguinte. A corte foi saindo em grupos, cochichando tão baixo quanto podia, e em pouco tempo restavam no patamar três eunucos, algumas almofadas fora do lugar e um homem.
 
-Cao Cao, nome de cortesia Mengde, era coronel da cavalaria valente, posto que devia ao próprio Dong Zhuo. Baixo e largo, de olhos estreitos e barba cheia, tinha passado a manhã na última fila, com a cabeça tão curvada quanto as outras e os olhos bem abertos. Vira o rapaz se agachar doze vezes. Vira os lábios dele se mexerem doze vezes.
+Cao Cao, nome de cortesia Mengde, era coronel da cavalaria valente, posto que devia ao próprio Dong Zhuo. Baixo e largo, de olhos estreitos e barba cheia, tinha passado a manhã na última fila, com a cabeça tão curvada quanto as outras e os olhos bem abertos. Vira o rapaz se agachar treze vezes. Vira os lábios dele se mexerem doze vezes.
 
-(Doze. Nenhum com menos de cinquenta anos. Nenhum que tenha recebido o cargo depois do verão.)
+(Treze. Nenhum com menos de cinquenta anos. Nenhum que tenha recebido o cargo depois do verão.)
 
 Pôs um pé no sapato, depois o outro. Foi aquele mesmo rapaz quem veio ajudá-lo, e fez o serviço em silêncio, do calcanhar à fita. Levantou-se de cabeça baixa, deu dois passos para trás e um para o lado, para deixar o caminho livre.
 
@@ -78,7 +78,7 @@ Quando a mão afrouxou, o rapaz caiu de joelhos e colou a testa no assoalho. Os 
 
 Fechou os olhos por um instante e, quando os abriu, tinha entendido.
 
-(Não foi esquecimento. Alguém fez uma lista, e alguém avisou este menino para não errar. Doze velhos que não se suportam, na mesma sala, na mesma noite. Ninguém faz aniversário assim.)
+(Não foi esquecimento. Alguém fez uma lista, e alguém avisou este menino para não errar. Treze velhos que não se suportam, na mesma sala, na mesma noite. Ninguém faz aniversário assim.)
 
 Virou-se para o portão e saiu em passo curto e rápido, por entre eunucos e guardas imperiais que não tiveram tempo de cumprimentá-lo. Desceu a escadaria. Yuan Kui ia adiante, no pátio, caminhando devagar com três oficiais, as quatro cabeças quase encostadas.
 
@@ -168,7 +168,7 @@ O dedo de Yuan Kui tremia no ar, e a frase não passava dali. Cao Cao olhou o de
 
 A risada durou até o segundo portão, onde já não havia ninguém para ouvi-la.
 
-(Doze convidados. Com um a mais, a comida não vai faltar.)
+(Treze convidados. Com um a mais, a comida não vai faltar.)
 
 Dali se via a cidade para o sul, telhado cinza atrás de telhado cinza, com fios de fumaça subindo retos no ar parado. No meio do bairro dos nobres ficava a única mancha vermelha de Luoyang, as telhas da casa vizinha à dele, e uma nuvem branca de vapor se levantava dos banhos. Cao Cao apertou os olhos para aquele lado enquanto esperava que lhe trouxessem o cavalo.
 
@@ -1020,7 +1020,7 @@ O rosto de Diao Chan foi ficando cor-de-rosa.
 
 — Tem toda a razão — disse Ishtar. — E quem vai?
 
-— Doze senhores. Amigos antigos. Não me pergunte os nomes, você sabe que eu confundo os de barba branca.
+— Treze senhores. Amigos antigos. Não me pergunte os nomes, você sabe que eu confundo os de barba branca.
 
 Eram cinquenta taças romanas de ouro puro, de duas asas, adornadas com joias em volta da borda, arrumadas de dez em dez na prateleira do meio. Ishtar foi tirando uma a uma e passando para ela, que esfregava cada uma com a manga, soprava e punha na caixa, com palha entre uma e outra.
 
@@ -1032,7 +1032,7 @@ Eram cinquenta taças romanas de ouro puro, de duas asas, adornadas com joias em
 
 — É o que eu acho.
 
-(Doze velhos, uma porta fechada, comida fria e nenhuma música. Vão chorar pela dinastia até a última vela, prometer morrer todos juntos e voltar para casa de manhã com os olhos inchados. Se algum deles tivesse coragem, já não teria testa para encostar no chão.)
+(Treze velhos, uma porta fechada, comida fria e nenhuma música. Vão chorar pela dinastia até a última vela, prometer morrer todos juntos e voltar para casa de manhã com os olhos inchados. Se algum deles tivesse coragem, já não teria testa para encostar no chão.)
 
 — Ele ficou com tanta pena de recusar o convite do general — continuou Diao Chan. — Disse que ninguém pode faltar ao próprio aniversário.
 

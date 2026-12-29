@@ -5,10 +5,10 @@
 # PARTE 1. WANG YUN (Zishi)
 
 ![Wang Yun](Imagens/Wang%20Yun.png)
-*Wang Yun em 189, com 52 anos, e a adaga das sete estrelas.*
+*Wang Yun em 189, com 60 anos, e a adaga das sete estrelas.*
 
 ## I. Identidade
-- **Idade:** 52 anos em 189, nascido em 137. De Taiyuan, no norte, de família de altos funcionários. Entrou no serviço público aos 19.
+- **Idade:** 60 anos em 189 (decidido pelo jogador; nas fontes, seria uns oito anos mais novo). De Taiyuan, no norte, de família de altos funcionários. Entrou no serviço público aos 19.
 - **O que é:** ministro da corte. Sorri para Dong Zhuo todos os dias e procura quem o mate.
 - **Filha de criação:** Diao Chan.
 - **Com Ishtar:** conhece-a desde menina, por causa da amizade das duas. Está na rede dela.
