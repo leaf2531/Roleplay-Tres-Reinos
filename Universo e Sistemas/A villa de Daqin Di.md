@@ -68,7 +68,7 @@
 ![Leao da casa](Imagens%20da%20villa/Leao%20da%20casa.jpg)
 *Catulus, Brocchus e duas visitas que ninguém avisou.*
 - É da casa, forte, saudável e domesticado. Come feito um leão.
-- **Nome [PROPOSTA]:** Catulus, "filhotinho" em latim. Chegou pequeno, num cesto, e ninguém trocou o nome. Pesa uns 220 quilos.
+- **Nome:** Catulus, "filhotinho" em latim. Chegou pequeno de Loulan, há sete anos, num cesto, e ninguém trocou o nome. Foi Helena quem o criou, em grego. Pesa uns 220 quilos.
 - **A casa dele** fica no fim do pátio de treino, mas ele dorme onde o piso é quente. Dorme quase o dia inteiro, e por isso muita visita passa pela casa sem saber dele.
 - **Com a família é um gato. Com estranhos, observa.** Cao Ang é o único de fora que põe a mão nele **[PROPOSTA]**.
 - **Na noite da queda,** pode aparecer defendendo a família (ideia do jogador; a narrativa decide).

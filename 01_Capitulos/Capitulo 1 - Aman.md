@@ -1849,3 +1849,2033 @@ Chloe assentiu, ajoelhou-se de novo no colchão e corrigiu. Quando acabou, tirou
 — Qual, senhora?
 
 — O branco — disse Ishtar, e virou o rosto para a luz.
+
+Cheguei por último à mesa e encontrei a minha família já deitada.
+
+O salão de banquetes fica no fundo do pátio de colunas, e as portas dele se dobram até sumir dentro das paredes, de modo que nos dias bons se come com metade do corpo em casa e a outra metade ao lado da fonte. Aquele era um dia bom. O sol entrava até o meio do piso, um xadrez de mármore verde, amarelo e púrpura que tinha vindo de navio, em placas finas, do outro lado do mundo, e o calor do forno passava por baixo dele e virava névoa no lugar em que encontrava o frio lá de fora. Nas paredes havia um jardim pintado, onde era primavera o ano inteiro, e no meio do jardim, uma janela pintada. No último inverno, Yuan Shu tinha pedido licença para olhar o mar por ela.
+
+— Olhem quem ressuscitou — disse meu pai.
+
+— É a terceira vez hoje. Estou ficando bom nisso.
+
+O meu era o divã da esquerda. O do meio era dos dois, que dividiam o mesmo desde que se casaram e ainda brigavam pela almofada. No da direita estava Ishtar, já com a seda do palácio, apoiada no cotovelo e embrulhada do pescoço aos pés num lençol de linho, por causa dos respingos. Parecia uma estátua em dia de mudança.
+
+— Não ria — disse ela.
+
+— Eu não disse nada.
+
+— Está pensando alto.
+
+Tirei as botas, deitei-me e estendi a mão para o lado, e na minha mão apareceu uma taça. Atrás de cada um de nós ficava alguém de pé, com um jarro, e o jarro descia sempre que a taça passava da metade. É assim desde que me lembro. Até uns sete anos, acho que eu pensava que as taças se enchiam sozinhas.
+
+Não era festa nenhuma. Era o almoço. Quatro servos vinham da cozinha com travessas enquanto outros quatro levavam embora as que mal tínhamos tocado, e os oito se cruzavam na porta sem encostar um cotovelo no outro. Chegaram as azeitonas de Sextus, ovos com pinhões, um queijo de ovelha que chorava, pão branco, romãs abertas ao meio, cordeiro no espeto à moda da estepe, uma pasta de alguma coisa roxa. Chegou também um peixe no vapor, com gengibre e cebolinha, que o cozinheiro chinês mandava todos os dias, por orgulho, e que o cozinheiro grego punha todos os dias na ponta mais distante da mesa.
+
+— Prove isto — disse meu pai, empurrando a pasta roxa na minha direção.
+
+— O que é?
+
+— Prove.
+
+— Da última vez eram olhos.
+
+— E você gostou.
+
+— Eu tinha quatro anos, pai.
+
+Era uma lei da casa. Toda caravana que chegava a Luoyang passava primeiro pela nossa cozinha, e o que vinha nela ia para a mesa, com nome, lugar de origem e a obrigação de uma mordida. Uma só; depois disso, podia-se odiar à vontade. Eu ainda usava calça curta e já odiava coisas de que os outros meninos da rua nunca tinham ouvido falar.
+
+Provei. Era azeitona, com anchova e mais alguma coisa.
+
+— É boa — admiti.
+
+— É da Narbonense. Ah, a cara que vocês faziam! — Meu pai se ajeitou na almofada, e minha mãe a puxou de volta sem olhar. — Este aqui cuspiu garum no colo do ministro das Obras.
+
+— Eu tinha seis anos.
+
+— O homem era tão gentil — disse minha mãe.
+
+— Tinha me chamado de macaquinho.
+
+Ela parou com uma azeitona a caminho da boca.
+
+— Tinha? — Pensou um pouco. — Ele nunca mais foi convidado. Então está bem.
+
+E comeu a azeitona.
+
+— Eu comi tudo o que me deram — disse Ishtar.
+
+— Você comeu tudo sem mudar de cara. Era de dar medo. — Meu pai apontou o espeto para ela. — Uma vez eu lhe dei pimenta-longa pura, da Índia, só para ver. Você tinha uns oito anos. Mastigou, engoliu, me agradeceu muito e saiu andando. Reta, reta. Foi beber água no tanque dos cavalos.
+
+A faca de Ishtar parou em cima do peixe.
+
+— O senhor viu?
+
+— Vi.
+
+— Nunca me disse.
+
+— Você tinha feito tanta força — disse ele, e mordeu o cordeiro.
+
+Ela ficou olhando para ele por um momento, com a cabeça inclinada, como se olha uma peça de weiqi que a gente jurava estar em outra casa. Depois voltou ao peixe. Era o preferido dela, uma carpa do Luo com pimenta, gengibre e cúrcuma, amarela feito um altar, e ela a desmontava com a ponta da faca, espinha por espinha, sem rasgar a carne. Nunca vi ninguém comer com tanta limpeza uma coisa que mancha tanto.
+
+Quem trouxe a minha carne foi Prisca. Prisca é livre, tem vinte e sete anos, os braços brancos de farinha até o cotovelo e manda no forno do pão como Corvus manda na centúria. A carne vinha como eu gosto, tostada por fora e por dentro ainda pensando no pasto, com o pão embaixo para beber o caldo. Esperei que ela pusesse a travessa na mesa, passei-lhe o braço pela cintura e a sentei no divã, na minha frente.
+
+— Quem assou isto?
+
+— Eu.
+
+— Case-se comigo.
+
+— O senhor já me pediu na quarta-feira.
+
+— E o que você respondeu?
+
+— Que o senhor estava com a boca cheia.
+
+— Agora não está. — Dei uma mordida. — Agora está.
+
+Ela riu alto, com a cabeça para trás, e me limpou o queixo com a ponta do avental, com força, como se limpa uma criança. Aproveitei a proximidade para conferir, com a mão aberta, se ela continuava bem alimentada. Continuava. Quando se levantou, dei-lhe um tapa no traseiro que estalou no mármore, e o avental veio de volta e me pegou na orelha.
+
+— Tire a mão da farinha, senhor.
+
+— A farinha é que estava na minha mão.
+
+Meu pai estudava um ovo. Minha mãe pediu o sal, e o sal chegou.
+
+— Essa cerveja é a quantas? — perguntou ele, sem levantar os olhos.
+
+— A segunda.
+
+De dia, na mesa de casa, só bebo cerveja. Vinho é para a noite. Quem faz a nossa é um batavo da centúria, atrás do celeiro, e é preta, amarga, e enche um homem até os joelhos.
+
+— Devagar com ela. Você vai ficar duas horas em pé diante de um imperador.
+
+— Não deixam mijar no palácio?
+
+— Deixam. Depois cortam.
+
+— Titus — disse minha mãe.
+
+— A cabeça, mulher. Eu ia dizer a cabeça.
+
+— É a quarta, senhor — disse uma voz atrás de mim.
+
+Virei-me. Era o do jarro. Devia ter uns trinta e poucos anos, e o rosto eu conhecia, é claro; estava ali todos os dias. Ele mesmo pareceu assustado de ter falado.
+
+— Traidor — eu disse, e meu pai soltou uma gargalhada, e o homem baixou a cabeça, sorrindo, e encheu a minha taça até a borda. Procurei o nome dele. Já ia achar, quando a cozinha começou a cantar.
+
+O porco vinha na travessa grande, carregada por dois. Os meus pais só concordam em três ou quatro coisas nesta vida, e uma delas é o porco à moda troiana, que se assa inteiro, costurado, com outra refeição escondida na barriga. Este era menor do que os da festa, e tinha uma maçã na boca e um ar de quem tinha morrido satisfeito. Meu pai se levantou. Era sempre ele quem abria. Puseram-lhe a faca na mão, os servos se juntaram perto das colunas, e até os da cozinha apareceram na porta, enxugando as mãos.
+
+— Troianos! — disse ele, com a voz de comandar legião. — Os gregos foram embora! E vejam que beleza de animal nos deixaram na praia!
+
+— Não confio nesse porco — recitou minha mãe, que fazia o sacerdote, sem desviar os olhos das azeitonas.
+
+— Ouviram? O sacerdote não confia.
+
+— Eu sou grega, Titus. Fui eu que mandei o porco.
+
+— E o que fazemos com ele?
+
+— Abra! — gritamos todos, eu, Ishtar, a cozinha inteira. Naquela casa, até quem carregava água sabia a peça de cor.
+
+Ele enfiou a faca no alto do peito e desceu de uma vez. A barriga se abriu, e de dentro caíram, fumegando, voltas e mais voltas de linguiça, tordos assados, ovos de codorna, figos, um rio de coisas que transbordou da travessa e correu pela mesa. Um tordo rolou até a beirada e se jogou. Alguém bateu palmas.
+
+— Às armas! — gritou meu pai, espetando uma linguiça no ar. — Vocês não aprendem nunca!
+
+— Vocês é que nunca superaram isso — disse minha mãe, e estendeu o prato.
+
+Ele a serviu primeiro, do pedaço perto da costela, com dois figos. Depois ficou olhando para o estrago, com a faca na mão, e se pôs a rir sozinho.
+
+— Hoje os gregos somos nós — disse. — Vamos entrar num palácio com quinhentos homens dentro do presente.
+
+— Não diga isso lá.
+
+— É um presente de verdade!
+
+— Eu sei, meu amor. Não diga isso lá.
+
+Peguei um ovo de codorna que vinha passando.
+
+— Então era este o cheiro — comentei. — O de porco. Desde cedo.
+
+Ninguém respondeu. Minha mãe descobriu um fiapo na manga. Meu pai mastigava com enorme aplicação.
+
+— Só que na cozinha há mais dois — continuei. — Grandes.
+
+— Sextus tem fome — disse meu pai.
+
+— Dois porcos?
+
+— Os homens dele também.
+
+— São quatrocentos e oitenta — ajudou Ishtar, para o peixe.
+
+— Dá uma orelha para cada um.
+
+— É a intenção que vale — disse minha mãe.
+
+(E pensar que esta família negocia com imperadores.) Tive vontade de abraçar os três. Levantei a taça.
+
+— A Sextus — propus. — Que tenha uma despedida de que se lembre para sempre.
+
+Beberam. Meu pai me olhou por cima da borda com uma cara de cachorro que comeu a sandália, começou a dizer alguma coisa, "André, hoje à noite...", e acabou me dando a melhor fatia do lombo.
+
+Thais trouxe mais pão. Thais tem vinte e dois anos, veio de Antioquia e é nossa desde a primavera passada; conhece a minha cama melhor do que eu conheço as minhas dívidas, embora a porta dos fundos fique trancada à noite e Brocchus me cobre um jarro para abri-la. Puxei-a para o meu colo com travessa e tudo. Ela se sentou bem na ponta do joelho, muito direita.
+
+— Thais, você, que é uma mulher séria. O que é que entra seco, sai molhado e satisfaz os dois?
+
+Ela já estava rindo. Ela ri sempre um pouco antes do fim da piada. Acho que é porque me conhece bem.
+
+— Não sei, senhor.
+
+— O pão no molho. — Molhei um pedaço no caldo e lhe dei na boca. — Em que você estava pensando?
+
+— No pão, senhor.
+
+— Mentirosa.
+
+A minha mão tinha descido da cintura para onde as mãos vão quando ninguém as chama de volta, e ficou por ali, muito à vontade. Thais segurava a travessa com as duas mãos, na altura do peito, e nenhum pão saiu do lugar. Elogiei-lhe o equilíbrio. Dei nela o mesmo tapa que tinha dado em Prisca, porque sou um homem justo, e ela saltou, riu de novo e foi para a parede, e lá ficou, com a travessa e o sorriso.
+
+Duas outras vinham da cozinha com os doces. Quando viram onde eu estava, deram a volta na mesa pelo lado comprido, por trás dos meus pais, cochichando. Ameacei ir atrás delas de joelhos. A mais nova, que tinha vinte anos e era nova na casa, deu um gritinho e se escondeu atrás da outra, e a cozinha achou graça, e eu também.
+
+— André — disse Ishtar.
+
+Não tinha levantado a voz. Pousou a faca ao lado do prato, alinhada com a borda.
+
+— Ninguém precisa ver as suas nojeiras à mesa. Eu estou comendo.
+
+— Eu também.
+
+— E ainda por cima com escravas. — Disse a palavra como se tivesse achado um cabelo no peixe.
+
+Thais estava encostada na parede, a três passos dela. Continuou sorrindo.
+
+— A Prisca é livre — lembrei.
+
+— Meus parabéns à Prisca.
+
+— Obrigada, senhora — disse Prisca, da porta.
+
+Meu pai fez um barulho com o nariz e o escondeu na taça. O melhor que eu podia fazer, naquela altura, era calar a boca. Olhei para a minha irmã, embrulhada no lençol, com o queixo no ar e uma mancha de cúrcuma no canto do lábio, e a coisa me veio inteira, perfeita, e eu nunca soube devolver um presente.
+
+— Não fique assim, Ishtar. — Bati na minha perna direita. — Ainda tenho este joelho livre.
+
+Houve um instante de silêncio, o tempo de a frase chegar às colunas. Então uma dactylus atravessou a mesa girando, com noz, pinhão, mel e tudo, e me acertou entre os olhos.
+
+Era o doce dela, e ela o fazia vir da cozinha aos montes: tâmaras recheadas, passadas no sal e fritas no mel. Pesam como pedra de funda. Aquela ficou grudada um momento na minha testa, pensou, e escorregou pelo nariz. O meu pai caiu do divã. Não é maneira de dizer: rolou pela beirada, bateu com o ombro no chão e ficou lá embaixo, com a linguiça ainda no punho, chorando de rir. Prisca se segurava na dobradiça da porta. Os das travessas viraram de costas, e viam-se as costas sacudindo. Até os quatro dos jarros riam, com a boca fechada, olhando para a frente.
+
+— Que pontaria — eu disse, com mel nos cílios.
+
+— Mirei no outro joelho — disse Ishtar.
+
+Aí ela também riu. Tentou não rir, apertou os lábios, e a risada saiu pelos olhos, e o lençol começou a tremer. Atirou outra. Essa eu apanhei com a boca, e o meu pai, do chão, gritou que aquilo merecia uma coroa.
+
+— Olhe para eles — disse ele, subindo de volta para junto da minha mãe, vermelho, com um figo colado na manga. — Olhe só. Isto sou eu e a minha irmã. É igual. Flavia me perseguiu com uma colher de pau por toda a Britânia, até eu me alistar para fugir dela. Tudo o que eu fazia, ela dizia: "Titus, que nojo". — Enxugou os olhos com o pulso. — E tinha razão. Este aí sou eu, cuspido. Tenho pena das mulheres da cidade.
+
+— Você era pior — disse minha mãe.
+
+— Quem lhe contou?
+
+— Todo mundo. Vieram me contar um por um, antes do casamento.
+
+— E você casou.
+
+— Achei que alguém tinha de tomar conta. — Pôs a mão no rosto dele, tirou o figo da manga com a outra e o comeu. — Ainda bem que uma das crianças saiu responsável.
+
+— Saiu. Alguém tem de segurar o irmão quando nós dois formos dois velhos babões. — Ele passou o braço pelos ombros dela e ficou olhando para nós, primeiro para um, depois para o outro. Aos poucos o riso assentou, e sobrou só a cara de contente. — Um dia vocês vão ter cada um a sua mesa, cada um com os seus. E vão sentir falta de jogar comida um no outro. Escrevam o que estou dizendo.
+
+Ishtar continuava a sorrir. Eu lambia o mel dos dedos e só reparei na minha mãe porque foi a única que não respondeu nada. Ela tinha os olhos do outro lado da mesa, na mão direita de Ishtar, que havia voltado para a faca do peixe. Os nós dos dedos estavam brancos. Minha mãe olhou aquela mão por um bom tempo, e devia estar com medo de que a próxima coisa a atravessar a mesa fosse a faca.
+
+— Ishtar, meu bem — disse ela, com muita calma —, me passe o pão.
+
+A mão se abriu.
+
+— Pois a Flavia — recomeçou meu pai — tinha um noivo em Glevum, um sujeito das minas, com um pescoço desta grossura...
+
+Foi nessa altura que Catulus entrou.
+
+Catulus quer dizer "filhotinho". Chegou de Loulan há sete anos, num cesto, com uma fita no pescoço, presente de um governador da Síria que queria um favor, e cabia nas duas mãos do meu pai. Ninguém pensou em trocar o nome a tempo. Hoje pesa mais do que Ursus com a armadura, tem uma juba da cor do pão queimado e passa as manhãs desmaiado atrás do forno dos banhos, onde ninguém o encontra. O cheiro do porco o encontrou. Veio do pátio por entre as colunas, sem barulho, com os olhos ainda meio fechados, e atravessou o salão como um tio que desce para o jantar.
+
+— ... e o pescoço, eu lhes digo, não era o pior — dizia meu pai. — Porque ele cantava.
+
+A do jarro da minha mãe levantou o jarro para que Catulus passasse por baixo. Ele pôs o focinho na mesa, entre as romãs e o queijo, e examinou a situação.
+
+— Cantava mal? — perguntei.
+
+— Cantava bem! Era insuportável. Todas as noites, debaixo da janela...
+
+Catulus escolheu o traseiro. Abriu a boca, fechou-a em volta do pernil inteiro, com a anca e um bom pedaço do lombo, e puxou. A travessa veio junto. Minha mãe pôs dois dedos na borda, para segurá-la, e com a outra mão tirou da frente a taça de vidro.
+
+— Sua irmã gostava? — disse ela.
+
+— Adorava. Eu é que tinha o quarto do lado. Uma noite, peguei um balde...
+
+— O senhor sempre teve isso com baldes — disse Ishtar, e recolheu a ponta do lençol, que estava no caminho.
+
+O osso estalou, e o quarto traseiro do cavalo de Troia se separou do resto. Catulus o levou para fora com a cabeça erguida, tomando cuidado para não pisar no que arrastava, e se deitou com ele ao sol, do outro lado da fonte. Do lado da cozinha, a voz de Brocchus quis saber quem ia limpar aquilo, quem, pelo amor de Júpiter, porque ele não era.
+
+— ... e acertei a Flavia — concluiu meu pai. — Ela estava saindo pela janela.
+
+Rimos muito. Era uma história boa, e eu a conhecia desde pequeno; naquele dia tinha um pescoço novo.
+
+Um servo se aproximou da minha mãe e lhe disse que os carros estavam prontos. Meu pai tomou o último gole de pé, bateu palmas, e a mesa começou a desaparecer em volta de nós, travessa por travessa. O que sobrava ia para a cozinha, e da cozinha para os quartos do fundo. Era coisa sabida no bairro que os escravos de Daqin Di comiam melhor do que muito magistrado. Eu gostava de ouvir isso.
+
+— Armadura — disse meu pai, apontando para mim. — E lave a testa.
+
+Uma armadura de escamas não se veste sem ajuda. Fecha pelo lado e pelas costas, em lugares que a mão não alcança, e são onze correias. Servo aperta com medo. Quem me arma é Ishtar. Aprendeu com Corvus, na mesma época em que aprendeu a espada, e dizia que nunca mais ia deixar aquilo na mão de gente que pedia desculpa a cada furo.
+
+Ela veio sem o lençol, de mangas arregaçadas e presas com um cordão, para não estragar a seda. Trouxe uma bacia de água quente, uma toalha e a minha navalha, pôs tudo em cima do baú e encostou a porta, deixando a fresta de sempre.
+
+— Depois cuido desse pedaço — disse, olhando para o meu queixo. — Não vou ficar duas horas ao lado disso. Braços.
+
+Levantei os braços. Eu já estava com a túnica vermelha por cima da seda, as calças e as grevas, que qualquer um põe sozinho. A armadura desceu pela cabeça, fria, com aquele ruído de moeda derramada. Ishtar ajeitou o peso nos meus ombros, deu a volta e começou pelo lado esquerdo.
+
+A primeira correia ficou justa. Na segunda, soltei um pouco de ar. Na terceira, ela pôs o joelho no meu quadril para ter apoio.
+
+— Isto é um homem ou um fardo? — perguntei.
+
+— O fardo reclama menos.
+
+— Não consigo respirar.
+
+— São só duas horas.
+
+Passou para as costas. Eu a ouvia escolher os furos. Lá fora arrastavam o que tinha sobrado do porco, e a língua de Catulus raspava a pedra. Na quinta correia, vi umas luzes pequenas.
+
+— Você está com raiva.
+
+— Estou com pressa.
+
+— Está com ciúme.
+
+— De quem?
+
+— Da Thais.
+
+— Não sei quem é Thais.
+
+Ela sabia o nome de todas. Tinha me dito naquela manhã, com a boca a um dedo da minha.
+
+— Eu só estava mantendo as aparências — eu disse.
+
+A sexta correia parou no meio do caminho.
+
+— Foi a aparência que deu o tapa?
+
+— Foi você quem disse que eu podia rir com elas.
+
+— Eu disse rir. — Puxou, e as escamas subiram todas de uma vez. — Aquela sua mão estava rindo de quê?
+
+— Ishtar.
+
+— Vire-se. Falta o ombro.
+
+Virei-me. Ela pegou as ombreiras, que são chinesas, de lâminas escuras com cordão azul, e as prendeu, uma e depois a outra, sem olhar para o meu rosto uma única vez. Conheço poucas coisas mais barulhentas do que Ishtar não olhando para a gente. O cordão azul ia passando de um furo para o seguinte. Ela tinha uma marca vermelha na mão direita, atravessada na palma, do comprimento do cabo de uma faca.
+
+— O que foi isso?
+
+— Nada. — Fechou a mão. — Peixe.
+
+— Você cortou o peixe com a mão?
+
+— Fique quieto.
+
+— Só o joelho direito — eu disse, baixo. — O outro eu alugo. O direito está guardado.
+
+Ela enfim levantou os olhos, e estavam furiosos, e o canto da boca ainda tinha um pouco de amarelo, que ela não tinha visto.
+
+Há um pedaço de parede atrás da minha porta que não se enxerga da galeria. Tem mais ou menos a largura de duas pessoas, se não fizerem questão de espaço. Eu a segurei pela faixa e a levei até lá, três passos, de costas. Ela não foi empurrada; quem conhece Ishtar sabe que ninguém a empurra. As costas dela bateram no reboco, a minha mão bateu ao lado da cabeça dela, e eu a beijei.
+
+Primeiro foi só isso, a boca dela dura, sem responder, com gosto de sal e de mel. Depois ela me agarrou pela gola da armadura com as duas mãos e puxou, e já não era eu quem estava beijando. Mordeu. As escamas rasparam nas fênix douradas do peito dela, e senti através de todo aquele ferro que ela respirava depressa. Pus a mão nas costas dela, onde a seda acaba e o cabelo começa. Ela disse contra a minha boca uma palavra que não era elogio, em grego, e não parou. Tinha uma perna entre as minhas. O pó do rosto dela me entrava pelo nariz. Eu não ouvia a fonte, nem o pátio, nem nada.
+
+O que sempre nos salvou foi o assobio. Meu pai assobia para atravessar um corredor, para pensar, para descer uma escada. Em qualquer ponto daquela casa, eu sabia onde ele estava com uns trinta passos de vantagem, e Ishtar também, e nunca tínhamos precisado de outra sentinela.
+
+Naquele dia, ele não assobiou.
+
+A porta se abriu e parou de repente, porque atrás dela estava o meu ombro.
+
+Não sei quanto tempo se passou. Não pode ter sido muito. Ishtar já não estava onde estava; passou por baixo do meu braço como água, houve um tinido na bacia, e quando a cabeça do meu pai surgiu do outro lado da porta eu tinha uma toalha no queixo, e ela, a navalha na mão. A minha outra mão é que eu não sei dizer onde estava. Tenho quase certeza de que já tinha saído da cintura dela. Quase.
+
+— Esta porta está emperrada? — perguntou meu pai.
+
+— É o André — disse Ishtar.
+
+— Ah.
+
+Ele contornou a folha e olhou para nós dois. Estava de couraça, a velha, a de Dunhuang, com a capa vermelha nova, e parecia dez anos mais moço. Tinha o elmo debaixo do braço. Olhou a parede. Olhou a bacia, que ficava do outro lado do quarto, em cima do baú, ao lado da janela, onde batia o sol.
+
+— Boa luz aí atrás? — perguntou.
+
+— Péssima — disse Ishtar. — É por isso que faltou um pedaço.
+
+— É por isso — repeti.
+
+— Hum.
+
+Coçou a cicatriz do queixo. Meu coração fazia tanto barulho dentro daquele ferro que achei que as escamas fossem começar a tilintar.
+
+— Eu estava tentando não assobiar — disse ele. — Vocês repararam? Vim lá do quartel até aqui sem um pio. Corvus me estragou a música. Agora eu começo, chego na nota e fico com vergonha. — Balançou a cabeça. — Trinta anos. Alguém podia ter me avisado.
+
+— Era bonita — eu disse. Saiu meio rouco.
+
+— Era, não era?
+
+Deu um passo para dentro, examinou as correias do meu lado, enfiou dois dedos por baixo de uma e não conseguiu.
+
+— Quem apertou isto?
+
+— Ela.
+
+— Você está respirando?
+
+— Pouco.
+
+— Menos mal. Em pé, sustenta as costas. — E para ela, por cima do meu ombro: — Afrouxe um furo, filha, senão ele desmaia em cima do imperador. E parem de brigar, vocês dois. Dava para ouvir a parede lá da fonte.
+
+— Sim, senhor — disse Ishtar.
+
+Ele ficou olhando para o meu rosto. Aproximou o dele, franziu a testa e me passou o polegar pela bochecha, de baixo para cima. O dedo saiu branco. Ele o estudou contra a luz.
+
+— Pó — disse.
+
+Ninguém respondeu.
+
+— Esta casa está coberta de pó. É aquela palha dos baús. — Limpou o dedo na capa nova. — Já engoli tanto hoje que devo cagar um cesto. — Virou-se para sair, e na porta se lembrou de alguma coisa e voltou meio corpo, e o rosto dele se abriu todo, de pura alegria. — Mas, já que ela está com a navalha na mão! Sabem o que o rei disse ao barbeiro?
+
+Ishtar e eu olhamos um para o outro.
+
+— Não, pai — disse ela.
+
+— O barbeiro pergunta: "Como o senhor quer que eu corte?"
+
+Esperou. Era a minha deixa. Havia anos que era a minha deixa, e eu não consegui abrir a boca. Ele olhou para mim, depois para ela, com o elmo debaixo do braço e a risada já pronta.
+
+— "Calado" — disse meu pai.
+
+Riu, bateu duas vezes com a mão aberta no batente e foi embora. Os passos dele seguiram pela galeria. Lá pela altura da biblioteca, começou a assobiar baixinho, chegou na nota, parou e não continuou.
+
+Ficamos imóveis até não ouvir mais nada.
+
+— Ele viu? — perguntei.
+
+— Não.
+
+— Tem certeza?
+
+Ishtar olhava para o lugar da porta onde ele tinha estado.
+
+— Não — disse.
+
+— Falou da parede.
+
+— Achou que era briga. Foi o que ele disse.
+
+— E o pó?
+
+— Tem palha pela casa inteira.
+
+— Então ele não viu.
+
+— André. — Ela falava muito devagar. — Quando eu tinha oito anos, ele me viu beber água no tanque dos cavalos. Hoje eu fiquei sabendo.
+
+Não encontrei nada para dizer a isso. Ela foi até a bacia, molhou a toalha, torceu, e fez um sinal com a cabeça para que eu fosse para a luz. Fui. Segurou o meu queixo e o virou para o lado. A mão estava firme. Passou o óleo, encostou a lâmina e tirou o pedaço em três movimentos curtos, com a boca apertada e os olhos só naquele palmo de pele. No último, a mão dela tremeu.
+
+Senti a picada antes de entender.
+
+— Desculpe — disse Ishtar.
+
+Deve ter sido a segunda vez na vida que a ouvi dizer isso. Apertou o polegar em cima do corte e ficou apertando, e eu fiquei quieto, e nenhum dos dois estava olhando para o corte. Do lado de fora já se ouvia o bastão de Corvus no chão.
+
+— Está sangrando?
+
+— Quase nada. Vão achar que foi você.
+
+— Eu nunca me corto.
+
+— Hoje se cortou.
+
+Afrouxou a correia, um furo só. Depois passou o cinto da águia por baixo da capa, prendeu nele o meu gládio e conferiu a fivela com um puxão.
+
+— Corvus passou na pedra hoje cedo — eu disse. — Corta um fio de cabelo.
+
+— Então deixe na bainha.
+
+Foi ao espelho e consertou o próprio rosto com quatro toques de pó, muito rápidos, sem errar nenhum. Esfregou o canto da boca até o amarelo sair. Quando se voltou, baixou as mangas, uma de cada vez, e era outra vez a filha do embaixador, e não havia no quarto o menor sinal de que alguém tivesse encostado em alguém. Menos na parede. No reboco vermelho, na altura dos ombros dela, tinha ficado uma mancha clara, e no meio da mancha brilhava um fio de ouro solto.
+
+Ela o tirou com a unha, enrolou e guardou na faixa.
+
+— Um passo atrás de mim — disse, já na porta. — E sorria. Você está com cara de quem viu um lobo.
+
+A coluna já estava em forma. Os quatrocentos e oitenta de Sextus enchiam a rua dos nobres de um muro a outro, em filas de seis, com o sol nos capacetes, e a fila sumia na esquina e continuava depois dela. No primeiro pátio, em volta do açude, esperava a centúria da casa, que ia na frente. Entre uma coisa e outra, no portão, estavam os dois carros dos presentes, com as mulas escovadas, e a liteira de Ishtar, com as cortinas roxas. Por toda a rua havia gente espiando por cima dos muros. Os Yuan tinham mandado abrir só uma janela, mas eram quatro cabeças nela.
+
+— Você se cortou — disse Corvus.
+
+— Eu nunca me corto.
+
+Corvus olhou para a gota que me descia pelo pescoço e não disse mais nada. Meu pai estava falando com Sextus junto do primeiro carro, os dois inclinados sobre a lista. Eu tinha posto o elmo em cima de um baú, para enxugar o queixo na capa, e é por isso que não vi o que aconteceu. Ouvi. Foi um suspiro comprido, de bicho grande que tomou uma decisão, e depois uma das mulas gritando.
+
+Virei-me, e no baú não havia mais elmo.
+
+Catulus já ia na metade da ponte. Levava o elmo pela crista, com a ponta dos dentes e a boca toda arreganhada, para não babar demais, e as abas batiam no peito dele a cada passo. Era um bom elmo, de oficial, com um leque de crina carmesim que tinha custado mais do que a mula. Ele parou, olhou para trás para ver se eu tinha visto e esperou até ter certeza.
+
+— Não — eu disse.
+
+Ele correu.
+
+Os oitenta homens da centúria não mexeram um dedo. Conheciam aquele leão desde o cesto. Os quatrocentos e oitenta de Sextus tinham passado três meses entre deserto e estrada, estavam em forma diante de um portão que dava para uma casa de família e viram sair dele um macho adulto, solto, com um capacete na boca. Os escudos subiram todos ao mesmo tempo, com um estrondo que fez cair uma telha na casa dos Cao. Uma fila inteira de lanças baixou. Catulus achou aquilo interessantíssimo, deu uma volta completa diante deles, para que todos pudessem ver o elmo, e tornou a entrar.
+
+— Largue! — berrei. — Catulus! Pone!
+
+Ele se abaixou nos cotovelos, com o traseiro para cima e a cauda batendo no portão. Avancei. Ele saltou para a esquerda, por cima de um balde. A armadura pesava o que pesa, Ishtar só tinha afrouxado um furo, e a capa se enrolava nas minhas pernas. Demos a volta no açude. Ursus, em forma, com os olhos na nuca do homem da frente, esticou a perna no momento exato, e eu a pulei. Ouvi a centúria inteira prender o fôlego.
+
+— Aposto no leão — disse meu pai, em algum lugar.
+
+— Esse elmo consta da lista? — perguntou Sextus.
+
+Encurralei-o entre o salgueiro e a parede do quartel. Catulus me olhou, olhou para a esquerda, para a direita, fez a conta e se jogou no chão de lado, com um baque que senti na sola dos pés. Rolou de costas, com as quatro patas no ar. O elmo continuava na boca, de cabeça para baixo, e por cima dele os olhos amarelos me diziam que tinha sido ideia minha.
+
+— Seu ladrão — eu disse em grego, que é a língua dele. Foi a minha mãe quem o criou. — Seu filho de uma cabra. Dê aqui.
+
+Pus o joelho no peito dele, enfiei a mão na boca, por baixo do bigode, e soltei a crina de entre os dentes, um tufo de cada vez. Ele deixou. Quando tirei tudo, fechou a boca bem devagar no meu pulso, sem apertar, só para eu saber que podia, e me soltou. Estava quente, cheirava a porco e a cinza de forno. Cocei-lhe a barriga, onde o pelo é curto e claro, e a pata de trás começou a bater no ar sozinha.
+
+— Vou ver um imperador — contei a ele. — É mais novo do que você. Volto logo.
+
+Ele espirrou na minha cara.
+
+Quando me levantei, a rua inteira estava em silêncio. Até os Yuan tinham parado de fingir que não olhavam. A crista do elmo, que devia ficar em pé como um leque, pendia para um lado em mechas molhadas. Pus na cabeça assim mesmo, amarrei as abas debaixo do queixo e fui ocupar o meu lugar à esquerda do meu pai, com toda a dignidade que me restava.
+
+Ele me olhou de cima a baixo. Uma gota de baba me caiu no ombro.
+
+— É a moda, em Roma? — perguntou.
+
+— Este ano.
+
+— Fica bem em você.
+
+Atrás de nós, Ishtar tinha aberto dois dedos de cortina. Não disse nada. Só levou a mão ao próprio queixo e o tocou, para me avisar que o corte ainda sangrava.
+
+Corvus olhou a linha de ponta a ponta. Fez-se um silêncio diferente. Eu nunca tinha estado do lado de cá dele. O bastão subiu, a corneta soou na rua, comprida, e quinhentos e sessenta homens puseram o pé esquerdo no chão na mesma hora. Não esperei nota nenhuma. Fui com a bota de Ursus.
+
+Só olhei para trás uma vez, e só com os olhos, porque o pescoço não podia. Catulus tinha seguido a coluna até a soleira, e ali parou, que é onde ele sempre para. Sentou-se no meio do portão, com a cauda enrolada em volta das patas da frente, como um gato na hora do jantar. Ficou vendo a gente ir embora.
+
+Helena esperou que a cauda da coluna dobrasse a esquina. O barulho das botas demorou mais. Continuou vindo por cima dos muros, cada vez mais baixo, e quando já não se distinguia do resto da cidade ela ainda estava de pé no portão, com a mão na juba do leão.
+
+A outra liteira aguardava encostada ao muro, com os oito carregadores ao lado das varas.
+
+— Eu os alcanço na avenida — disse ela a Brocchus. — Eles andam devagar quando há gente olhando.
+
+— Senhora, deixe que eu guardo o bicho.
+
+— Eu guardo.
+
+Brocchus abriu a boca, tornou a fechá-la por cima dos dentes e foi gritar com alguém.
+
+— Venha — disse Helena em grego, e puxou Catulus pela orelha, sem força. — Venha, meu amor. Eles voltam.
+
+Ele não quis logo. Olhava a esquina. Ela esperou ao lado, como se espera uma pessoa, e quando ele enfim se levantou e se sacudiu, os dois entraram juntos, no passo dele. A mão dela ficou onde estava, afundada até o pulso no pelo.
+
+— Hoje vai ser um dia aborrecido para você — foi dizendo, enquanto atravessavam a ponte. — Vem muita gente. Gente que nunca viu um leão, e outros que viram e vão querer contar como foi. Você não ia gostar. Usam perfume demais, e puxam a barba quando estão nervosos.
+
+Catulus parou para olhar as carpas.
+
+— Não. Isso é feio. — Seguiram. — Por isso, hoje você tem de ficar em casa, com a porta fechada. Eu sei. Eu também acho uma injustiça. Mas mandei separar umas coxas de cordeiro, com osso, só para você. São quatro. Pedi que não contassem ao Titus.
+
+Na sala do mosaico, a casa já se tinha posto a trabalhar. Os baús tinham ido para a corte, o mar estava limpo, e os servos andavam em volta dele de meias, cada um com uma mesa na cabeça, procurando o seu número no chão. Paravam quando ela passava, baixavam os olhos, e ela agradecia a cada um com um movimento da cabeça. Alguém tinha subido numa escada para pregar a seda azul. A prega do meio estava um dedo mais curta que as outras.
+
+(Conserto na volta.)
+
+Consertou naquele momento. Catulus se sentou para esperar. Depois passaram para o pátio de colunas, onde duas mulheres esfregavam da pedra a gordura do porco, e deram a volta pela galeria, para não atrapalhar. Atrás da terceira coluna, do lado do quarto do filho, a mão livre de Helena foi até a parede por conta própria. Os riscos começavam na altura do joelho dela. Cada um tinha um traço e uma letra, feitos com a ponta de uma faca, e iam subindo, dois a dois, primeiro o iota mais alto que o alfa, ano após ano. Lá em cima se invertiam. Ela passou os dedos por eles sem parar de andar.
+
+O pátio de treino estava vazio. Quando os homens saíam, sempre ficava um cheiro de couro e de suor frio, e a areia guardava as botas de todos eles. No fundo, encostada ao muro da casa dos Cao, ficava a casa do leão, de pedra, com uma porta de grades e um piso que o forno esquentava tanto quanto o do salão. Titus o fizera assim. Dizia que o animal era africano e não tinha culpa. No chão havia palha limpa, um tronco todo lanhado, a capa velha de alguém, um soldado de madeira sem cabeça.
+
+Catulus entrou, deu três voltas em cima da capa e se deitou. Helena devia ter fechado a grade. Era só puxar o ferrolho, e havia oito homens de pé na rua e um imperador à espera. Olhou para o vestido, marfim, de lã fina, que levara a manhã inteira para cair direito. Entrou e se sentou na palha, com as costas na pedra morna.
+
+O leão pôs a cabeça no colo dela. Pesava como uma criança adormecida.
+
+— Só um pouquinho — disse ela.
+
+Ficou coçando atrás da orelha dele, no lugar em que a juba nasce mais macia. Lá longe, uma corneta tocou de novo. Deviam estar chegando ao poço.
+
+— Você viu a crista dele? — Riu baixinho. — Ele vai entrar naquele palácio cheirando a leão. Vai dizer alguma bobagem, e todo mundo vai gostar dele. É o que mais me assusta, sabia? Todo mundo gosta dele. Ele acha que é a mesma coisa que estar seguro.
+
+Um olho amarelo se abriu e tornou a fechar.
+
+— E ela, não. Dela, ninguém gosta. Obedecem. — A mão desceu pelo pescoço, por baixo da juba, e subiu. — Hoje eu disse a ela que nunca precisei me preocupar com ela. Disse assim mesmo, com essas palavras, enquanto me penteavam. Eu queria fazer um elogio. Aí vi a cara dela no espelho. Levantou o queixo, tão bonita, e agradeceu, e eu vi. — Esperou um pouco. — E continuei falando do homem do forno.
+
+Catulus suspirou, e o bafo quente atravessou a lã do vestido.
+
+— Eu devia ter parado. Devia ter me levantado e abraçado a minha filha. Mas ela não deixa, você sabe como ela é. A gente abre os braços, e ela entrega um relatório. — Deu um puxãozinho na orelha dele. — Fui eu que ensinei. Tudo o que está errado naqueles dois fui eu que ensinei, Catulus, e o que está certo também, e já não sei separar.
+
+No tronco lanhado, uma lasca pendia por um fio. Ela a arrancou e ficou virando entre os dedos.
+
+— Quando eram pequenos e voltavam da rua chorando, porque alguém tinha dito alguma coisa do cabelo dele ou do nariz dela, eu punha os dois sentados na minha frente e dizia: não chorem por causa dessa gente. Vocês não são como essa gente. Eu dizia todas as vezes. O Titus dava uma espada de pau para um e um doce para o outro, e eu dizia aquilo. — A lasca se partiu. — Às vezes penso... Não. Olhe em volta. Quem é que havia de servir para eles? O filho de quem?
+
+Perguntou aquilo com sinceridade. O leão não sabia.
+
+— Hoje, na mesa, ela segurou aquela faca, e eu pensei: ele vai ver. Desta vez, ele olha para o lado e vê. E ele olhou, sabe? Olhou para os dois. Com aquela cara. — Demorou para continuar. — E me contou da irmã dele. Vinte e quatro anos, meu amor, e eu nunca tive um segredo com aquele homem. Só o preço deste manto. E agora me deito ao lado dele, ele me conta o dia, põe o pé gelado na minha perna, e eu penso: se eu disser agora, no escuro, sem ver o rosto dele... E ele dorme. Dorme tão depressa. Parece você.
+
+Passou a mão pelos olhos com as costas dos dedos, de leve, para não estragar nada.
+
+— Tem mais uma coisa que eu não contei a ninguém. Quase contei a ela, hoje. Cheguei a abrir a boca. — Olhou para a grade, para o pátio vazio depois da grade. — Essa eu não conto nem a você.
+
+Alguém riu do outro lado do muro, na casa dos Cao, e uma porta bateu.
+
+— Ele fala de Roma como quem fala de uma mulher que só conhece por carta — disse ela, depois. — Já reparou? E ela lê os meus poetas escondida e acha que eu não sei. Eles nunca viram o mar. Nenhum dos dois. Eu nadava antes de andar. Contei para eles como é, mil vezes, e eles ouvem com tanta educação, e eu vejo que acham que é o açude, só que maior. — Baixou a cabeça até encostar a testa entre as orelhas do leão. — Você também não viu. Vieram os três para o lugar errado.
+
+Catulus virou o focinho. Alguma coisa o interessava. Cheirou a palma da mão dela, os dedos, o anel, e foi subindo para o pulso, empurrou a manga com o nariz e parou na fita preta. Aspirou devagar, com a boca entreaberta, do jeito que fazem quando querem o cheiro inteiro.
+
+Helena ficou muito quieta.
+
+— É dela — disse. — Você se lembra?
+
+Ele cheirou de novo.
+
+— Ela lhe trazia figos. Tinha tanto medo de você. Fechava os olhos e esticava a mão com o figo na ponta dos dedos, a imperatriz da China inteira, e gritava antes de você encostar. — A voz falhou, e ela esperou que voltasse. — Era para prender o cabelo. Ela esqueceu na minha sala, e eu guardei para devolver.
+
+O leão tinha posto a pata em cima do joelho dela e continuava com o nariz colado na fita.
+
+— Eu já não sinto — disse Helena. — Faz uns dias que não. Fico com ela no rosto, à noite, e não tem mais nada. Pensei que tinha acabado. — Inclinou-se para ele. — Ainda tem? Você ainda sente?
+
+Ele lhe lambeu o pulso, uma vez, com aquela língua que tirava carne de osso, e o fez com tanto cuidado que mal arranhou.
+
+Ela ficou mais um pouco. Quando se levantou, foi devagar, apoiando-se na parede, e sacudiu a palha da saia, primeiro a da frente, depois a de trás. Endireitou o arco de ouro na cabeça sem precisar de espelho. Puxou a manga até a mão.
+
+— Seja bonzinho — disse, na outra voz, a que usava com as visitas. — Não ruja. Assusta os cavalos.
+
+Correu o ferrolho. Catulus veio até a grade e enfiou por entre dois ferros a pata da frente, com as garras recolhidas, e a deixou ali, aberta, do lado de fora. Helena a segurou com as duas mãos.
+
+— À noite eu venho lhe contar tudo — prometeu. — Quem veio, o que vestiam. Quem comeu demais.
+
+Encontrou no pátio um rapaz da cozinha, com as quatro coxas de cordeiro numa bacia, parado a uma distância respeitosa da grade. Mostrou-lhe por onde passá-las. Depois refez o caminho todo, a galeria, a sala, a ponte, e em cada lugar houve alguém a quem agradecer. Os oito carregadores já estavam em posição. Subiu, ajeitou-se nas almofadas, e a liteira se ergueu com aquele balanço curto a que nunca tinha se acostumado.
+
+Só quando dobraram a esquina viu o pelo. Estava por toda parte, no manto, na manga, comprido, dourado, enroscado na lã. Começou a tirar os fios, um por um, e a juntá-los na palma. Eram muitos. Quando já se ouviam os tambores na avenida, abriu a dobra do manto para se livrar deles e encontrou lá dentro uma folha de oliveira, amarela, daquela manhã. Pôs tudo junto e fechou a mão.
+
+Na esquina do poço, a prancha gemeu e aguentou, e dali em diante começava a cidade.
+
+Eu conhecia aquela avenida com mercado, com enterro, com neve e, nos últimos dois meses, com o pessoal de Liang acocorado nas esquinas. Nunca a tinha visto do meio, da faixa que é do imperador e onde uma embaixada só pisa duas vezes por ano. Do meio, ela é reta e parece não acabar. O som das botas ia na frente, batia nas fachadas e voltava, de maneira que as pessoas saíam à porta antes de nos ver, e quando chegávamos já estavam lá, em duas fileiras compridas, com a boca um pouco aberta. Eram mil cento e vinte pés, e eu ia na ponta do nariz daquele bicho.
+
+— Sorria — disse meu pai, sem mexer os lábios. — Você está com cara de cerco.
+
+— Estou concentrado.
+
+— Eu sei. Respire uma vez por quarteirão, pelo menos.
+
+Respirei. O sol batia de lado e corria pelos capacetes da coluna inteira, numa linha só, que andava conosco. A águia ia à frente, na mão de um homem de Lugdunum que tinha chorado quando soube que era a vez dele. Ninguém gritava. Quando meu pai conta dos desfiles de Roma, há sempre barulho, trombeta, bêbado, mulher se debruçando em janela. Ali só se ouviam as botas, as mulas e, de vez em quando, um cachorro que começava a latir e mudava de ideia.
+
+— Em Roma jogam flores — comentei.
+
+— Jogam. Também jogam repolho, quando perderam dinheiro na véspera.
+
+— E aqui?
+
+— Aqui eles olham.
+
+E como olhavam. Um velho de bengala tinha tirado o chapéu e não sabia o que fazer com ele. Dois letrados, debaixo de um toldo, fingiam continuar uma conversa. Vi um carpinteiro com a plaina parada no meio da tábua, vi três moças numa escada, uma apertando o braço da outra, e a do meio olhou para mim e escondeu o rosto na manga. Os meninos nos acompanhavam pela beirada, de peito estufado, com varas no ombro. O menor marchava melhor do que eu tinha marchado de manhã. Uma mulher saiu correndo de uma casa, pegou-o pela gola e o levou para dentro. Devia estar na hora de ele comer.
+
+A rua dos tecelões estava bonita. As lojas tinham pendurado as peças do lado de fora, azul, ocre, um vermelho quase tão bom quanto o nosso. Conforme nos aproximávamos, iam recolhendo os panos e descendo as tábuas das portas, uma atrás da outra, à nossa frente, clac, clac, clac, dos dois lados, e o ritmo era tão certo que por um trecho marchamos ao som dele. Achei muito simpático que fechassem o comércio para assistir.
+
+Na varanda de uma casa de vinho havia uma moça que não olhava para mim. Isso me chamou a atenção. Era alta, de verde escuro, com dois grampos de prata em forma de remo no cabelo, e apoiava as mãos na grade como se a varanda balançasse. Não olhava para a águia nem para o meu pai. Mexia os lábios. Levei uns vinte passos para entender que contava as filas. Dei-lhe o sorriso, o do canto da boca, e os olhos dela passaram por ele, somaram-no aos outros e seguiram para o homem de trás.
+
+— Fechou a boca? — perguntou meu pai.
+
+— Fechei.
+
+— Ótimo. O cruzamento é ali.
+
+Eu esperava os cavaletes. Tinha passado meia avenida imaginando Corvus diante deles, dizendo bom dia. Não havia cavalete nenhum. A avenida estava aberta de um lado a outro, varrida, com as marcas de arrasto na terra, e os soldados de Li Jue tinham se encostado no muro, em pé, em linha, ou no que eles chamam de linha. Tinham limpado a boca. O grandalhão da manhã estava entre eles. Reconheceu o meu queixo, depois a minha capa, e juntou os calcanhares com uma pressa que lhe entortou o elmo.
+
+(Quando virem o seu pai chegando, tiram.) Wenyuan nunca erra nessas coisas.
+
+Junto do muro, onde ficava a banca, só restava a sombra preta do fogo na parede. Pensei que era uma pena. Ela teria vendido tudo.
+
+A liteira da minha mãe nos alcançou no último trecho e se pôs ao lado da de Ishtar. E então a avenida se alargou, e no fim dela, por cima de todos os telhados, estava o palácio.
+
+O portão do sul tem três passagens, e a do meio só se abre para o imperador e para nós. É de carvalho vermelho, com tachas de bronze do tamanho de um punho. Estava aberta. Dos dois lados, a guarda imperial tinha formado em fila dupla, com as alabardas em pé, e entre as duas filas cabiam seis homens com escudo. Alguém tinha medido.
+
+Ninguém nos deteve nem pediu as armas. Isso eu quero contar direito, porque depois ouvi muita gente contar errado. Um general dos Han, para falar com o imperador, larga a espada na primeira porta, tira os sapatos na segunda e vai de cabeça baixa até a terceira. Nós passamos pelas três de elmo, com lança, gládio, escudo e bota de prego. Quatrocentos e oitenta soldados de Roma, mais os oitenta da casa, entraram na morada do Filho do Céu armados até os dentes, e o capitão da guarda nos cumprimentou com um movimento de cabeça, como se cumprimenta um vizinho. Era assim havia vinte e três anos. Estava no tratado, mas não é por causa de um papel que se deixa uma coisa dessas acontecer. Deixavam porque nunca tínhamos levantado a mão, e porque sabiam o que aconteceria no oeste se um dia alguém levantasse a mão para nós. As duas coisas, sempre as duas juntas. Meu pai chamava aquilo de paz. É a única que funciona.
+
+O pátio da frente era tão grande que a coluna inteira pareceu encolher. Na ala leste, o fogo tinha comido o telhado, e as vigas apontavam para cima, pretas. Os homens se abriram em seis blocos sem que ninguém falasse, só com o bastão de Corvus batendo no lajeado, e pararam. Quinhentos e tantos escudos tocaram o chão. Veio depois um silêncio que se podia ter cortado em fatias. No alto da escadaria, os guardas de Dong Zhuo, homens da fronteira, de ferro da cabeça aos pés, olhavam para baixo. Olhavam para a primeira fila, para a altura dos ombros da primeira fila, e vi um deles subir disfarçadamente um degrau.
+
+— Vinte comigo — disse meu pai. — Os mais bonitos.
+
+— Então são só dezenove — disse Corvus — e Ursus.
+
+Subimos. Minha mãe tinha descido da liteira e vinha ao lado do meu pai, de marfim e azul, com a mão pousada no braço dele. Depois, nós dois. Ishtar ia à minha direita, um passo adiante, como tinha dito, com as mãos dentro das mangas e a cauda da seda subindo os degraus atrás dela, e o rosto que ela usa em público, que não é de ninguém. Atrás vinham Gan Xu, com a lista, Sextus, com o cordão, e os vinte, carregando os baús.
+
+— Está cheio de pelo — sussurrou meu pai para a minha mãe.
+
+— Eu sei — disse ela, e sorriu para o primeiro eunuco.
+
+No patamar da entrada, os sapatos da corte esperavam em pares, com a ponta virada para a porta, dezenas e dezenas deles, feltro preto, seda, palha. Passamos pelo corredor do meio. E aí a porta era a última, e eu entrei.
+
+Tinham me contado do salão dos sinos dourados desde que eu era pequeno. Sempre achei que exageravam. É comprido, alto e escuro, e a gente entra por baixo, como quem entra num navio. Colunas vermelhas, tão grossas que três homens não as abraçavam, subiam até um lugar onde a luz desistia, e lá em cima, presos nas vigas, estavam os sinos, dezenas, pequenos, com um brilho fraco. Dez degraus; um patamar, com os oficiais de joelhos nas esteiras, dos dois lados do tapete; mais dezesseis degraus; e no fim de tudo aquilo, pequeno como a ponta de um dedo, um menino.
+
+As nossas botas faziam um barulho terrível. Todos os outros estavam de meias.
+
+(Olhe para o menino.) Olhei. Tinha a coroa das contas, uma roupa preta que devia pesar mais do que ele, e os pés não chegavam ao chão. Ao lado do trono estava o homem para quem eu não devia olhar. Não olhei, com muita força. Mesmo assim vi uma pele de lobo, uma barba, as duas mãos enfiadas no cinto, e um par de botas. Além das nossas, eram as únicas da sala.
+
+Meu pai parou no patamar dos oficiais, ao pé dos dezesseis degraus. O eunuco mestre de cerimônias anunciou a embaixada de Daqin, com todos os títulos do meu pai, inclusive três que ele não tem. E veio a hora em que qualquer outro homem da terra se poria de joelhos.
+
+Meu pai inclinou a cabeça. Depois os ombros, com a mão direita sobre o peito, até um ponto exato, e ali ficou o tempo de duas respirações. Só isso. Era a mesma reverência que tinha feito ao imperador Huan, no ano em que Ishtar nasceu, e que fez a Liu Hong durante vinte e um anos. A corte inteira estava com a testa a um palmo do chão e não se ouviu um cochicho. Já nem viam. Minha mãe se curvou como ele, e nós como ela.
+
+Lá fora, a voz de Sextus gritou uma palavra, uma só. Quinhentas lanças bateram em quinhentos escudos ao mesmo tempo.
+
+O estrondo subiu a escadaria e entrou pela porta, e as vigas o receberam. Os sinos tremeram todos. Foi um som muito fino, muito bonito, que ficou descendo sobre nós como poeira. Na segunda fila, um oficial de barba rala segurou o chapéu com as duas mãos. O menino levantou a cabeça para ouvir, e as contas da coroa se abriram, e vi que ele sorria.
+
+Um eunuco se inclinou e lhe falou ao ouvido. O sorriso foi embora.
+
+— Nós recebemos com agrado a amizade de Daqin — disse o imperador, com voz clara, uma palavra de cada vez. — O embaixador fez boa viagem?
+
+O embaixador morava a meia hora dali.
+
+— Muito boa, Majestade — disse meu pai. — A estrada estava seca.
+
+E piscou para ele. Não sei se mais alguém viu. O imperador viu.
+
+Começou a cerimônia. Eu não sabia que era tão comprida. Gan Xu se adiantou, com a capa romana no ombro e a lista nas duas mãos, e leu a carta do meu imperador ao deles, a versão que ninguém tinha escrito além dele mesmo. Era linda. Cômodo desejava que o jovem soberano crescesse como o bambu depois da chuva. Cômodo lamentava, com palavras que fizeram dois velhos enxugar os olhos, a perda do pai dele. Cômodo mandava seis cavalos. O papiro verdadeiro ia fechado, numa bandeja de laca, e um eunuco subia com ele quando a mão do homem da pele de lobo se esticou, sem pedir licença, e o tirou de lá.
+
+Abriu-o. Virou de cabeça para baixo, virou de novo.
+
+— Isto é letra? — disse Dong Zhuo, e foi a primeira vez que ouvi a voz dele. Vinha do fundo de um barril. — Parece uma fila de formigas.
+
+Riu. Passou-se um instante, o tempo de cada homem conferir com o vizinho, e a corte riu.
+
+Eu estava ao lado do meu pai. Ele também sorriu, e o sorriso ficou certo, mas o polegar tinha começado a esfregar a borda do elmo, para lá e para cá, no mesmo lugar.
+
+— São vinte e três formigas, chanceler — disse Gan Xu, com uma reverência. — Está incompleto. Uma morreu na estrada.
+
+Dong Zhuo achou aquilo ótimo. A corte achou um pouco depois.
+
+Os baús foram subindo, dois homens para cada um, até o pé do último lance. Âmbar com insetos dentro. Púrpura, dobrada em linho, e o oficial que a desdobrou ficou com a cor na ponta dos dedos. Coral, vidro azul, vidro da cor do vinho, uma taça tão fina que se via a mão do outro lado. A cada peça, Gan Xu dizia o nome dela em voz alta e, no fim, a palavra dele, a que pode ser lida de duas maneiras. Eu escutei o jeito como a corte a repetia, baixinho. Naquele dia ninguém a leu do outro jeito. É difícil chamar de tributo uma coisa entregue por homens de armadura que nem sequer se ajoelharam.
+
+Quando tiraram a palha do busto, houve um murmúrio. Era Cômodo, de mármore, quase do tamanho de um homem, com a barba cacheada, uma clava no ombro e a cabeça enfiada na boca de um leão. A pele do bicho lhe descia pelas costas e se amarrava no peito com as patas.
+
+— Quem é? — perguntou Dong Zhuo.
+
+— O imperador de Roma — disse meu pai. — Vestido de Hércules.
+
+— Ele sai na rua assim?
+
+— Dizem que sim.
+
+Dong Zhuo desceu dois degraus para ver melhor. Olhou o leão de mármore e olhou o lobo nos próprios ombros. A cara dele se iluminou.
+
+— Finalmente! — disse. — Um imperador que sabe se vestir!
+
+Dessa vez riu até tossir. A corte ria e olhava para o chão. No trono, o menino, que não estava vestido de bicho nenhum, balançava os pés.
+
+O último baú era pequeno, de chumbo por dentro. Gan Xu tirou dele um pote de prata, não maior que uma maçã, com a tampa lacrada.
+
+— Theriaca — leu. — O remédio dos imperadores de Roma. Leva sessenta e quatro ervas, mel, ópio e carne de víbora. Descansa doze anos antes de ser usado. O pai do imperador Cômodo tomava um pouco todas as manhãs.
+
+— Para quê? — perguntou o chanceler.
+
+— É um antídoto. Serve contra todos os venenos.
+
+Acho que ninguém mais respirou. Naquele silêncio cabia muita coisa, e todos os que estavam de joelhos sabiam qual era, e nenhum levantou a cabeça para olhar para o outro. Fazia semanas que a cidade não falava de outro assunto, sempre com a porta fechada.
+
+De trás do trono saiu um homem de branco. Devia ter estado ali o tempo inteiro. Era magro, pálido, de barba muito bem penteada, e veio descendo sem que se ouvisse o pano. Estendeu as duas mãos, e Gan Xu pôs o pote nelas.
+
+— Todos os venenos — repetiu Li Ru, com interesse. — Que coisa admirável. E se um homem tomar sem estar envenenado?
+
+— Dizem que vive mais.
+
+— Então convém anotar quem o toma. — Segurava o pote com a ponta dos dedos, bem no meio, como se segura um ovo que ainda pode ter alguma coisa dentro. Fez uma reverência ao meu pai e outra a Gan Xu. — Vou guardá-lo pessoalmente. Muito obrigado.
+
+Minha mãe também estava com o rosto virado para ele. Olhava as mãos. Tinha uma expressão gentil, quase distraída, e a manga esquerda puxada até os nós dos dedos.
+
+— E os cavalos?
+
+A pergunta veio de cima, fina, e atravessou a sala.
+
+O eunuco junto do trono se inclinou depressa, mas o imperador tirou a orelha.
+
+— Ele leu seis cavalos — disse. — Eu contei os baús. Não tem nenhum.
+
+Gan Xu fechou os olhos. Meu pai abriu a boca. Eu conheço a cara que ele faz quando a cabeça está correndo atrás da língua, e conheço o tempo que leva, e nós não tínhamos esse tempo. O eunuco já estava ficando roxo. O menino olhava para nós, esperando, com as mãos nos joelhos, e pensei que devia fazer muito tempo que ninguém respondia a uma pergunta dele.
+
+Dei um passo à frente.
+
+— Fugiram, Majestade — eu disse.
+
+Senti a corte inteira se virar.
+
+— O embaixador apresenta o seu filho, An De — improvisou o mestre de cerimônias, em pânico.
+
+— André — corrigi.
+
+— An... dré — disse o imperador. Saiu perfeito. Ninguém naquele palácio tinha conseguido, em dezoito anos. — Fugiram para onde?
+
+— É uma história triste. O primeiro se apaixonou por uma égua em Loulan. Moça de família, o pai não deixou, e eles fugiram de noite. O segundo foi testemunha do casamento e teve de ficar.
+
+— E o terceiro?
+
+— Tinha medo de altura. Chegou nas montanhas, olhou para baixo e se sentou. Que eu saiba, está sentado até hoje.
+
+O menino pensou.
+
+— Cavalo não senta.
+
+— Foi o que nós dissemos a ele.
+
+Um canto da boca do imperador começou a tremer. Ele lutou contra aquilo com muita seriedade.
+
+— Faltam três — disse.
+
+— O quarto e o quinto brigaram por causa de um nabo e não se falam mais. Um não anda na mesma estrada que o outro, e há uma estrada só. — Abri as mãos. — O sexto era bom. O sexto chegou. Mas, hoje mesmo, eu tive de correr atrás de um leão.
+
+— Isso é mentira.
+
+— Isto, Majestade, é a única parte verdadeira.
+
+Ergui o elmo. A crista tinha secado torta, em pontas, com um dos lados mastigado até o suporte. O imperador esticou o pescoço. As contas da coroa bateram umas nas outras. Então ele escorregou para a frente, achou o degrau com a ponta do sapato, juntou a roupa nos braços e veio descendo.
+
+— Majestade — gemeu o eunuco. — Majestade, não é...
+
+— Deixe o menino — disse Dong Zhuo.
+
+Ele parou no terceiro degrau, de onde ficava com os olhos na altura dos meus. De perto tinha um dente faltando. Estendeu um dedo e tocou a crina.
+
+— Está molhado — disse.
+
+— É baba.
+
+— De leão?
+
+— O nome dele é Catulus. Dorme atrás do forno e tem medo de vassoura.
+
+O imperador da China aproximou o nariz do meu elmo, com muito cuidado, e cheirou.
+
+— Que nojo! — gritou.
+
+E riu. Não foi a risadinha da cerimônia. Foi uma gargalhada de oito anos, aguda, com o corpo todo, que o dobrou para a frente e fez a coroa escorregar para a orelha; e ele segurou a coroa com uma das mãos e a barriga com a outra, e disse de novo, "que nojo", encantado, e a voz dele subiu até os sinos. Eu ri junto. Meu pai ria. Lá de cima veio a risada de barril, e só então, com um instante de atraso, as fileiras começaram a rir para o assoalho, com cuidado, como quem pisa em gelo.
+
+Quando o menino parou de rir, meu pai já estava ao meu lado. Tinha enfiado a mão na bolsa do cinto.
+
+— O sexto cavalo é este — disse ele, e abriu a palma.
+
+Era um dos nossos, da mesa de areia, de madeira escura, do tamanho de um polegar, com uma orelha quebrada. Eu o conhecia bem. Tinha atravessado o Reno com ele muitas vezes. O imperador olhou para o cavalinho e para o meu pai.
+
+— Não está na lista — disse baixinho.
+
+— Não. Os outros cinco ainda vêm. Cavalo é teimoso.
+
+O menino pegou o cavalo. A mão dele se fechou, sumiu dentro da manga, e o rosto voltou a ser o do trono. Ajeitou a coroa sozinho, com o mesmo gesto, a palma aberta por baixo da aba, que o pai dele fazia. Eu só tinha visto Liu Hong três ou quatro vezes. O meu pai o tinha visto durante vinte e um anos. Ficou olhando o menino subir os degraus, um por um, com a roupa nos braços, até ele se sentar, e continuou a olhar um pouco depois disso.
+
+Terminaram a lista. Leram duas respostas. O imperador agradeceu, por intermédio do eunuco, a amizade do povo de Daqin, e por conta própria perguntou se o leão mordia. Eu disse que só capacete. Então o mestre de cerimônias bateu três vezes com o bastão, os oficiais se endireitaram nas esteiras, com um suspiro geral de joelhos, e a parte que se faz para os antepassados estava encerrada. Dali em diante era só gente.
+
+Foi quando reparei em Cao Mengde.
+
+Estava longe, do lado esquerdo, nas últimas fileiras, meio escondido por uma coluna. À frente dele havia um velho de barba branca comprida, com uma cara de quem tinha mordido um limão às nove da manhã e não encontrava onde cuspir. O velho olhava para o meu pai e resmungava. Falava para o homem ao lado, com a mão na frente da boca, mas a sobrancelha dizia tudo por fora. Cao Mengde se inclinou para a frente até quase pôr o queixo no ombro dele e lhe cochichou alguma coisa na orelha. Foi curto. O velho ficou primeiro branco, depois vermelho, e então virou a cabeça para trás tão depressa que o chapéu não acompanhou.
+
+Cao Mengde já tinha se levantado e vinha na nossa direção, por entre as esteiras, com os braços abertos.
+
+— Titus! Meu vizinho! — Abraçou o meu pai, que é uma cabeça e meia mais alto, e o meu pai o levantou do chão. — Que belo barulho! Aquele estrondo, lá fora! Dois censores se mijaram, eu vi, está ali a prova.
+
+— Mengde. O que você disse ao Tutor?
+
+— Eu? Nada. — Alisou a roupa. — Ele reclamava que os bárbaros de Daqin entram aqui e não se ajoelham. Eu só observei que, ao contrário da maioria dos ministros desta casa, aquele homem só se curva para quem chama de verdade de imperador.
+
+Meu pai mordeu o lábio.
+
+— Você ainda vai morrer disso.
+
+— De quê? De boas maneiras? — Virou-se para nós, e o rosto dele se enrugou todo de satisfação. — Senhora Helena. Menina Ishtar, cada ano mais assustadora. E você! Um leão! De onde você tira essas coisas, sobrinho?
+
+— Do pátio.
+
+— Ele não sabe que é verdade — disse a minha mãe. — Mengde, você já esteve sentado em cima dele.
+
+— Ah, eu pensei que fosse um tapete.
+
+Eu gosto dele. É impossível não gostar. É o pai de Zixiu, conta histórias sujas nos banhos e me dava pinhão na manga quando eu era pequeno.
+
+— Venha jantar hoje — disse meu pai. — Traga a família.
+
+— Hoje? — Os olhinhos dele foram até mim, brilharam e voltaram. — Hoje é a tal da... despedida?
+
+— Do Sextus — ajudei.
+
+— Do Sextus! Isso! Que homem querido. — Bateu na barriga com as duas mãos. — É claro que vou. Não perderia por nada. Nem que me convidassem para outro lugar.
+
+Pegou-me pelo cotovelo e me levou uns três passos para o lado, como quem vai contar uma anedota. Dali se via o salão inteiro, a descida até a porta e, pela porta, um pedaço do pátio com os homens em forma.
+
+— Diga uma coisa, sobrinho, que você entende dessas coisas de Daqin. É uma aposta que eu fiz comigo mesmo. — Falava rindo, com a boca perto da minha orelha. — Se aquela porta ali se fechasse agora, com vocês aqui dentro e os seus homens lá fora. Assim, bum. O que você fazia primeiro?
+
+— Na porta?
+
+— Onde quiser.
+
+Olhei. Vinte dos nossos na sala. Uns quarenta da fronteira junto das paredes, com besta em cima da galeria, à direita. A porta abria para dentro. Quatro homens para levantar a tranca, e morreriam os quatro.
+
+— Eu não ia para a porta — respondi. — Subia aquela escada e dava um abraço no chanceler.
+
+— Um abraço?
+
+— Bem apertado. Ninguém atira num homem que está agarrado nele.
+
+— E depois?
+
+— Depois pedia para abrirem. Com educação.
+
+Cao Mengde soltou uma gargalhada, me deu um tapa nas costas que fez as escamas cantarem, e a gargalhada durou um tempo razoável. Os olhos dele tinham ficado parados no lance da escada, no pedaço entre o tapete e o trono, como se contassem degraus.
+
+— Um abraço — repetiu, enxugando uma lágrima. — Essa é muito boa. Era só uma brincadeira, não conte ao seu pai.
+
+Não tive tempo de contar. As conversas em volta de nós estavam se apagando uma a uma, do fundo para a frente. Quando me virei, Cao Mengde já não estava ali, e Dong Zhuo vinha descendo.
+
+Vinha sem pressa, com os polegares no cinto, e os degraus reclamavam. Era enorme. Eu sou mais alto, mas isso só se percebe depois. Tinha a cara larga, queimada de vento, duas brasas pequenas no lugar dos olhos, e cheirava a carneiro e a cavalo, naquele salão que cheirava a incenso. Atrás dele, um de cada lado, vinham dois generais. O da direita eu nunca tinha visto; tinha a barba curta, as costas muito retas, uma armadura simples e bem cuidada. O da esquerda era Li Jue. O nome eu já conhecia. Tinha um acampamento, e no acampamento dele carregavam grão.
+
+Meu pai deu um passo ao encontro dele. Dong Zhuo abriu os braços e o esmagou contra o lobo.
+
+— Titus! — É um dos poucos chineses daquela corte que dizem o nome do meu pai sem tropeçar. — Velho desgraçado. Você não encolhe?
+
+— Você é que cresce para o lado.
+
+Ouvi alguém engasgar entre as esteiras. Dong Zhuo jogou a cabeça para trás e riu, e a corte riu depois dele. Passou o braço pelos ombros do meu pai, com esforço, porque era alto para ele, e o virou de frente para a sala.
+
+— Vocês sabem quem é este homem? — perguntou aos ministros. — Vocês acham que sabem. Vocês o conhecem de banquete. Eu o conheço de Dunhuang! Vinte e seis anos! Eu estava em cima da muralha, com a besta sem um virote, e sobe por uma escada um demônio de capa vermelha. Matou três na minha frente. Assim, um, dois, três, sem levantar o braço. E me pegou aqui. — Agarrou a própria garganta. — Com uma mão! E me pendurou para fora. Eu olhei para baixo. Vocês nunca viram Dunhuang de cima, com neve. É bonito. Eu pensei: Zhongying, acabou.
+
+Tinha tirado o braço do meu pai e contava com o corpo todo, e a voz enchia o salão até as vigas, e era impossível tirar os olhos dele. Até eu estava pendurado na muralha.
+
+— E este filho da puta me pôs no chão. Do lado de dentro! Disse uma coisa na língua dele e foi embora. — Virou-se. — Vinte e seis anos, e eu nunca perguntei. O que foi que você disse?
+
+Meu pai sorriu.
+
+— "Vá para casa, menino."
+
+— Menino! Eu tinha vinte e quatro anos! — Dong Zhuo estava radiante. Abriu os braços e mostrou as colunas, os sinos, o tapete, as fileiras de homens de joelhos, o trono lá em cima, com o imperador dentro. — Pois eu fui! O que achou da casa?
+
+Dessa vez a risada da corte demorou mais do que das outras. Meu pai olhou em volta, devagar, como quem avalia um telhado.
+
+— Tem corrente de ar — disse.
+
+Dong Zhuo lhe deu um soco no peito da couraça e sacudiu a mão, porque doeu.
+
+— O melhor amigo que este império tem — disse ele aos ministros, e já não ria tanto. — Lembrem-se disso. Enquanto os senhores escreviam versos, este homem segurava a fronteira de um lado, e eu do outro. Nunca me mandou uma carta sem resposta. Nunca me faltou com a palavra. Quantos aqui podem dizer isso?
+
+Ninguém podia. Muitos se curvaram, para o caso de ajudar.
+
+— Eu gosto dos seus rapazes — continuou, no tom de antes, e apontou com a barba para o pátio. — Fiquei contente quando soube. Uns dias por perto, não é? Na estrada do oeste, até a lua encher. Fez muito bem! Que descansem. Vou mandar carneiro.
+
+Meu pai ficou com o sorriso na cara e nada atrás dele.
+
+— Uns dias — disse.
+
+— Um passarinho me contou.
+
+— O chanceler é muito generoso — disse Ishtar, com uma reverência. — Os homens vieram cansados. Meu pai não queria dar trabalho.
+
+— Trabalho nenhum!
+
+Olhei para ela, sem entender uma palavra. Ela não olhava para mim. Olhava para Gan Xu, por cima do ombro, e tinha posto dois dedos para fora da manga, bem juntos. O velho examinou os dedos. Soltou um suspiro e fez que sim com a cabeça, como um homem que perdeu dois jarros. Ao pé da escada, Li Ru ouvia tudo com as mãos cruzadas. Tinha olhado para o meu pai quando Ishtar falou, e continuava a olhar para o meu pai.
+
+— E esta é a filha. — Dong Zhuo se balançou nos calcanhares. — Cresceu. Soube que anda procurando marido.
+
+— Quem procura são os maridos — disse meu pai.
+
+— E não acham! Porque só mandam frangotes. Uma mulher destas... — Encolheu a barriga, com muito esforço, e alisou a barba com as duas mãos. — E se eu me oferecer? Hein? Tenho terras, tenho saúde, tenho um palácio com corrente de ar. A minha velha não se importa, já está acostumada. O que diz, menina? Chanceler do império! Sou gordo, mas no inverno isso é uma vantagem.
+
+A sala inteira riu, e quase não houve atraso. Era brincadeira. Dava para ver que era brincadeira, ele tinha os olhos molhados de tanto se divertir. Era o mesmo jeito com que dois soldados tinham pegado quatro bolos naquela manhã.
+
+Percebi que eu estava sorrindo. Tudo tinha ficado muito claro e muito quieto. A garganta dele fazia uma dobra por cima da pele de lobo, do lado esquerdo.
+
+(Dois passos. O da barba curta é mais rápido que o outro.)
+
+— Quem me dera — disse meu pai, alto, alegre, e pôs a mão no meu ombro como que por acaso. A mão pesava. — Quem me dera, meu velho! Mas chegou tarde. Eu e a minha mulher já combinamos. Ishtar vai se casar com um nobre da cidade de Roma. É preciso guardar uma parte do sangue lá, senão os meus netos esquecem o latim.
+
+— Ora! Em Roma?
+
+— Em Roma. É coisa resolvida. Já o André, não. O André se casa aqui, com uma moça da China, como manda a boa vizinhança. — A mão apertou. — Escolhe a noiva hoje à noite. Vêm quatro famílias.
+
+Ouvi cada palavra. Eu as entendia, uma por uma.
+
+A primeira coisa que senti foi quase vontade de rir. Os dois porcos. A perna de mesa atrás do escudo de Ursus. "Os cavalos dos cavalos." Wenyuan tropeçando na rua lisa, a pasta roxa, a melhor fatia do lombo. "Traga a família", e os olhinhos de Cao Mengde. Sextus não tinha pedido despedida nenhuma. Sextus nem devia saber que era o homenageado. E eu tinha feito um brinde a ele.
+
+Não fiquei com raiva. Eu sempre soube. Desde que tive idade para entender para que serve um filho de embaixador, soube que um dia haveria uma sala, umas famílias e uma moça de olhos baixos, e que eu ia sorrir, porque sei fazer isso bem. O posto é a paz. Ouvi essa frase antes de saber falar. Na minha cabeça esse dia ficava sempre depois de uma curva, e eu nunca tinha sentido falta de ver o que havia lá.
+
+(Quatro famílias. Hoje.)
+
+É o meu dever. Eu acredito nisso, não digo por dizer. Um homem que não faz o que deve não é romano, é só alguém que mora longe. César se casou três vezes por conveniência e não consta que tenha se queixado. Eu podia fazer aquilo de olhos fechados. Podia ser até gentil com ela.
+
+(Em Roma. É coisa resolvida.)
+
+Quando tinham resolvido? Ela sabia? Ishtar estava à minha direita, um passo adiante. Eu não podia virar a cabeça. Metade da corte tinha os olhos em nós, e o que se pode fazer quando metade da corte olha é respirar, e eu não me lembrava como se fazia. Via só a manga dela, a pontinha da manga, roxa, com uma fênix cortada pela dobra. Não se mexia. O bordado de ouro mexe quando a pessoa respira, por pouco que seja. Aquele não mexia.
+
+(Três meses de marcha até Loulan. E de Loulan até lá, quanto? Um ano? Com um homem que limpa os dedos com um pão e pergunta que língua é essa que se fala na China.) Eu nunca vi Roma, e naquele momento vi, com colunas e tudo, uma casa numa colina, uma porta, e ela entrando pela porta. Se eu dissesse não às quatro, ela ia do mesmo jeito. Se eu dissesse sim, também. Tentei as duas, uma depois da outra, como se tenta a chave numa fechadura, dizer sim, dizer não, e nas duas eu acabava parado no pátio, à noite, olhando para uma janela apagada. Em algum lugar perto de mim estavam falando. Falavam alto. Alguém tinha dito Sun Jian, e Gongsun Zan. Alguém tinha dito Yuan Shu, e um velho, no fundo, fez um barulho de quem se engasga com a própria barba. Eu escutava como se escuta debaixo da água.
+
+Cheiro de carneiro.
+
+Voltei. Havia uma cara a um palmo da minha. Ocupava tudo. Tinha poros, tinha uma cicatriz pequena na sobrancelha e um resto de gergelim no bigode, e dois olhos muito vivos que passeavam por mim como se eu estivesse à venda. Uma mão do tamanho de um pão tinha me segurado o queixo da armadura e me sacudia.
+
+— E então, rapaz? — berrava Dong Zhuo, contentíssimo. — Perdeu a língua? Vai escolher o quê? Hein? Do que você gosta?
+
+Não pensei. Juro que não pensei. A minha boca se abriu sozinha.
+
+— Desculpe — eu disse —, mas eu vou escolher só mulheres, chanceler Dong. E lhe aconselho um passo para trás...
+
+Foi aí que ouvi a minha voz. Estava baixa. Estava muito calma e muito baixa, e a minha mão direita tinha ido parar no cabo do gládio, e eu estava olhando para a dobra da garganta dele. Tudo o que tem ouvidos naquela sala tinha parado. Eu já não podia pegar a frase de volta; ela estava no ar, com a ponta virada para ele, e só me restava decidir como é que ia cair.
+
+Levantei uma sobrancelha. Olhei para baixo, para o pouco espaço que havia entre a barriga dele e o meu cinto, e voltei a olhar para ele, com o maior ar de preocupação que consegui arranjar.
+
+— ... meu gládio está bem afiado.
+
+E dei dois tapinhas no cabo.
+
+Ninguém riu. Não havia quem rir primeiro.
+
+Ouvi os sinos. Não estavam tocando, era só o metal se ajeitando com o frio, lá em cima. Por cima do ombro de Dong Zhuo vi Li Jue, com a mão na espada e quatro dedos de lâmina para fora. O outro, o da barba curta, não tinha puxado nada; estava com a mão no cabo e o peso já no pé da frente, e me olhava sem raiva nenhuma, escolhendo o lugar. Atrás de mim estavam os nossos vinte. Não se mexeram. Não se ouviu nem uma tira de couro. Se alguém fizesse alguma coisa, seriam vinte ao mesmo tempo, e acho que todos na sala sabiam disso. A mão do meu pai continuava no meu ombro. A minha mãe olhava para o chanceler com um sorriso de anfitriã.
+
+Os olhos de Dong Zhuo desceram até o gládio. Subiram. Ele não tinha se afastado um dedo. Vi alguma coisa se mexer lá no fundo, uma coisa que não estava bêbada, nem alegre, e que me olhou por um instante com toda a atenção. Depois as bochechas dele começaram a tremer.
+
+Rebentou. Riu na minha cara, com cuspe, com o corpo inteiro, e me largou para poder se segurar na própria barriga, e deu um passo para trás. Um passo largo. Então se virou para os dois generais, apontando para mim com o polegar.
+
+— Ouviram isso? — disse. — É disso que eu gosto num homem. Não tem medo e tem bom humor.
+
+Li Jue enfiou a espada de volta e tentou sorrir. Não era o rosto certo para isso. O da barba curta tirou a mão do cabo, sem pressa, e inclinou a cabeça para mim uns dois dedos. E aí a corte desabou, com tanto alívio que alguns choravam. Vi Cao Mengde, na última fila, com a testa encostada na coluna e os ombros sacudindo. O velho de barba branca, na frente dele, parecia uma estátua de si mesmo.
+
+No trono, o imperador ria com as duas mãos na boca. Acho que não tinha entendido.
+
+— Um passo para trás! — repetia Dong Zhuo. — Só mulheres! Titus, este é meu, você tem de me dar este. Rapaz, vamos beber hoje.
+
+— Hoje ele não pode — disse meu pai. A mão saiu do meu ombro, e só então senti o quanto tinha doído. — Já lhe disse. Hoje a família escolhe a noiva.
+
+Era uma recusa muito bem-educada, e por um momento achei que tinha servido.
+
+— Pois é! — disse Dong Zhuo. — E ninguém me convidou.
+
+— Não queríamos...
+
+— Quatro governadores! Sun Jian vem do fim do mundo, e eu, que moro na esquina, fico em casa roendo osso? — Pôs a mão no peito, ofendidíssimo. — Eu vou. Eu levo o vinho. E levo a minha Xue.
+
+Meu pai demorou meio instante.
+
+— A sua...
+
+— A caçula. Dong Xue. Vinte anos. Se é para escolher, que escolha direito.
+
+E a voz dele mudou. Baixou, sem que ele parecesse notar, e ficou ali no fundo do barril, macia. Vi dois ministros se entreolharem.
+
+— Você não conhece a minha Xue. Nasceu numa nevasca, em Lintao, com a parteira presa do lado de fora. Quem segurou fui eu. — Mostrou as mãos, com as palmas para cima, aquelas mãos. — Deste tamanho. Branca, branca. Pensei que tinha nascido morta, e ela me deu um berro na cara. Quando tinha quatro anos, no acampamento, acordava antes do sol e ia contar os homens. Todo dia. Para ver se tinham voltado todos. Se faltava um, vinha me perguntar o nome. — Coçou o olho com um dedo. — Canta que é uma coisa. Não sei a quem puxou. Hoje de manhã uma criada levou três horas no cabelo dela, e ela já desmanchou metade rindo.
+
+Ninguém sabia para onde olhar. Eu também não. Um momento antes, eu tinha procurado o lugar certo na garganta daquele homem, e agora ele estava ali, com os olhos úmidos, medindo no ar o tamanho de uma criança.
+
+Ele fungou, pigarreou e bateu com as mãos.
+
+— Agora, de homem para homem — disse para o meu pai, e era outra vez a sala inteira que ouvia. — O que é que eles têm para lhe oferecer? Terra. Todo mundo tem terra! Ouro, quem tem é você, e o seu vale mais que o nosso, eu sou velho mas sei contar. Sun Jian vai lhe dar um pântano. Ma Teng lhe dá pedra, com uma cabra em cima. Gongsun Zan lhe dá neve. Pois eu dou o dobro do que der o melhor deles, e do lado de cá, terra preta, com gente em cima e rio passando. Escolha no mapa. — Chegou mais perto. — Eles são governadores. Cada um manda na sua província, e está muito bem. Eu...
+
+Não terminou. Levantou o polegar por cima do ombro, na direção do trono, e deixou o dedo ali, no ar, com a maior simplicidade.
+
+Meu pai olhou para o dedo. Olhou para o menino. Eu o vi fazer a conta, e era a mesma que ele faz diante da areia, com as peças do outro na mão: o que se ganha, o que se perde, quem fica às costas de quem. Do outro lado da avenida havia cavaletes e gente com fome, e aquele homem podia mandar tirá-los com uma palavra. Era a filha dele. Se a embaixada tivesse de escolher uma parede para se encostar, havia piores. Tudo isso passou pelo rosto do meu pai em menos tempo do que leva para contar, e no fim ele estendeu a mão.
+
+— Será uma honra — disse.
+
+Dong Zhuo a apertou com as duas. Lá embaixo, em alguma esteira, um homem que eu não vi soltou o ar pelo nariz. Li Ru tinha levantado os olhos. Era o genro. Pensei, sem prestar muita atenção, que daquela noite em diante talvez não fosse o único. Ele sorriu para o meu pai, cortês, pálido, e tornou a baixar as pálpebras.
+
+— A casa já ia estar cheia, chanceler — disse minha mãe. — Agora vai estar completa.
+
+Tinha se aproximado sem que eu percebesse e estava ao lado do meu pai, com o manto azul e um arco de folhas de ouro na cabeça. O sorriso dela era aquele de quando chegam visitas de quem ela gosta. Dong Zhuo ficou quase tímido. Endireitou a pele de lobo.
+
+— Senhora. Eu como muito.
+
+— Conto com isso. Diga à sua filha que traga um agasalho, a nossa sala fica aberta. — E se virou para o homem de branco. — E a sua esposa, conselheiro Li? Tem passado bem de saúde?
+
+— Muito bem, senhora. — Li Ru se curvou. — É gentileza sua perguntar.
+
+Minha mãe não disse nada. Continuou a olhar para ele, com a cabeça um pouco inclinada e o mesmo sorriso, como se a resposta ainda não tivesse terminado. Durou bastante. Ele ergueu os olhos para ver o que faltava.
+
+— Uma tosse leve — acrescentou. — Com a mudança do tempo.
+
+— É preciso cuidar — disse ela. — Nesta estação, as pessoas vão embora por tão pouco.
+
+E lhe deu a mão, a direita, para que ele se inclinasse sobre ela.
+
+Fizemos a reverência ao trono, a mesma de antes. O imperador respondeu com a cabeça. Uma das mãos dele não tinha saído de dentro da manga. Descemos os dez degraus, atravessamos os sapatos, e só quando o sol me bateu na cara, no alto da escadaria, foi que os meus joelhos resolveram me contar o que achavam daquilo tudo.
+
+Consegui sair pelo portão do sul com a cara de sempre. Consegui andar um quarteirão. Aí o meu pai fez um barulho.
+
+Começou no nariz. Ele apertou a boca, olhou firme para a águia, e o barulho saiu outra vez, e os ombros dele começaram a subir e descer dentro da couraça de Dunhuang.
+
+— Um passo para trás — disse ele, com um fio de voz.
+
+— Pai.
+
+— "Meu gládio está bem afiado."
+
+— Eu não pensei.
+
+— Eu sei que você não pensou! Eu estava com a mão em você, senti que não pensou! — As lágrimas lhe corriam pela cara. — Mehercule, a sobrancelha! O homem com um gergelim no bigode, e você me faz aquela sobrancelha!
+
+E eu comecei também. Não consegui evitar. Era uma risada que doía nas costelas, porque Ishtar só tinha afrouxado um furo, e, cada vez que eu parava, via de novo a barriga, os dois tapinhas, o gergelim.
+
+— Quatro dedos — disse Corvus, atrás de nós, com o tom de quem lê um relatório.
+
+— O quê?
+
+— De lâmina. O da esquerda. Quatro dedos para fora, e depois não sabia o que fazer com eles.
+
+— Faça a cara dele, centurião — pediu Ursus.
+
+— Eu não faço caras.
+
+Mas alguém fez. Um dos vinte, na segunda fila, arregalou os olhos, abriu a boca e enfiou um gládio invisível numa bainha invisível, errando a entrada três vezes, com um sorriso pavoroso. A fila de trás quis ver. Em pouco tempo a história já corria pela coluna de boca em boca, para trás, melhorando a cada seis homens, e a gente ouvia a risada andar por ela como vento em trigo: a centúria, os carros, a primeira de Sextus, a segunda. Quando chegou ao fim, eu tinha desafiado o chanceler para um duelo de calças arriadas.
+
+— É verdade que o rapaz disse isso? — perguntou Sextus, que vinha a cavalo ao lado dos carros vazios. — Com essas palavras?
+
+— Com essas — disse meu pai.
+
+— Vou ter de anotar.
+
+— Sextus — chamei. — Você sabia que hoje era a sua despedida?
+
+Ele pensou no assunto por meio quarteirão.
+
+— Despedida de quem?
+
+Meu pai de repente achou muito interessante o telhado de uma casa. Tinha as orelhas vermelhas.
+
+— Ele parte amanhã — disse para o telhado. — Isso é verdade. Tudo o que eu falei do Sextus era verdade.
+
+— Quatro famílias — eu disse.
+
+— Cinco — disse ele. Enxugou os olhos no punho. O riso ainda estava na cara, mas já não tinha onde se segurar. — Eu ia lhe contar. Hoje, no almoço, eu quase... Você ia pular o muro.
+
+— Ia.
+
+— Eu sei. Eu ia ficar olhando você pular. — Deu alguns passos calado. — Mais tarde a gente conversa. Direito. Só nós dois.
+
+— Está bem.
+
+Ele esperou. Era a hora em que eu devia perguntar de Roma, da colina, do nobre que já estava resolvido. Qualquer irmão perguntaria. A pergunta estava pronta na minha boca, e eu não a fiz, e reparei que não a tinha feito, e fiquei com medo de que ele reparasse também. As duas liteiras vinham atrás da centúria, uma ao lado da outra. A cortina da minha mãe estava aberta. A roxa, não.
+
+— Eu lhe disse para dar um passo para trás — falou minha mãe em grego, com a doçura habitual, quando passei os olhos por ela. — Você, André. Eu disse que você desse um passo para trás.
+
+A coluna veio abaixo de novo. Até os que não sabiam grego.
+
+O sol já ia baixo e entrava na avenida pelo lado, comprido, cor de cobre. Havia menos gente na rua. As tábuas das lojas continuavam no lugar, e o frio começava a subir do chão. Eu tinha as costas molhadas de suor por baixo do ferro, e o suor ia esfriando. Lá atrás, um rapaz de Sextus imitava o eunuco, "Majestade, não é, Majestade, não é", e os outros pediam que fizesse o general outra vez, o sério, o de barba curta.
+
+— Esse não dá para fazer — disse alguém. — Esse não mexeu nada.
+
+— Faça o imperador cheirando o elmo.
+
+— Que nojo! — berraram uns trinta ao mesmo tempo.
+
+Eu ria quando chegamos ao cruzamento grande.
+
+Os cavaletes tinham voltado. Quando viram a águia, dois soldados os arrastaram para o lado, sem a pressa da ida, e ficaram ali, encostados neles, esperando que passássemos para pô-los no lugar. Os outros não saíram do canto do muro. Tinham acendido um fogo para passar a noite, um fogo bom, alto, e estavam em volta dele com as mãos estendidas. O grandalhão, de cócoras, empurrava a lenha com a bota.
+
+Era uma roda. Pequena, de carrinho de mão, com o aro já preto de um lado e os raios pegando um por um. Um dos raios era mais claro que os outros. Alguém o tinha trocado, havia muito tempo, por um pedaço de amoreira, e o prendera com um barbante, e o barbante fora ficando. Eu me encostava naquela roda para comer. Desde pequeno. Dava para pôr o pé no eixo.
+
+Do resto do carrinho havia umas tábuas, empilhadas ao lado, em ordem de tamanho.
+
+O meu pé direito desceu tarde.
+
+— Passo — disse Corvus.
+
+Não falou alto. Eu estava na ponta da primeira fila, com Ursus à direita, quinhentos e sessenta homens atrás de mim e o meu pai ao lado. Meu pai olhava para a frente. Dizia alguma coisa a Sextus sobre as mulas. Quem sai de uma fila em marcha abre um buraco, o de trás tropeça nele, e o de trás desse.
+
+Virei só os olhos. O grandalhão levantou a cabeça, viu a minha capa, viu a crista mastigada do elmo, e se pôs de pé, com respeito. Tinha alguma coisa na mão. Era um pano dobrado, com as pontas ainda amarradas. Enxugou nele os dedos.
+
+Não havia mais ninguém ali. Olhei a parede, a esquina, a boca do beco por onde ela tinha ido embora de manhã, rente ao muro.
+
+— Passo, rapaz — disse Corvus outra vez, mais baixo, e não havia dureza nenhuma na voz dele.
+
+A bota de Ursus bateu. A minha bateu com ela.
+
+— Agora o Li Jue! — pediu alguém, lá atrás. — Faça o Li Jue!
+
+Fizeram. Pela risada, deve ter sido o melhor de todos.
+
+Helena mandou tirar as flores amarelas.
+
+Eram crisântemos, colhidos na véspera, grandes como punhos, e enchiam doze vasos em volta do mar. O rapaz que tinha acabado de arrumá-los olhou para ela, olhou para os vasos e começou a tirar.
+
+— Ponha ramos de caqui — disse ela. — Com a fruta. E louro do jardim, mas corte do lado de trás, onde não se vê.
+
+— Estas jogo fora, senhora?
+
+(Ela punha uma atrás da orelha, quando não havia ninguém olhando.)
+
+— Não. Leve para o meu quarto.
+
+Ainda estava com o vestido da corte. Tirara só o arco de ouro, que lhe marcava a testa. A casa tinha corrido enquanto eles estavam fora: as trinta e seis mesas esperavam cada uma no seu número, a seda azul caía reta, e Ishtar, de joelhos em cima do Egito, media com um barbante o espaço para mais três. Helena deu a volta na sala inteira. Virou uma almofada. Mandou baixar uma lamparina que iluminava bem demais o queixo de quem se sentasse ali. Depois desceu à despensa, onde Brocchus a aguardava ao lado das ânforas, com três taças servidas e cara de quem vai a um enterro.
+
+Ela provou a primeira e a devolveu. Provou a segunda.
+
+— Este vinho não é daqui de casa.
+
+— É dos Yuan. Compraram de nós no ano passado e mandaram de presente.
+
+— Que simpáticos. — Provou a terceira e a deixou um momento na boca. — Este.
+
+— Senhora, esse é o da Campânia. Eu guardava para o casamento da menina.
+
+— Sirva esse.
+
+— Para aquele porco?
+
+— Para o chanceler, Brocchus.
+
+— Ele não distingue vinho de água de latrina.
+
+— Eu distingo — disse Helena. — E sirva a todos do mesmo jarro.
+
+Quando voltou à sala, os caquis já estavam nos vasos, cor de brasa contra o azul, e o marido tinha tirado um deles e o comia, encostado numa coluna. Vinha do banho, descalço, de túnica limpa, com o cabelo grisalho espetado. Levantou uma sobrancelha para ela e deu dois tapinhas no cabo de uma espada que não trazia.
+
+Ela riu. Não esperava, e teve de se apoiar no ombro dele.
+
+— Não ensine isso aos homens.
+
+— Eles é que me ensinaram. Há um que faz melhor. — Mordeu a fruta. — O que as amarelas tinham de errado?
+
+— Eram da minha amiga.
+
+Titus parou de mastigar. Procurou onde pôr o resto do caqui e, como não achou, ficou com ele na mão.
+
+— Fui eu que abri a porta para ele — disse.
+
+— Abriu.
+
+— Eu quis fechar. Achei que "a família escolhe a noiva" ia fechar.
+
+— Eu vi. Foi muito educado.
+
+— Eu devia ter dito que o rapaz estava com bexigas.
+
+— Ele teria trazido um médico — disse Helena.
+
+Sentou-se na beira do estrado, e ele se agachou na frente dela, com um estalo dos joelhos, e lhe desatou as sandálias. Era o que fazia sempre que ela voltava do palácio. Dizia que aquele chão era frio. Pegou um pé e começou a esfregá-lo entre as mãos, e as mãos cheiravam a caqui. Dois servos que passavam deram a volta pela outra porta.
+
+— Titus. Sextus parte amanhã.
+
+— Com o sol. Já deve estar deitado, de botas.
+
+— São quatrocentos e oitenta homens.
+
+— São.
+
+— Quero que André e Ishtar vão com ele.
+
+As mãos dele não pararam de repente. Foram ficando mais lentas, até que só seguravam.
+
+— Os dois — disse ele.
+
+— Os dois.
+
+— E nós?
+
+— Você tem o seu posto. Eu tenho você.
+
+Ele não fez piada. Ficou um tempo olhando para o pé dela, e Helena esperou, porque sabia que ele estava pensando de verdade.
+
+— O homem me ofereceu a filha hoje — disse Titus. — Na frente do império inteiro. Se amanhã de manhã o noivo sair pela porta do oeste, às escondidas, com a irmã e uma coorte, isso tem um nome só. E ele fica sabendo antes do almoço. O caminho até Dunhuang é dele, meu bem. Todos os passos, todos os poços. Quatrocentos e oitenta homens é muito para esconder e é pouco para lutar. Pegam os dois na primeira garganta, e aí já não são filhos de embaixador. São fugitivos.
+
+— Eu sei.
+
+— E há os que ficam. Corvus, o velho Gan, os rapazes, as moças da cozinha. São duzentos. Todo mundo que mora aqui dorme tranquilo porque os meus filhos dormem aqui também. No dia em que eu tirar os meus, vão entender o que eu acho que vai acontecer. — Apertou-lhe o calcanhar. — E eu não acho. Ele gritou, abraçou, se convidou. Está comprando a gente, não está ameaçando. Já vi aquele homem com raiva, em cima de uma muralha. Não era aquilo.
+
+(São bons motivos. Todos eles. Ele sempre teve bons motivos, eu sempre tive medo, e em vinte e três anos quem teve razão foi ele.)
+
+— Além disso, chegariam ao Tarim em pleno inverno — continuou ele, mais baixo. — Na primavera, Helena. Quando Sextus voltar. Eu escrevo a Roma e peço que mandem alguém no meu lugar. Já chega, ninguém vai poder dizer que não chega. E vamos os quatro, pela porta da frente, com as mulas e o leão. Eu levo as suas oliveiras nas costas.
+
+— Você me prometeu isso no terceiro ano.
+
+— No terceiro ano eu tinha joelhos. — Ergueu o rosto. — Você ainda sabe nadar?
+
+— Não seja bobo.
+
+— Eu quero ver. Nunca vi. Sempre me contam.
+
+Ela pôs a mão no cabelo molhado dele, que nunca tinha aprendido a ficar deitado, e o alisou para trás. Ele se deixou alisar. Tinha uma lasca de madeira presa atrás da orelha.
+
+— Está bem — disse Helena.
+
+Ele a examinou.
+
+— Está bem mesmo?
+
+— Está. Na primavera.
+
+Titus lhe beijou o joelho por cima da lã, levantou-se gemendo e saiu à procura do filho, com o caroço do caqui ainda fechado na mão. Helena tornou a calçar as sandálias. O rapaz das flores esperava junto da porta para saber se podia sair. Ela olhou os vasos, um por um, e no nono havia um ramo de louro virado para o lado errado.
+
+Meu pai estava fazendo um cavalo.
+
+A sala da mesa de areia fica no fundo do pátio de treino e tem uma janela só, para o poente. Àquela hora o sol entrava por ela na horizontal e pegava a mesa inteira, os morros e o rio de areia, e as caixas dos soldados, que ocupam a parede até o teto. Ele estava num banco, com os pés em cima de outro, uma faquinha na mão e o colo cheio de aparas.
+
+— Feche a porta — disse. — Está entrando frio.
+
+A janela ao lado dele estava escancarada.
+
+— E isso?
+
+— Isso é para você. — Apontou com a faca para fora, para o muro. — Se quiser pular, a hora é esta. O lado do Mengde ainda tem os buracos. Eu conto até cem antes de chamar a guarda. Conto devagar, eu sou velho.
+
+Sentei-me no parapeito. Eu tinha trocado a armadura pela roupa da noite, e minhas costelas começavam a voltar para o lugar.
+
+— O senhor ia dizer que tentou me segurar?
+
+— Ia dizer que você me bateu.
+
+— Ninguém ia acreditar.
+
+— Ia, sim. Eu ia estar chorando. — Levantou o cavalo contra a luz. — O que acha?
+
+— É um porco.
+
+— É que você está vendo de frente.
+
+Era para o menino. Tinha prometido cinco. Pus os pés no banco dele, e ficamos um pouco assim, ele raspando a madeira e eu olhando as aparas caírem. Do outro lado do pátio batiam martelos. Alguém afinava uma cítara e desistia.
+
+— Nove dias — eu disse.
+
+— Foram nove.
+
+— A casa inteira.
+
+— Até o homem que limpa a latrina. — Soprou o pó do focinho do cavalo. — O Cao Ang quase morreu. Aquele menino não devia guardar segredo, faz mal à pele.
+
+— Por que não me contou?
+
+— Porque eu ia contar rindo, você ia rir também, nós dois íamos beber, e no dia seguinte você estaria em Chang'an com a mulher de alguém. — Largou a faca. — E porque eu não sabia como lhe pedir. Continuo sem saber. Venha cá.
+
+Levantou-se e alisou a areia com o antebraço, e o Reno desapareceu. Com o cabo da faca, fez quatro ou cinco riscos rápidos: um rio, outro rio, as montanhas. Eu já o tinha visto desenhar a China assim mil vezes. No meio, pôs um dedal.
+
+— Aqui somos nós. — Foi à caixa e voltou com um punhado de peças. — Sun Jian. — Um barco, lá embaixo. — É o que eu prefiro como homem. Diz o que pensa. Tem exército e não tem o que pôr na panela, e vai me pedir ouro na cara. Ma Teng. — Um cavaleiro, à esquerda. — Se ele é nosso, a estrada de Loulan é nossa. Pense nisso, é a melhor coisa que está neste mapa. Gongsun Zan. — Uma torre, no alto, longe de tudo. — Tem a Coreia e tem neve. Longe demais para ajudar e longe demais para atrapalhar. E Yuan Shu.
+
+Colou na areia o caroço do caqui.
+
+— Isso é um caroço.
+
+— Eu sei.
+
+Rimos. Ele pegou o cavalo novo, o que parecia um porco, e o pôs no centro do mapa, em cima da capital. A sombra comprida do bicho cobria o barco, a torre, o cavaleiro.
+
+— Quatro "nãos" eu sabia dizer — continuou. — Treinei com a sua mãe. "Que honra, que moça, que pena." Manda-se um presente para cada um, e na primavera ninguém se lembra. Agora são cinco, e o quinto não é do mesmo tamanho.
+
+— Não se diz não à filha dele.
+
+— Diz-se. Custa.
+
+— Quanto?
+
+— Não sei. — Coçou a cicatriz. — É isso que me incomoda. Eu sempre soube quanto custam as coisas com aquele homem.
+
+O sol tinha descido um dedo. Já não alcançava as caixas de baixo.
+
+— E se eu não quiser nenhuma? — perguntei.
+
+— Eu digo que não às cinco e a gente vê o que acontece.
+
+— Mas o senhor quer que eu escolha.
+
+— Quero.
+
+— Por dever.
+
+— Por dever. Não vou enfeitar. — Tornou a se sentar, dessa vez com os cotovelos nos joelhos. — O posto é a paz, filho. Você casado aqui, com filhos correndo por aquele pátio, isso vale mais que uma legião em Dunhuang. É só o que eu tenho para lhe dizer a favor. Contra, posso falar a noite inteira.
+
+— Por que o senhor nunca foi embora?
+
+— Ninguém me rendeu.
+
+— Estou falando sério.
+
+— Eu também. Soldado fica no posto até aparecer outro e dizer: pode ir, agora sou eu. — Deu de ombros. — Não apareceu.
+
+— Esqueceram o senhor aqui.
+
+— Pode ser. — Disse aquilo sem mágoa nenhuma, considerando a hipótese. — Mas o ouro chega. De seis em seis meses, contado, com três assinaturas. Alguém lá se lembra de assinar.
+
+— Eles não sabiam que o imperador tinha morrido, pai. Mandaram lembranças às esposas.
+
+— Eu li.
+
+— O homem se veste de Hércules.
+
+— Eu não sirvo ao Cômodo.
+
+— A quem, então?
+
+Ele pegou a faca outra vez, mas não cortou nada. Ficou passando o polegar pelo fio.
+
+— O avô do meu avô lutou contra eles nu, pintado de azul — disse. — Perdeu, é claro. Estava nu. Depois veio um sujeito com uma corda e mediu o nosso chão, e fizeram uma estrada. Por ela veio o cobrador de impostos. Veio o sal também, e um médico, e um grego que batia nos meninos com uma vara e me ensinou a ler. Foi por ela que eu saí. — Olhava para a areia, para um lugar fora do mapa. — É àquilo que eu sirvo. Enquanto eu estiver sentado nesta casa contando piada, ninguém precisa marchar por aquela estrada para vir morrer em Dunhuang. Eu contei uma vez. Os que morreram só naquele inverno. Não dá uma estátua muito bonita, um homem sentado. Mas é um bom serviço.
+
+Fiquei calado. Eu tinha vindo com raiva de alguma coisa e estava com dificuldade para encontrá-la.
+
+— Eu queria ver — disse.
+
+— A Britânia?
+
+— Roma.
+
+— Eu sei que queria.
+
+— O senhor nunca conta as partes ruins.
+
+— Conto todas.
+
+— Todas?
+
+A faca escorregou e levou a ponta da orelha do cavalo. Ele soltou um palavrão bretão, procurou a lasca no colo, achou-a e ficou com ela na palma da mão, como se desse para colar.
+
+— As que eu sei contar — disse.
+
+Esperei. Meu pai fecha a cara de um jeito que quase ninguém conhece; a boca continua de quem vai rir, e os olhos saem da sala. Demorou. Quando voltou, sacudiu a mão e a lasca caiu no chão com as outras.
+
+— O senhor escolheu a mãe — eu disse.
+
+Não era o que eu pretendia dizer. Mas já estava fora, e era verdade, e eu não o recolhi.
+
+— A família dela era contra. O legado era contra, o senhor mesmo me contou. Um bretão com cheiro de cavalo e a filha dos Ptolomeus. Ninguém mandou, e o senhor não perguntou a ninguém de que serviria. Olhou para ela e pronto. E eu cresci vendo isso. Todos os dias, na mesa, vocês dois brigando por aquela almofada. E agora o senhor me põe cinco peças na areia e me explica as estradas.
+
+Ele não respondeu logo. Ouvi os martelos pararem.
+
+— É — disse.
+
+— Só isso?
+
+— É um bom argumento. — Esfregou o rosto com as duas mãos, e ficou serragem na barba por fazer. — Estou procurando a resposta desde o almoço. Eu tinha quarenta anos, uma legião e ninguém no mundo que dependesse do meu "sim". Você tem dezoito e uma parede de gente encostada em você. É diferente, mas não é justo. Eu sei que não é justo. — Levantou os olhos. — Estou pedindo assim mesmo.
+
+Teria sido mais fácil se ele gritasse. Saí do parapeito, dei a volta na mesa e fiquei mexendo no barco de Sun Jian, para a frente e para trás, no rio dele.
+
+— Hoje, no salão, quando o senhor falou, eu tentei — contei. — Na cabeça. Primeiro disse sim. Depois disse não. Imaginei tudo direitinho, uma coisa e depois a outra. E dos dois jeitos eu ia parar no mesmo lugar.
+
+— Que lugar?
+
+O barco tinha encalhado.
+
+— No pátio — eu disse.
+
+— Neste aqui?
+
+— No das colunas. De noite.
+
+Ele não falou nada. Eu olhava para a areia com todas as minhas forças. (Mais uma palavra, e eu digo. Qualquer uma.) Ouvi o banco ranger.
+
+— É um bom pátio — disse meu pai.
+
+Levantei a cabeça. O sol estava na altura dos olhos dele, e ele tinha a mão em pala para se proteger, de modo que do rosto só se via a boca. Procurei nela a porta, a parede, o dedo branco de pó. Estava séria, um pouco cansada. Podia ser a boca de um homem que sabia de tudo e estava me abrindo uma passagem do tamanho exato de uma pessoa. Podia ser a de um homem que gostava do pátio dele.
+
+— É — eu disse.
+
+E a passagem, se havia, se fechou. Pigarreei. Peguei uma peça qualquer, para ocupar os dedos, e fiz a pergunta que vinha engolindo desde o portão do sul.
+
+— E Ishtar? Quem é o tal homem?
+
+Falei com muita naturalidade. Até sorri.
+
+Meu pai baixou a mão.
+
+— Faça isso de novo.
+
+— O quê?
+
+— Essa cara. É a de hoje, com o Zhongying. — Falava baixo. — Eu estava com a mão no seu ombro. Você sorriu, e o seu ombro ficou igual a uma pedra. Eu conheço isso, André. Você ia fazer.
+
+— Eu fiz uma piada.
+
+— Fez, depois. Antes, você ia fazer.
+
+Desmanchei o sorriso. Reparei que a peça na minha mão era um legionário e que eu tinha quebrado a lança dele.
+
+— Não gosto do homem — admiti.
+
+— Você não o conhece.
+
+— Por isso mesmo.
+
+— Pois é. — Ele se remexeu no banco. Olhou para as traves do teto, muito interessado, e as orelhas foram ficando vermelhas. — Eu também não.
+
+— O senhor também não o quê?
+
+— Não conheço. Não existe. — Abriu os braços. — O que você queria que eu dissesse? O bicho encolheu a barriga! Estava alisando a barba para a minha filha! Eu precisava de um marido para ela num piscar de olhos e pensei: longe. Que esteja longe. E o lugar mais longe que me ocorreu foi a casa dos outros.
+
+Alguma coisa se soltou dentro de mim, por baixo das costelas, com tanta força que precisei me virar para a parede. Fingi que procurava a caixa dos arqueiros. Era a terceira de cima para baixo. Contei as caixas. Contei de novo.
+
+— Inventou — eu disse para as caixas.
+
+— Na hora! E ficou ótimo, não ficou? "É coisa resolvida." A sua mãe me olhou com uma cara...
+
+— E agora?
+
+— Agora vou ter de escrever para alguém, na primavera, e pedir um nobre. A carta leva um ano para chegar. Depois a família pensa. Depois ele vem, coitado, e tem o deserto, as febres. — Balançou a cabeça. — Não sei se chega. É um rapaz delicado.
+
+— Como ele se chama?
+
+— Publius.
+
+— Publius de quê?
+
+— Eu ainda não tinha chegado aí.
+
+— Nemo — propus, e só então me virei, com a cara de sempre, ou com o que consegui juntar dela.
+
+Meu pai abriu a boca, encantado. Nemo, em latim, é "ninguém".
+
+— Publius Nemo! — berrou, e bateu na coxa, e as aparas voaram. — Ótima família! Muito antiga! O pai foi ninguém, o avô não foi ninguém...
+
+— É calvo.
+
+— Calvíssimo. E tem uma tosse.
+
+— Coleciona colheres.
+
+— Ishtar vai adorá-lo — disse ele, chorando. — Ela gosta de homem quieto.
+
+Demoramos para parar. Quando um conseguia, o outro dizia "colheres". Ele enxugou os olhos, e já estava tão escuro dentro da sala que só a janela tinha cor, um laranja que ia ficando roxo pelas beiradas.
+
+— Você respirou — comentou.
+
+— Hein?
+
+— Agora há pouco. Estava prendendo.
+
+— Quem ia fazer as contas da casa? — eu disse. — O senhor?
+
+— Íamos falir numa semana — concordou meu pai. Juntou as aparas do colo com a mão em concha e as jogou no braseiro, e a chama subiu e mostrou o rosto dele por um instante, inteiro, com o nariz que é o meu e a cicatriz que não é. Olhava para o fogo. Também não achei nada ali.
+
+— Por que Ishtar? — perguntei.
+
+— Por que o quê?
+
+— O nome. O meu é da mãe, é grego. O dela, de onde o senhor tirou?
+
+Ele se abaixou para pegar o cavalo, que tinha caído da mesa. Examinou a orelha quebrada, a que tinha sobrado, os cascos, um a um. O fogo comia as aparas com um barulhinho seco. Pensei que não tivesse me escutado e ia repetir a pergunta quando ele falou.
+
+— É de uma deusa — disse. — De lá, dos rios. Ela nasceu na estrada, a gente tinha acabado de passar.
+
+— Eu sei da deusa. Quero saber de onde o senhor tirou.
+
+— Ouvi numa rua. Alguém estava chamando. — Pôs o cavalo de pé na borda da mesa e tirou a mão devagar, para ver se ele parava. — Achei bonito.
+
+O cavalo parou.
+
+— Ela veio? — perguntei.
+
+— Quem?
+
+— A pessoa que chamavam.
+
+— Venha cá — disse meu pai. — Quero lhe mostrar uma coisa.
+
+Ajoelhou-se ao lado da mesa e passou os dedos por baixo da borda, na parte de trás, onde a areia é mais funda. Alguma coisa estalou. Saiu dali uma gaveta estreita, forrada de couro, que eu nunca tinha visto, e eu praticamente nasci debaixo daquela mesa.
+
+— Ishtar sabe disso?
+
+— Deve saber. Finge que não, por educação.
+
+Dentro havia um rolo pequeno, de seda clara, amarrado com uma fita que tinha sido branca. Ele limpou as mãos na túnica antes de pegá-lo. Abriu-o em cima da areia, bem embaixo da janela, no resto da luz, e pôs um soldado em cada ponta para segurar.
+
+A letra era horrível. Subia, descia, uns caracteres grandes, outros espremidos, com borrões onde o pincel tinha descansado demais. No fim, muito vermelho, muito nítido, estava o selo.
+
+— Ele mesmo escreveu — disse meu pai. — Já não aguentava o braço. Leia.
+
+Li. Dizia que a casa de Daqin ficaria de pé, com o seu portão, os seus soldados e as suas leis, fosse quem fosse que se sentasse no lugar dele. Dizia isso com as palavras do protocolo, e no meio do protocolo, numa coluna que não precisava estar ali, dizia que Titus de Daqin nunca lhe tinha pedido nada.
+
+— Ele está morto, pai — falei, com o maior cuidado que pude.
+
+— Ele está. Isto, não.
+
+— E o outro? Vai ler?
+
+— O Zhongying sabe o que é a palavra de um homem. Fala muito, bebe muito, rouba o que pode, mas sabe. Eu lhe dei a minha em cima daquela muralha, sem dizer nada, e ele nunca se esqueceu. — Alisou com o polegar uma dobra da seda. — Os nossos foram conquistados assim, André. Quer dizer, primeiro foi com a lança. Mas ficou por causa disto. Alguém prometeu ao avô do meu avô que o neto dele seria cidadão se largasse as armas. Escreveram numa placa de bronze. Podiam não ter cumprido, quem ia reclamar? E cumpriram. Eu sou a promessa. — Bateu no próprio peito com dois dedos. — Se eu não acreditar em papel, vou acreditar em quê?
+
+Eu não acreditava em papel. Acreditava nos quinhentos escudos da tarde e achava que o papel só valia porque eles faziam barulho. Mas olhei para ele, ajoelhado, com serragem na barba, segurando aquilo como se fosse um passarinho, e não disse.
+
+— É muito bonito — disse eu.
+
+— É, não é? — Ficou todo contente. Enrolou a seda, amarrou a fita e a guardou, e me fez abrir e fechar a gaveta três vezes, até aprender o jeito. — Se um dia precisar.
+
+Só quando me levantei foi que notei o tabuleiro. Estava em cima do baú do canto, meio escondido por um escudo, com as varetas ao lado. Não era nosso. As peças paravam no meio de uma partida.
+
+— De quem é a vez? — perguntei.
+
+Meu pai estava recolhendo os soldados da areia. Olhou por cima do ombro.
+
+— Dele — disse.
+
+Fechou a janela. Passou o braço pelo meu pescoço, me deu um beijo na cabeça, com força, como se fosse uma cabeçada, e me empurrou para a porta.
+
+— Vamos. Você precisa se pentear, e eu quero fazer uma coisa antes que chegue gente.
+
+O pátio de colunas estava irreconhecível. Luo Shun ia de lamparina em lamparina com a jarra, e atrás dele o escuro ia se abrindo em ouro, pedra por pedra. Meu pai me levou pela galeria até a terceira coluna, do lado do meu quarto, e apontou para a parede.
+
+— Botas.
+
+— Pai, eu tenho dezoito anos.
+
+— Botas.
+
+Tirei as botas. O chão estava morno. Encostei as costas na pedra, no meio daqueles riscos todos, os meus e os dela, com a cabeça para trás, o queixo reto, os calcanhares juntos; o corpo se lembrou sozinho. Ele pôs a palma da mão em cima do meu cabelo e apertou. Precisou levantar o braço. Antigamente ele se ajoelhava. Senti a faquinha passar por trás da minha orelha e o risco entrando na parede, num rangido que me desceu pelos dentes.
+
+— O senhor já fez um este ano. Em maio.
+
+— Calado — disse meu pai.
+
+Afastei-me para ver. Havia dois riscos novos, quase juntos. O de cima ficava um dedo mais alto.
+
+— Foi o cabelo — eu disse.
+
+— Cresceu.
+
+— Não cresci, eu não cresço desde os dezessete.
+
+— Cresceu — repetiu ele. Já estava abrindo o alfa com a ponta da faca, com a língua entre os dentes, caprichando.
+
+O barulho da faca atravessou o pátio de treino, subiu o muro e chegou do outro lado como um arranhão de gato, e Cao Cao, que estava de braços abertos diante do espelho, virou a cabeça para escutar.
+
+— O que será que eles estão fazendo agora? — disse.
+
+— Quem, pai?
+
+— Ninguém. Aperte aí.
+
+Cao Ang lhe prendia a faixa pelas costas. Já estava pronto havia muito tempo. A senhora Ding o tinha enfiado no manto verde bom, de festa, e lavado o cabelo dele duas vezes, por causa da palha, e ele cheirava a sabão e um pouco, ainda, a cavalo. Deu a última volta, conferiu o nó e veio para a frente ver o resultado. Olhou, e as sobrancelhas se juntaram.
+
+— É essa roupa?
+
+— O que tem?
+
+— É a do enterro do tio Bao.
+
+Cao Cao se examinou no bronze. Preto liso, sem bordado, mangas fundas. Nem a bolsinha de couro ele tinha posto.
+
+— É sóbria — disse. — Na minha idade, um homem deve ser sóbrio.
+
+— O senhor tem trinta e quatro anos.
+
+— É por isso que preciso de ajuda da roupa.
+
+O rapaz sorriu, sem certeza de que era para sorrir. Pela janela aberta entravam uma corneta, rodas de carruagem, a voz do velho dos dentes xingando alguém em duas línguas. O céu ainda tinha uma beirada clara, e as quatro torres dos romanos já estavam acesas. De onde Cao Cao estava, a mais próxima parecia nascer do seu próprio telhado.
+
+— Vai todo mundo — disse Cao Ang, com os olhos na janela. — Vi os cavalos de Gongsun Zan. São todos brancos, pai. Todos. E Sun Ce veio! E dizem que o chanceler também vem.
+
+— Dizem, não é?
+
+— Com a filha.
+
+— Ouvi quando ele se convidou. Foi muito bonito.
+
+(Do outro lado deste muro. Bêbado, sem ferro no corpo, com o pescoço de fora, rindo. São quarenta passos da minha cama.)
+
+Ergueu a mão para ajeitar o chapéu e a deixou parada no meio do caminho.
+
+(E à mesa de Titus.)
+
+Pensou nisso por mais algum tempo. No espelho, o homem de preto pensava também, com os olhos apertados, e quando enfim baixou a mão foi para coçar a barba, e o rosto dele já estava alegre.
+
+— O senhor está cantarolando — disse o filho.
+
+— Eu?
+
+— Desde que chegou da corte. Aconteceu alguma coisa boa?
+
+— Vi um menino de oito anos rir. Vi um velho de setenta engolir a barba. Vi seu amigo André mandar um exército inteiro dar um passo para trás. — Deu-lhe um peteleco no nariz. — Se um homem não canta num dia desses, vai cantar quando?
+
+Cao Ang riu. Tinha se aproximado da mesa e passava um dedo por cima de um embrulho comprido, de seda castanha, atado com muito capricho.
+
+— Não esqueça o presente do general.
+
+— Fica aí.
+
+— Mas o senhor passou o outono inteiro...
+
+— Não está pronto. — Cao Cao foi até lá, tomou-lhe o embrulho e o pesou nas mãos. Eram doze rolos de bambu, com a letra dele nas margens. — É o Sun Tzu. Copiei tudo, com os meus comentários, para ele parar de dizer que é um livro de provérbios. Falta um capítulo. Não se dá a um romano um livro sem o fim, ele devolve.
+
+— Qual falta?
+
+— O último. O dos espiões. — Tornou a pô-lo na mesa, no mesmo lugar, alinhado com a borda. — Amanhã eu termino.
+
+Puxou o rapaz pelo ombro, sentou-o no estrado e se instalou atrás dele. A fita de marfim estava torta. Desfez o coque, passou os dedos pelo cabelo ainda úmido e começou a prendê-lo outra vez. Tinha as mãos grossas e muito leves. Fazia aquilo mal desde que o menino tinha quatro anos, e nunca deixara que outra pessoa fizesse quando ele estava em casa.
+
+— Zixiu. Você vai na frente.
+
+— Sem o senhor?
+
+— Diga ao Titus que eu me atrasei.
+
+— Aconteceu alguma coisa?
+
+— Um velho amigo me prendeu.
+
+— Que amigo?
+
+— Um chato. Está fazendo anos e chora quando bebe. — Deu a volta com a fita. — Vou lá, enxugo o homem e apareço. Diga assim: "O meu pai pede desculpas. Um velho amigo o prendeu. Pede que guardem um pedaço de porco para ele, do lado da costela."
+
+— "Um velho amigo o prendeu" — repetiu Cao Ang, muito sério, mexendo os lábios. — "Do lado da costela."
+
+— Perfeito.
+
+— E se ele perguntar a que horas o senhor chega?
+
+— Diga que não me esperem para comer.
+
+— Mas o senhor vai.
+
+Tinha virado a cabeça para trás, com o coque pela metade, e olhava para ele de baixo para cima. Era o olhar da mãe, a que tinha morrido. Naquele rosto, tudo o que entrava ficava.
+
+— Alguma vez eu perdi uma festa? — disse Cao Cao.
+
+— Não, senhor.
+
+— Então vire para a frente.
+
+Apertou o nó. Ficou um pouco torto. Bateu duas vezes no ombro do filho para dizer que estava pronto, e o rapaz se levantou de um salto, foi até a porta, voltou, porque tinha se esquecido da reverência, fez a reverência, e outra vez da porta perguntou se podia ir pelo muro.
+
+— Com essa roupa? A sua mãe me mata.
+
+— Pelo portão é um jarro.
+
+— Diga ao Brocchus que hoje eu pago. — E, quando os passos já iam pelo corredor: — Zixiu!
+
+— Senhor?
+
+— Coma bem. Dance com alguém.
+
+— Sim, senhor!
+
+Ouviu-o descer correndo, falar com um cavalo, rir. Uma porta bateu. Cao Cao ficou sozinho com as duas lamparinas e o espelho. Tirou uma apara de unha da manga, corrigiu o chapéu. Ia para uma casa onde não o queriam, e lá, pelo que sabia daquela gente, o assunto seria triste. Experimentou uma cara triste. Puxou os cantos da boca para baixo, umedeceu os olhos, deixou cair os ombros.
+
+O homem do espelho parecia ter comido alguma coisa estragada.
+
+Tentou outra vez, e foi pior, e ele começou a rir, com a testa quase encostada no bronze.
+
+— Se você olhar mais uma vez para esse espelho — disse Guo Jia —, ele vai pedir a sua mão.
+
+— Que entre na fila.
+
+Eu estava bonito. Calças pretas, seda azul-noite com as nuvens de prata, e por cima a túnica vermelha, com o cinto da águia; os meus três povos, passados a ferro. Fengxiao tinha se deitado na minha cama com touca e tudo e comia uma romã da festa que ainda não tinha começado.
+
+— Você sabia — eu disse.
+
+— Sabia.
+
+— Nove dias.
+
+— Eu lhe disse para não se cortar. — Contou nos dedos vermelhos de suco. — Pensei em contar por três razões e não contei por uma.
+
+— Qual?
+
+— Prometi à sua irmã.
+
+— Ela o ameaçou?
+
+— Ela pediu "por favor". — Estremeceu. — Vamos. Já chegou gente que não é daqui, e quero vê-los tentar se deitar.
+
+Nunca vi festa igual, nem antes nem depois. As portas do salão tinham sido dobradas até desaparecer, e do fundo dele, dos divãs e das peles, até a última coluna do pátio, era tudo um lugar só, dourado, quente por baixo e gelado por cima, com fumaça de carne subindo reta para uma meia-lua muito limpa. O jantar de verdade seria mais tarde, no mosaico, com as mesas da minha irmã em volta do mar. Antes havia aquilo. Havia dois porcos inteiros, um javali, um carneiro no espeto que um homem da estepe virava sem deixar ninguém chegar perto; havia uvas em montes, pão branco e pão no vapor, peixe, caqui, queijo, que os convidados cheiravam e passavam adiante. Havia o velho órgão de água, que meu pai mandara abrir, bufando num canto, e na frente dele uma chinesa com uma cítara e um sírio com uma lira, que tinham passado meia hora tentando se entender e agora tocavam uma coisa que não era de lugar nenhum, e era ótima.
+
+E havia sessenta pessoas que tinham atravessado o mundo para olhar para mim.
+
+Os divãs foram o primeiro combate da noite. Ninguém tinha explicado aos convidados o que se fazia com eles. Um secretário de Gongsun Zan sentou-se na beirada, muito reto, com as mãos nos joelhos, e os pés não encostavam no chão. Dois oficiais do sul subiram num deles de joelhos, como numa esteira, e quase viraram. Yuan Shu, que era daqui, que já tinha visto aquilo dez vezes, deitou-se com um ar de grande naturalidade, no cotovelo errado, e ficou de costas para a comida. Vi quando ele percebeu. Continuou assim, com um sorriso fixo, tateando o ar por cima do ombro à procura de uma uva.
+
+— Gonglu — cumprimentei. — A casa agradece a visita.
+
+— An De. — Tinha uma voz de quem está sempre provando sopa fria. — Sempre tão... confortável, a sua casa.
+
+— Quer que eu o vire?
+
+— Estou perfeitamente bem.
+
+— O mar fica na outra parede — disse Fengxiao.
+
+Os nossos já estavam à vontade. Metade da centúria tinha folga, e a folga se apresentara inteira, de túnica limpa e cabelo molhado. Alguém errara a bandeja, e as taças boas da minha irmã, as de laca, tinham ido parar na mão deles; vi Ursus segurar uma pela asinha, com dois dedos, apavorado. Os generais bebiam nos copos do quartel, de lata, amassados, e um deles estava mostrando o seu a outro com muita admiração.
+
+Foi por causa das taças que a encontrei. Ishtar vinha da sala da minha mãe, de porta fechada desde que as visitas chegaram, porque era lá que estavam as moças, com as tias e as criadas, esperando a hora. Tinha trocado de roupa. O roxo era mais claro, com o ouro só na barra, e ela atravessava o pátio como se passasse por um campo de trigo, e as pessoas se abriam. Parou diante de Ursus, tirou-lhe a taça da mão e a contou.
+
+— Três a mais — disse ao passar por mim, sem mover o sorriso. — O chanceler, a filha e o conselheiro. Vou beber num balde. Por que você está com essa cara?
+
+Havia dois tios de Yuan Shu encostados na coluna, a um braço de nós, com as orelhas do tamanho de leques. Inclinei-me para o lado dela e falei como quem elogia os arranjos.
+
+— *Sponsus tuus Nemo vocatur.*  
+*O seu noivo se chama Ninguém.*
+
+Ela ajeitou a prega da minha manga. Levou bastante tempo naquela prega.
+
+— *Scio. Pater trabes spectabat.*  
+*Eu sei. O pai estava olhando para as vigas.*
+
+— *Et tacuisti?*  
+*E ficou calada?*
+
+— *Poenam merebas.*  
+*Você merecia o castigo.*
+
+Os dois tios sorriram para nós, comovidos. Uma família tão unida. Eu me lembrei da manga dela no salão, da fênix parada, um fio de ouro que não subia nem descia, e podia ter lhe dito que tinha visto. Não disse. Ela já ia longe, tomando taças de legionários.
+
+Fui achar Wenyuan onde eu esperava, de pé, com as costas numa coluna, ao lado da estátua de Marco Aurélio. Tinha posto uma roupa que não era armadura e parecia nu.
+
+— Você sabia — eu disse.
+
+— Eu tropecei.
+
+— Tropeçou. — Dei-lhe um copo. — E a lista?
+
+— Não está lá. Li Jue disse que ficou com o escrivão, e o escrivão volta amanhã. — Olhava o fundo do copo. — Não gostou que eu perguntasse.
+
+— Quando voltávamos do palácio, eles tinham feito um fogo. — Precisei beber antes do resto. — Com o carrinho dela, Wenyuan. A roda estava queimando.
+
+Ele não se mexeu. A música tinha ficado mais rápida, e em volta da fonte batiam palmas.
+
+— Eu disse que eles tirariam os cavaletes quando vissem o seu pai — falou.
+
+— Tiraram.
+
+— É.
+
+— Eu estava na fila. Não podia sair da fila.
+
+— Não podia.
+
+— A minha mãe vai mandar alguém à casa dela, amanhã cedo. Já tinha dito. — Era verdade, e me fez bem dizer. — Alguém com dinheiro e com um médico. Se ela estiver em casa, resolve-se.
+
+Wenyuan olhou para mim daquele jeito dele, como se eu fosse um cavalo que manca e ele ainda não soubesse de que pata.
+
+— Vou com quem ela mandar — disse. — Antes do treino.
+
+Não havia nada a fazer naquela noite. Bati com o copo no dele, bebemos, e do outro lado da água uma roda de homens explodiu num berro.
+
+Era Ma Teng. O senhor de Xiliang era comprido, ossudo, de bigode caído e pernas tortas de quem nasceu a cavalo, com um casaco de couro que devia ter atravessado três guerras, e tinha se sentado no chão, no meio dos legionários, assim que chegou. Não falava uma palavra de latim. Desafiara Ursus por gestos. Já ia no décimo primeiro copo, com catorze tombados à volta, porque ninguém sabia de quem eram os outros três. Bebia sem fechar os olhos. Entre um copo e outro, contava a Ursus, com muita emoção, no dialeto mais fechado da fronteira, a morte de uma égua.
+
+— E ela me olhou — dizia. — E me olhou, rapaz.
+
+— Ita vero — respondia Ursus, com lágrimas nos olhos. — Ita vero.
+
+— O que é que ele está dizendo? — perguntou-me Corvus.
+
+— Está contando da égua.
+
+— E o Ursus entende?
+
+— Entende melhor do que eu.
+
+A roda contava em duas línguas ao mesmo tempo. Doze. Treze. No décimo quarto, Ma Teng virou o copo, limpou o bigode e o pôs de boca para baixo no joelho, sem uma gota. Ursus bebeu o dele. Ficou um instante imóvel, com o olhar muito distante, de general em mármore. Levantou-se para anunciar alguma coisa. Deu um passo para trás, a borda da fonte o apanhou pelas panturrilhas, e o maior homem da centúria se foi inteiro para dentro da água, com os braços abertos, sem mudar de expressão.
+
+— Eu disse no açude — falou Corvus, para o céu. — Eu disse: não caia no açude.
+
+Quase morremos. Ma Teng, encharcado, subiu na borda, agarrou-o por uma orelha para que não se afogasse e o declarou seu irmão. Quando me viu, abriu os braços.
+
+— É você? O do gládio? — Beijou-me nas duas faces, com cheiro de cavalo, de couro e de vinho. — Homem! A cidade inteira já sabe! Na minha terra contam que você arriou as calças!
+
+— Contaram antes de o senhor sair de lá?
+
+— Notícia boa anda depressa! — E depois, com a boca na minha orelha, e já não parecia tão bêbado: — Ele vem mesmo?
+
+— Vem.
+
+— Hum — disse Ma Teng, e foi molhar a cabeça.
+
+Procurei o meu pai, para lhe contar de Ursus. Estava debaixo da galeria com um homem de ombros largos e capa vermelha, de barba curta, que comia uma costela de porco sem tirar os olhos dele. Dos dois lados do homem havia mais duas pessoas. Uma era um rapaz de olhos muito acesos, que, assim que me viu, derrubou o que tinha na mão.
+
+A outra era a moça da varanda.
+
+— ... e dizem que bebe — falava o homem para o meu pai. — Que bebe muito.
+
+— Bebe — disse meu pai.
+
+— E que deve dinheiro a meia cidade.
+
+— À cidade inteira. Os da outra metade têm vergonha de cobrar.
+
+— Hum. Dorme com mulher casada?
+
+— Não ultimamente.
+
+— Tem bom dente?
+
+— Pai — eu disse.
+
+— Tem ótimo dente — disse meu pai, felicíssimo. — André, este é o general Sun Jian. Estamos falando de você.
+
+— Percebi.
+
+Sun Jian me olhou dos pés à cabeça, sem pressa, e tornou a se virar para o meu pai. Sacudiu o osso na minha direção.
+
+— É grande. Mas grande não quer dizer nada, já perdi navio grande. O que eu quero saber é se ele aguenta mar ruim. Eu vim de Changsha até aqui, Titus, um mês de estrada, e vou ser franco. Tenho dez mil homens, e eles comem todo dia. Preciso do seu ouro. A minha filha é a melhor coisa que eu tenho, e não vou entregá-la a um enfeite. Ele briga?
+
+— General — eu disse.
+
+— Ou só fala?
+
+— General Sun.
+
+— Porque falar, eu ouvi que fala.
+
+Tomei-lhe a costela da mão.
+
+O rapaz prendeu a respiração. Sun Jian olhou a mão vazia, depois subiu os olhos até encontrar os meus. Tinha uma cara larga, aberta, com rugas de sol, e pela primeira vez desde que eu tinha chegado havia alguém em casa.
+
+— Eu estou aqui — falei. — Está vendo? Bem aqui. O senhor atravessou o império para me conhecer e já faz algum tempo que conversa com o meu pai. Vamos fazer uma aposta. Uma queda, agora, neste chão. Se eu o derrubar, o senhor fala comigo.
+
+— E se eu derrubar você?
+
+— Continua a falar com ele, e eu trago o vinho.
+
+Em volta de nós tinha se feito um silêncio pequeno, do tamanho da galeria. Meu pai olhou para o alto com cara de quem reza. Sun Jian me mediu outra vez. Então o rosto dele se rasgou num sorriso de orelha a orelha, ele abriu o broche, e a capa vermelha caiu nos braços da filha.
+
+— Este fala — disse. — Vamos ver o resto.
+
+Abriram a roda sem que ninguém pedisse. Alguém gritou que era o Tigre de Jiangdong, e em duas línguas começaram a apostar. Tirei a túnica e o cinto. A pedra estava molhada da água de Ursus.
+
+— O ombro direito — disse a moça, para o pai, num tom de quem lê uma carga. — Ele levou um corte ali. Protege quando se vira.
+
+Virei-me para ela.
+
+— Traidora.
+
+— Ainda não assinei nada — respondeu Sun Jiang.
+
+Sun Jian veio por baixo. Eu esperava força, e ele era rápido, muito mais do que um homem daquela largura tinha o direito de ser; entrou por dentro do meu braço, agarrou-me o cinto da calça, meteu a cabeça no meu ombro direito e me empurrou como se empurra um barco encalhado. Deslizei uns três passos na água. A luta que o meu pai me ensinou é grega, quase toda de quadril, e ninguém na China a espera. Deixei que ele me empurrasse, dei-lhe o corpo, girei e o carreguei nas costas. Os pés dele saíram do chão. Ouvi a roda gritar. Qualquer outro teria ido inteiro por cima, mas ele cresceu em convés: no ar, enganchou o tornozelo na minha perna, com uma maldade de marinheiro velho, e veio abaixo me levando junto. Não caímos. Fomos cambaleando, abraçados, resmungando, às cegas, ninguém mais mandando em ninguém, por entre duas colunas e para dentro do salão. Atrás de mim alguma coisa macia disse "ah, não".
+
+O divã virou. Foram conosco uma pele de leopardo, uma travessa de uvas e uma mesa de um pé só.
+
+Quando o mundo parou, eu estava deitado de costas, com Sun Jian atravessado no meu peito, e nenhum dos dois tinha tocado o chão. Tínhamos tocado Yuan Shu.
+
+— Saiam — disse uma voz fraca — de cima de mim.
+
+Sun Jian ria tanto que não conseguia se levantar. Rolou para o lado, ficou sentado no mármore com uma uva colada na testa e me estendeu a mão, e nos levantamos um ao outro.
+
+— Quem ganhou? — berrava Ma Teng lá de fora. — Quem ganhou?
+
+— Gonglu ficou por baixo — opinou Fengxiao. — Tecnicamente, perdeu ele.
+
+Recolhemos Yuan Shu, que foi embora mudar de roupa com uma dignidade terrível e a pele de leopardo ainda presa ao chapéu. Sun Jian me passou o braço pelos ombros. Tinha o supercílio inchando e estava radiante.
+
+— Rapaz, o que é que você bebe?
+
+— Isso é comigo?
+
+— É com você.
+
+— O que o senhor estiver bebendo.
+
+— Titus! — gritou ele. — Este serve!
+
+— Pergunte a ele — gritou meu pai de volta.
+
+— É verdade que você disse aquilo ao chanceler? — O rapaz de olhos acesos tinha furado a roda e estava plantado na minha frente, sem fôlego. Era Sun Ce. A última vez que eu o vira, ele batia no meu cotovelo; agora vinha quase até o ombro, e tinha posto na cintura uma faca do tamanho de uma espada. — Na cara dele? E que tem um leão? O senhor me mostra aquela pegada, a do quadril? Eu queria cortar o cabelo assim, mas o meu pai disse que me afoga.
+
+— E afogo — disse Sun Jian.
+
+— Eu já tenho quinze anos!
+
+— Catorze — disse meu pai.
+
+— Pela nossa conta são quinze!
+
+— Amanhã, no pátio de treino — prometi. — Venha cedo. Quer dizer, venha ao meio-dia.
+
+Ele ficou tão feliz que teve de sair correndo para contar a alguém. Sun Jian e meu pai já estavam sentados no chão, com um jarro entre os dois, desenhando rios com vinho no mármore. Voltei a vestir a túnica. Sun Jiang continuava no mesmo lugar, com a capa do pai dobrada no braço, e me via vestir. De perto era ainda mais alta. Tinha a pele tomada de sol, as mãos fortes e um calo no dedo médio, de arco. Não baixou os olhos. Costumam baixar.
+
+— Noventa e três — eu disse.
+
+— Como?
+
+— As filas. Eu a vi contar.
+
+— Noventa e três — confirmou ela. — E sobravam dois homens.
+
+— Eu era um dos dois.
+
+— Eu sei. O outro marchava melhor.
+
+— O outro é o meu pai. — Prendi o cinto. — Todas as famílias mandaram as filhas esperar lá dentro, atrás de uma porta fechada, para fazerem uma entrada bonita. A senhora não quis?
+
+— Quando compro um barco, não espero na sala até me trazerem um desenho. Vou ao cais.
+
+— E o que achou?
+
+Ela me olhou com toda a franqueza, primeiro os ombros, depois o resto, parou um momento no rosto, e a boca se curvou um pouco para um lado.
+
+— O casco é bom — disse. — Mas ainda não vi abaixo da linha d'água.
+
+Fiquei sem resposta. Não acontece com frequência. Ela inclinou a cabeça, satisfeita, e foi se sentar ao lado do pai, corrigindo com a ponta do dedo o curso de um dos rios. Eu continuava ali parado com a fivela na mão, com uma vontade enorme de rir. Do outro lado do pátio, a porta da minha mãe se abriu um palmo e tornou a se fechar.
+
+— Ele vem aqui? — ouvi Sun Jian dizer, noutro tom. — Hoje?
+
+— Convidou-se.
+
+— Você podia ter me avisado.
+
+— Aviso agora.
+
+O general molhou o dedo no vinho e não desenhou nada.
+
+— Há três anos, na campanha do oeste, eu disse ao comandante que cortasse a cabeça daquele homem — falou. — Tinha motivo e tinha testemunha. Ele achou que eu exagerava. Se eu soubesse, vinha com mais gente.
+
+— Por isso é que eu não disse — respondeu meu pai, e lhe encheu a taça. — Na minha casa ele janta. Você janta. Amanhã, cada um volta a ser o que é.
+
+— General Titus!
+
+Era Zixiu, que tinha acabado de chegar, muito penteado, com a fita torta. Fez a reverência a todo mundo, inclusive a uma estátua, e se plantou diante do meu pai com os braços ao longo do corpo.
+
+— O meu pai pede desculpas — recitou. — Um velho amigo o prendeu. Pede que guardem um pedaço de porco para ele, do lado da costela.
+
+— Que amigo?
+
+— Um chato. Está fazendo anos, e chora. — Zixiu pensou se tinha esquecido alguma coisa. — E disse que não o esperem para comer. Mas ele vem.
+
+— Mengde não perde uma festa — disse meu pai.
+
+— Foi o que ele falou!
+
+Meu pai se levantou, foi até o porco, cortou ele mesmo a parte da costela, com bastante pele, e mandou que a pusessem num prato perto do braseiro, coberta com outro, para não esfriar. Depois empurrou Zixiu para um banco e lhe pôs na mão um prato três vezes maior.
+
+De algum lugar para os lados do pátio de treino veio um som muito grave, comprido, que se sentia mais nos ossos do que nos ouvidos. Os cavalos se agitaram na rua. Um magistrado deixou cair a colher que lhe tinham dado.
+
+— O que foi isso?
+
+— O órgão — disse meu pai.
+
+— Mas o órgão está ali.
+
+— É o outro.
+
+Eu não sei a que altura fiquei bêbado. Não foi do vinho, ou não foi só. Era a noite, Ma Teng ensinando Corvus a imitar uma égua, o velho Gan Xu recitando para três oficiais do norte um poema que inventava na hora e que eles juravam conhecer desde pequenos, era Zixiu dançando, de verdade, com uma prima de alguém, contando os passos em voz alta. Era a mão de Sun Jiang batendo o compasso no joelho. Era saber que não existia nenhum Publius Nemo. Aquela porta fechada, com três moças atrás, eu a tinha posto depois de uma curva, e a curva ainda ia demorar um pouco. Fengxiao apareceu ao meu lado, com a touca ao contrário, me segurou pela gola e disse que tinha uma coisa muito importante para me comunicar.
+
+— Diga.
+
+— São três coisas.
+
+— Diga a primeira.
+
+— Esqueci. — Refletiu. — Vamos cantar.
+
+Subimos na borda da fonte. Ele se apoiava em mim, eu nele, e a coisa se equilibrava. O sírio e a moça da cítara olharam para nós, esperando. Nenhum de nós dois tinha combinado nada. Eu abri a boca e saiu a marcha da Segunda Legião, porque era o que eu tinha na cabeça desde de manhã. Os homens da centúria urraram. Batiam com as taças boas nas colunas. E Fengxiao, em vez de esperar que eu acabasse, entrou por cima com uma canção de taverna de Yingchuan, sobre um barqueiro que casa com a filha do peixe, numa língua que não tinha nada a ver com a minha, num tom que não era bem o meu, e com uma alegria que não era deste mundo.
+
+Era horrível. Não encaixava em lugar nenhum. Cantei a primeira frase, cheguei na nota comprida, a da minha vida inteira, a que não existe, segurei o fôlego por puro costume, e, naquele buraco, naquele espaço exato em que a legião toda já tinha posto o pé no chão, Fengxiao meteu um verso.
+
+Coube. Coube inteiro, até a última sílaba, e quando ele terminou a minha frase recomeçou no lugar certo.
+
+Olhamos um para o outro.
+
+— De novo! — disse ele.
+
+Fizemos de novo. A cítara entendeu primeiro, a lira logo depois. Eu marchava, parava, ele botava o barqueiro dele na pausa, eu marchava. Na terceira volta, os soldados cantavam comigo e os chineses com Fengxiao, e todo mundo esperava junto na nota, com a boca aberta, um instante de silêncio completo, para cair junto do outro lado. Ma Teng chorava. Ursus, de dentro da fonte, regia.
+
+— Está vendo? — Meu pai tinha agarrado Corvus pelos dois braços e o sacudia. Nunca o vi tão feliz. — Está vendo? Era para isso! A pausa era para isso!
+
+— Sim, general — disse Corvus.
+
+— Trinta anos!
+
+— Sim, general.
+
+Voltamos ao começo. Eram sessenta vozes, setenta, a casa inteira, até os da cozinha, na porta, com as mãos no avental. Vi Ishtar encostada numa coluna, com um copo de lata do quartel, e os lábios dela se moviam. Vi a moça dos remos cantando errado e com convicção. Batemos os pés, a frase subiu, subiu, chegou na nota, e nós dois abrimos os braços em cima da fonte, e o pátio todo prendeu a respiração.
+
+Esperei o verso de Fengxiao.
+
+Ele não entrou. Estava de boca aberta, sem som, olhando por cima da minha cabeça para a sala do mosaico. A cítara tinha parado. A pausa foi ficando, e ninguém caiu do outro lado. O silêncio vinha da frente da casa, de porta em porta, e quem chegava a ele se calava. Por trás dele, na rua, escutei cavalos. Muitos. Paravam todos ao mesmo tempo.
+
+— Bem — disse meu pai. Limpou a boca, enfiou a barra da túnica no cinto e me estendeu a mão para eu descer. — Chegou a visita.
+
+Fomos os dois. Atravessamos a sala, com as trinta e nove mesas em volta do mar e as lamparinas todas acesas para ninguém, e saímos para o frio. O açude estava preto. Na ponte, as nossas botas faziam um barulho que me pareceu alto. Os dois portões estavam abertos, e do lado de fora, sob as torres, vinte dos nossos de cada lado formavam o corredor, com o fogo escorrendo pelo aço, sem piscar. No fim do corredor havia uma carruagem de três cavalos e, atrás dela, ferro e pele de carneiro até onde a luz alcançava.
+
+Dong Zhuo saltou antes que ela parasse. Tinha posto uma seda limpa e penteado a barba. Vi-o levantar os olhos para o primeiro legionário, que era uma cabeça mais alto, e demorar neles um pouco; depois nos enxergou no portão e berrou o nome do meu pai para a rua inteira.
+
+— Trouxe carneiro! — anunciou. — E trouxe a minha menina!
+
+Virou-se e estendeu a mão para dentro da cortina, com o maior cuidado, a palma para cima.
+
+Eu já estava com o sorriso pronto. Senti, mais do que vi, que o meu pai tinha parado ao meu lado. Ele também sorria. Tinha a boca aberta para dizer alguma coisa, a bobagem que sempre diz às visitas, e ela não saiu. Olhava para o alto da carruagem. Fui ver o que era.
+
+Era uma moça de azul, um azul de gelo, com as mangas arregaçadas até os cotovelos numa noite em que todos nós soltávamos fumaça pela boca. Era branca como leite. Saltou para o chão sem precisar da mão do pai, mas a segurou assim mesmo, e olhou em volta, para as torres, o fogo, os homens de aço, para nós dois, encantada com tudo, rindo de alguma coisa que ele devia ter dito no caminho. Uma mecha tinha escapado do penteado. E, no alto do cabelo preto, um pouco torto, com as penas abertas e a cauda pendurada em fios que ainda balançavam do salto, estava o grampo de ouro em forma de fênix que eu tinha visto entrar por aquele mesmo portão tantas vezes, na cabeça de uma mulher que fechava os olhos para dar figos ao nosso leão.

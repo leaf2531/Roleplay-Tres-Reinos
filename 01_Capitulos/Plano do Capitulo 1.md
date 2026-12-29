@@ -6,7 +6,7 @@
 
 > **Mudança do jogador:** a história de Cao Cao é contada inteira, desde o plano, em paralelo com a rotina de André **antes** da tragédia. O objetivo é desenvolver melhor os personagens antes dos capítulos de fuga.
 >
-> **Texto oficial:** `Capitulo 1 - Aman.md`, da corte até logo depois do meio-dia. Ele vale sobre este plano. A continuação começa na cena da navalha e vai até as 18 horas.
+> **Texto oficial:** `Capitulo 1 - Aman.md`, da corte da manhã até **Dong Zhuo e Dong Xue chegarem à festa,** no domingo à noite. Ele vale sobre este plano. Falta a parte final.
 >
 > **Versão 4:** a noite das famílias passou da sexta para o **domingo,** na mesma hora do banquete de Wang Yun, e **Dong Zhuo vai beber em Daqin Di.** A casa continua caindo na sexta.
 >
@@ -36,7 +36,7 @@
   - **Dong Zhuo não exige nada de Titus neste dia.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
 
 ## As duas partes que faltam do domingo (decidido pelo jogador)
-**Segunda parte, do almoço até Dong Zhuo chegar ao portão**
+**Segunda parte, do almoço até Dong Zhuo chegar ao portão (escrita, já no texto oficial)**
 1. **O almoço em família,** no salão de banquetes. André come carne malpassada com pão e só bebe cerveja. Ishtar, peixe com especiarias da Índia e *dactyli* (tâmaras recheadas, passadas no sal e fritas no mel). Titus e Helena, porco à moda troiana (*porcus Troianus*). Cada um tem quem lhe sirva a taça, sem nome. O leão rouba carne. André brinca com as servas, Ishtar o repreende, ele faz piada, ela joga comida nele, e todos riem. Helena vê a mão dela no talher.
 2. **A armadura,** no quarto de André. Ishtar o ajuda a vestir, como sempre. O ciúme, "só estava mantendo as aparências", o beijo contra a parede. Titus entra logo depois. **Nem o leitor sabe se ele viu.**
 3. **O leão na saída:** leva o elmo de André pela crista. Depois espera no portão. Helena o leva para a casa dele e desabafa sobre os filhos.
@@ -81,6 +81,30 @@
 - **Titus** conta a piada do barbeiro quando está triste. Cao Ang percebeu.
 - **Naevius** está de botas novas.
 - **O recibo de Sextus** foi escrito por Ishtar com a letra do pai.
+
+### Do almoço à chegada de Dong Zhuo
+- **Titus pode ter visto o beijo.** Não assobiou, tirou pó do rosto de André e contou a piada do barbeiro. Ninguém sabe, nem o leitor. No almoço, revelou que viu Ishtar beber água escondida aos oito anos e nunca contou.
+- **A armadura:** quem arma André é Ishtar. O corte no queixo dele foi ela que fez.
+- **Catulus** é o nome do leão. Chegou de Loulan há sete anos, presente de um governador da Síria. Obedece em latim e em grego, porque foi Helena quem o criou. Está preso na casa dele, com quatro coxas de cordeiro, e já rugiu uma vez durante a festa. Titus disse que era o órgão.
+- **A fita preta de Helena** era da imperatriz He, para prender o cabelo. O leão ainda sente nela o cheiro da dona, que lhe dava figos de olhos fechados. **Dong Xue chega com o grampo da mesma mulher.**
+- **Helena** tem uma coisa que não conta a ninguém, nem ao leão.
+- **Na corte:** André fez o imperador rir com a história dos cavalos. Titus deu ao menino o cavalinho da mesa de areia, o "sexto cavalo". Li Ru guarda a theriaca pessoalmente e reparou que Ishtar respondeu no lugar do pai.
+- **A mentira dos 480 chegou.** Dong Zhuo falou em "até a lua encher". Gan Xu perdeu os dois jarros.
+- **Cao Cao perguntou a André** o que ele faria se a porta se fechasse. André respondeu que subiria a escada e abraçaria o chanceler, porque ninguém atira num homem que está agarrado nele. Cao Cao contou os degraus.
+- **Publius Nemo,** o noivo romano de Ishtar, não existe. Titus inventou, e agora André e Ishtar sabem.
+- **A resposta de Titus:** se André não quiser nenhuma, ele diz não às cinco. Com Dong Zhuo, isso custa, e ele não sabe quanto.
+- **O nome de Ishtar:** Titus o ouviu numa rua, alguém chamando. Desviou do resto.
+- **O rolo do imperador** fica numa gaveta secreta debaixo da borda da mesa de areia. André sabe abrir. O tabuleiro de Liu Hong está lá, parado na vez dele.
+- **Helena pediu** que os filhos partissem com Sextus. Titus prometeu que vão os quatro na primavera. André não sabe do pedido.
+- **A roda do carrinho** da senhora Geng foi queimada, e ela sumiu. A lista de Li Jue só sai na segunda. Zhang Liao vai com quem Helena mandar à casa dela, antes do treino.
+- **Cao Cao mentiu ao filho** e foi para a casa de Wang Yun de preto. Deixou em casa o presente de Titus: o *Sun Tzu* copiado por ele, doze rolos, sem o capítulo dos espiões. "Amanhã eu termino." Pediu porco do lado da costela, e o prato está coberto, perto do braseiro.
+- **Sun Jiang** contou as filas da marcha de uma varanda e não quis esperar com as outras. Trata André como barco: "o casco é bom".
+- **Sun Jian** lutou com André e gostou dele. Há três anos pediu a cabeça de Dong Zhuo ao comandante. Hoje janta com ele.
+- **Sun Ce** vai ao pátio de treino na segunda, ao meio-dia, a mesma hora da lança com Zhang Liao.
+- **Ma Teng** perguntou baixo se Dong Zhuo vinha mesmo.
+- **Yuan Shu** foi trocar de roupa. Yuan Zhen, a filha de Ma Teng e a irmã de Gongsun Zan esperam com Helena, de porta fechada. André não sabe de Yuan Zhen.
+- **As mesas** são 39. Ishtar bebe num copo de lata do quartel.
+- **A nota do assobio,** torta há trinta anos: o verso de Guo Jia cabe na pausa.
 
 ## Ideias para o domingo **[PROPOSTA]**
 *Só valem se aparecerem no capítulo.*
