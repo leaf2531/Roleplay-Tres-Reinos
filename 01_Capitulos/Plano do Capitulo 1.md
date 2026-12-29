@@ -36,12 +36,24 @@
   - **Dong Zhuo não exige nada de Titus neste dia.** Há 480 soldados do Império Romano na cidade, além dos 80 da casa. Ele espera.
 
 ## As duas partes que faltam do domingo (decidido pelo jogador)
-**Segunda parte, da navalha até Dong Zhuo chegar ao portão**
-1. A navalha, a marcha e a corte, às 14 horas.
-2. A volta para casa. Helena e Titus. Titus e André na mesa de areia, enquanto escurece.
-3. Cao Cao se arruma e fala com Cao Ang.
-4. **O começo da festa,** metade romana e metade chinesa: comida, vinho, música, bebedeira. As famílias já estão lá e se divertem, mas as moças ainda não foram apresentadas.
-5. **Dong Zhuo chega,** e a parte acaba ali.
+**Segunda parte, do almoço até Dong Zhuo chegar ao portão**
+1. **O almoço em família,** no salão de banquetes. André come carne malpassada com pão e só bebe cerveja. Ishtar, peixe com especiarias da Índia e *dactyli* (tâmaras recheadas, passadas no sal e fritas no mel). Titus e Helena, porco à moda troiana (*porcus Troianus*). Cada um tem quem lhe sirva a taça, sem nome. O leão rouba carne. André brinca com as servas, Ishtar o repreende, ele faz piada, ela joga comida nele, e todos riem. Helena vê a mão dela no talher.
+2. **A armadura,** no quarto de André. Ishtar o ajuda a vestir, como sempre. O ciúme, "só estava mantendo as aparências", o beijo contra a parede. Titus entra logo depois. **Nem o leitor sabe se ele viu.**
+3. **O leão na saída:** leva o elmo de André pela crista. Depois espera no portão. Helena o leva para a casa dele e desabafa sobre os filhos.
+4. **A marcha:** triunfo e ameaça educada ao mesmo tempo.
+5. **A corte.**
+   - Os 480 entram no palácio **totalmente armados.** Mostra a segurança do tratado e o poder de Roma. Ninguém ali chama aquilo de tributo.
+   - Titus só faz uma reverência educada, como há mais de vinte anos. Um eunuco diz ao imperador, ao ouvido, o que responder. André o faz rir.
+   - Yuan Kui fala mal de Titus, e Cao Cao cochicha a resposta por trás dele.
+   - Terminado o rito, Dong Zhuo se faz de velho irmão de guerra e se oferece, em tom de piada, como consorte de Ishtar. **Titus inventa na hora** que ela se casará com um nobre da cidade de Roma, e anuncia que André escolhe a noiva esta noite. **É assim que André descobre a festa.**
+   - Dong Zhuo fica cara a cara com André. A frase do gládio. Li Jue e Gao Shun já têm a mão na espada. Ele ri, convida-se para a festa e oferece a filha, com mais terra de dote do que qualquer governador.
+   - A mentira de Ishtar chega pela boca de Dong Zhuo.
+6. **A volta,** todos rindo da frase, até a roda do carrinho no fogo.
+7. **Helena e Titus:** ela pede que os filhos partam com Sextus. Ele recusa, com carinho.
+8. **Titus e André** na mesa de areia, enquanto escurece.
+9. **Cao Cao** se arruma e fala com Cao Ang.
+10. **O começo da festa:** Ma Teng contra um legionário na bebida; André e Guo Jia cantando; **Sun Jian com Titus e André, Sun Jiang ao lado do pai, sem timidez, e Sun Ce,** com 14 anos (15 pela conta chinesa). As outras pretendentes ainda não apareceram.
+11. **Dong Zhuo chega,** e a parte acaba ali.
 
 **Terceira parte, à noite**
 1. **Corta para Cao Cao,** que chega à casa de Wang Yun. Os ministros choram pela dinastia, ele ri e faz piada do luto, e é expulso.
