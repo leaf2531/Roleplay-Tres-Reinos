@@ -69,6 +69,7 @@
 11. **Cao Cao chega,** vê de longe, não se aproxima, entra em casa e vai dormir, já decidido.
 12. **Depois:** as quatro famílias saem respeitando André e reforçam o convite da coalizão. Zhang Liao pede desculpas e vai com Dong Zhuo; mais tarde, Li Ru começa a plantar nele a mentira do veneno. Ishtar chora com Helena. Titus acalma André.
 13. **Ir ou ficar.** Guo Jia parte nesta noite e aconselha a família a fazer o mesmo. Helena quer ir. Titus fica: eles são a voz do imperador de Roma, e ninguém ousaria. Ishtar convence a mãe de que o pai tem razão, mas aconselha o pai a entrar na coalizão.
+14. **André e Ishtar a sós, de madrugada** (pedido do jogador), depois da despedida de Guo Jia e antes de Sextus partir. Sem cena de sexo: é ela quem decide se quer ser tocada.
 
 **Detalhes decididos pelo jogador**
 - **A cena de Wang Yun** já está escrita pelo jogador, em falas. São **treze convidados,** e cada um bebe numa taça de ouro de Ishtar. Wang Yun bebe numa taça simples, da casa dele. A décima quarta fica com Cao Cao, e o guarda a derruba: **volta para Ishtar com a borda amassada.**
