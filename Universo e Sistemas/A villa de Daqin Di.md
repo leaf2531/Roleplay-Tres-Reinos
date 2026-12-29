@@ -2,7 +2,7 @@
 ### O Filho de Daqin — planta, cômodos e prompts de imagem
 *Estado de referência: outono de 189. Completa a ficha da embaixada. **[PROPOSTA]** marca o que é ideia do Claude.*
 
-> **Versão 2:** o terreno continua com 80 por 100 metros (decidido pelo jogador). A casa ficou mais luxuosa por dentro e ganhou torres, salão de banquetes, cofre, observatório e o leão. A vista aérea abaixo ainda é a antiga, sem as torres; vale a planta.
+> **Versão 2:** o terreno continua com 80 por 100 metros (decidido pelo jogador). A casa ficou mais luxuosa por dentro e ganhou torres, salão de banquetes, cofre, observatório e o leão. Na vista aérea há uma viela de cada lado da casa; **na história, os muros dos Cao e dos Yuan encostam no da villa,** como na planta.
 
 ![Daqin Di vista do sul](Daqin%20Di%20-%20vista%20aerea.png)
 
