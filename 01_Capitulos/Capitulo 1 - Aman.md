@@ -1022,7 +1022,7 @@ O rosto de Diao Chan foi ficando cor-de-rosa.
 
 — Doze senhores. Amigos antigos. Não me pergunte os nomes, você sabe que eu confundo os de barba branca.
 
-Eram cinquenta taças, pretas por fora e vermelhas por dentro, de duas asas, empilhadas de dez em dez na prateleira do meio. Ishtar foi tirando uma a uma e passando para ela, que esfregava cada uma com a manga, soprava e punha na caixa, com palha entre uma e outra.
+Eram cinquenta taças romanas de ouro puro, de duas asas, adornadas com joias em volta da borda, arrumadas de dez em dez na prateleira do meio. Ishtar foi tirando uma a uma e passando para ela, que esfregava cada uma com a manga, soprava e punha na caixa, com palha entre uma e outra.
 
 — Vai ser uma festa bonita — disse Ishtar.
 
@@ -1064,13 +1064,13 @@ Diao Chan tapou a boca com a manga, horrorizada, e por cima da seda os olhos ria
 
 — Tem catorze. Eu pedi treze.
 
-— Sempre quebra uma.
+— Sempre some uma.
 
 — E a sua festa?
 
 — Tenho outras — disse Ishtar.
 
-Não tinha. Cinquenta menos catorze eram trinta e seis, e os lugares, trinta e seis. Se alguém derrubasse uma, ela mesma beberia num copo de soldado. Mas um ministro do interior que lhe devesse catorze taças valia o incômodo, e ela o escreveu na coluna dos favores antes mesmo de fechar a tampa.
+Não tinha. Cinquenta menos catorze eram trinta e seis, e os lugares, trinta e seis. Se uma sumisse, ela mesma beberia num copo de soldado. Mas um ministro do interior que lhe devesse catorze taças de ouro valia o incômodo, e ela o escreveu na coluna dos favores antes mesmo de fechar a tampa.
 
 Diao Chan tirou da manga um embrulho de pano, amarrado com palha, e o pôs em cima da tabuinha.
 
@@ -3578,7 +3578,7 @@ Os divãs foram o primeiro combate da noite. Ninguém tinha explicado aos convid
 
 — O mar fica na outra parede — disse Fengxiao.
 
-Os nossos já estavam à vontade. Metade da centúria tinha folga, e a folga se apresentara inteira, de túnica limpa e cabelo molhado. Alguém errara a bandeja, e as taças boas da minha irmã, as de laca, tinham ido parar na mão deles; vi Ursus segurar uma pela asinha, com dois dedos, apavorado. Os generais bebiam nos copos do quartel, de lata, amassados, e um deles estava mostrando o seu a outro com muita admiração.
+Os nossos já estavam à vontade. Metade da centúria tinha folga, e a folga se apresentara inteira, de túnica limpa e cabelo molhado. Alguém errara a bandeja, e as taças boas da minha irmã, as de ouro com joias, tinham ido parar na mão deles; vi Ursus segurar uma pela asinha, com dois dedos, apavorado. Os generais bebiam nos copos do quartel, de lata, amassados, e um deles estava mostrando o seu a outro com muita admiração.
 
 Foi por causa das taças que a encontrei. Ishtar vinha da sala da minha mãe, de porta fechada desde que as visitas chegaram, porque era lá que estavam as moças, com as tias e as criadas, esperando a hora. Tinha trocado de roupa. O roxo era mais claro, com o ouro só na barra, e ela atravessava o pátio como se passasse por um campo de trigo, e as pessoas se abriam. Parou diante de Ursus, tirou-lhe a taça da mão e a contou.
 

@@ -81,7 +81,7 @@
 
 ## O que o texto oficial já estabeleceu
 - **André** acha que a festa é a despedida de Sextus. Falta um pedaço da barba, e todos viram menos ele.
-- **As taças:** eram cinquenta, Ishtar emprestou catorze a Diao Chan e ficou com trinta e seis, o número exato de lugares desta noite.
+- **As taças:** são romanas, de ouro puro, adornadas com joias (decidido pelo jogador). Eram cinquenta, Ishtar emprestou catorze a Diao Chan e ficou com trinta e seis, o número exato de lugares desta noite.
 - **O espião** é Luo Shun, que enche as lamparinas. Saiu para "comprar pavio" com a mentira dos 480 soldados: sete dias acampados, na estrada do oeste. Ishtar apostou dois jarros com Gan Xu que a mentira chega ao palácio antes da noite.
 - **O óleo da lâmpada:** Luo Shun reparou no quanto o quarto de Ishtar gasta. Helena respondeu que a filha tem medo do escuro.
 - **Quem sabe do romance,** segundo Helena: os dois, ela e Guo Jia. Chloe estava na sala, e Ishtar percebeu que ela também sabe.
