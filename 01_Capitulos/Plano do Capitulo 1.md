@@ -70,6 +70,15 @@
 12. **Depois:** as quatro famílias saem respeitando André e reforçam o convite da coalizão. Zhang Liao pede desculpas e vai com Dong Zhuo; mais tarde, Li Ru começa a plantar nele a mentira do veneno. Ishtar chora com Helena. Titus acalma André.
 13. **Ir ou ficar.** Guo Jia parte nesta noite e aconselha a família a fazer o mesmo. Helena quer ir. Titus fica: eles são a voz do imperador de Roma, e ninguém ousaria. Ishtar convence a mãe de que o pai tem razão, mas aconselha o pai a entrar na coalizão.
 
+**Detalhes decididos pelo jogador**
+- **Os dotes** (ver `Mapa da China - Tres Reinos.png`): Sun Jian, o porto de Ba Qiu, no lago Dong Ting. Ma Teng, os pastos de Wu Wei e a estrada das caravanas. Gongsun Zan, um castelo em You Bei Ping e 300 cavalos brancos. Yuan Shu, terras da família em Ru Nan. Dong Zhuo, **Xu Chang.**
+- **O cofre** é contado em terceira pessoa, com Ishtar. Dong Zhuo primeiro tenta seduzi-la com posses. Ela responde que está prometida a um nobre de Roma. Ele diz que é quase o imperador. Ela recusa, ele agarra, ela luta, e ele é mais forte.
+- **André mata um só,** de forma brutal. É isso que todos lembram, e não a técnica. Só Li Jue vê como ele luta de verdade, e não conta, por orgulho. Os outros mortos são entre os homens de Xiliang e os guardas de Sun Jian e Gongsun Zan.
+- **Guo Jia:** a cena do telhado passa para esta noite e vira a despedida.
+- **Dong Xue** não quer entender: grita que atacaram o pai dela e não olha para Ishtar.
+- **Sextus** vê o sangue na pedra ao amanhecer. Titus pede silêncio, e ele parte com os 480.
+- O leão e o grampo não têm papel na briga.
+
 ## O que o texto oficial já estabeleceu
 - **André** acha que a festa é a despedida de Sextus. Falta um pedaço da barba, e todos viram menos ele.
 - **As taças:** eram cinquenta, Ishtar emprestou catorze a Diao Chan e ficou com trinta e seis, o número exato de lugares desta noite.
@@ -137,7 +146,7 @@
 | **Domingo** | A corte de manhã; o banquete e a espada à noite | O despertar, a casa, o desfile, os presentes. À noite, as famílias e Dong Zhuo |
 | **Segunda** | O atentado, o espelho, a fuga a cavalo. Os portões se fecham antes de ele sair | Sextus parte. O treino com Zhang Liao e a briga do tigre. À noite, a notícia; Ishtar fica furiosa por não ter previsto |
 | **Terça** | Escondido na cidade. Retratos dele nas esquinas | A casa ao lado é revistada, e Cao Ang some. André não sabe do porão |
-| **Quarta** | Um dia de fome e de cálculo. O lobo aparece | O telhado com Guo Jia, vinho e as listas dele |
+| **Quarta** | Um dia de fome e de cálculo. O lobo aparece | Em aberto. A cena do telhado passou para o domingo, e Guo Jia já partiu |
 | **Quinta** | Consegue a carroça e o disfarce | Com os romanos já longe, Dong Zhuo exige que Titus o sirva, e Titus recusa. André e Ishtar a sós |
 | **Sexta** | De manhã, é pego no portão e fica preso o dia inteiro | À noite, um jantar comum **[PROPOSTA]**. Depois, os quatro cantam em latim |
 | **Sexta, meia-noite** | Chen Gong o interroga, os dois juram irmandade e fogem. *Como* escapam fica para a narrativa | A queda: `Universo e Sistemas/A noite da queda.md` |
@@ -148,6 +157,6 @@
 
 ## O que não pode faltar
 - André e Zhang Liao treinando, com a briga do tigre.
-- O telhado com Guo Jia.
+- O telhado com Guo Jia, no domingo, como despedida.
 - André e Ishtar a sós.
 - Os quatro cantando em latim.
