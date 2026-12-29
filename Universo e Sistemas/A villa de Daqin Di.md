@@ -53,6 +53,48 @@
 - **Os quartos dos escravos:** bons, limpos e trancados à noite. Na noite do fogo, alguém tem de se lembrar dessa porta.
 - Celeiro, poço, forja, oficinas e enfermaria.
 
+## 5b. A pedra (decidido pelo jogador)
+- **Em Luoyang se constrói com madeira.** Pedra é para muro, base e túmulo. Uma casa de pedra onde gente viva dorme é coisa que ninguém ali tinha visto. Os mais velhos dizem que Titus mora num mausoléu.
+- **Colunas gregas** de mármore branco, com folhas de acanto no alto. Piso de mármore, paredes de pedra e reboco, telha vermelha.
+- **De onde veio [PROPOSTA]:** a pedra branca é da região, cortada por pedreiros romanos. Os mármores de cor, verde, amarelo e púrpura, vieram de navio, em placas finas.
+- **Quando Luoyang queimar, a pedra da villa é a única que fica de pé.** A frente chinesa, de madeira, some no fogo. Sobra só Roma, no meio das cinzas.
+  - **[PROPOSTA]** Depois do incêndio, Sun Jian entra na cidade vazia e encontra aquela casa inteira. É a sala onde ele tinha oferecido a filha.
+
+## 5c. A decoração
+**Pedra e metal**
+- Estátuas de mármore pintadas, com pele, cabelo e olhos de cor. Os chineses se assustam, porque parecem gente parada no escuro.
+- Bustos de Júlio César, Marco Aurélio e Alexandre. Lâmpadas altas de bronze, braseiros com pés de leão, um grande espelho de prata.
+- Paredes pintadas com jardins, mar e janelas falsas. Yuan Shu já tentou olhar por uma delas **[PROPOSTA]**.
+
+**Peles:** tigre, urso, leopardo, lobo do norte, zebra e um couro de crocodilo inteiro.
+
+**Móveis romanos:** divãs, cadeiras dobráveis, mesas de um pé só, camas altas, baús com tranca. Numa terra em que todos se sentam no chão, o convidado nunca sabe onde pôr as pernas.
+
+**Vidro:** janelas de vidro nos banhos e no salão de banquetes. Do lado de dentro se vê a neve cair sem sentir frio.
+
+## 5d. A mesa
+| De onde | O que se come e se bebe |
+|---|---|
+| **Itália e Grécia** | Vinho de uva, azeite, azeitonas, queijo, pão branco |
+| **Síria e Egito** | Tâmaras, figos, romãs, mel com especiarias, cerveja |
+| **Hispânia** | *Garum*, o molho de peixe fermentado. Os Yuan reclamam do cheiro por cima do muro **[PROPOSTA]** |
+| **Germânia e norte** | Hidromel, javali, carne defumada |
+| **Índia** | Pimenta, gengibre, arroz perfumado |
+| **Estepe** | Leite de égua fermentado, carneiro na brasa |
+| **China** | Peixe no vapor, bolos de trigo, caqui, vinho de painço quente |
+
+- O vinho de uva é raro e caríssimo entre os chineses. Em Daqin Di, serve-se em jarros.
+
+## 5e. As excentricidades [PROPOSTA]
+- **As máscaras de cera:** num armário aberto, junto do pátio, ficam os rostos dos antepassados de Titus, moldados em vida. As famílias romanas antigas faziam isso. Para os chineses, que guardam nomes em tábuas, são cabeças. Na noite da queda, a cera derrete.
+- **O papagaio:** verde, da Índia. Titus lhe ensinou a piada do barbeiro, e ele responde *"Tacens!"* ("Calado!") quando alguém entra. Pode sobreviver a todos.
+- ***Cave leonem*:** "cuidado com o leão", em mosaico, na soleira do pátio de treino. Em latim, para o visitante descobrir tarde.
+- **A latrina de mármore:** oito assentos lado a lado, com água corrente por baixo. Os romanos conversam ali. Nenhum nobre chinês conseguiu usá-la acompanhado, menos Cao Cao.
+- **O órgão de água:** tubos de bronze que tocam com a força da água. Ouve-se na rua, e no bairro dizem que é o leão.
+- **O teto que chove:** no auge da festa, um pano se abre e caem pétalas e água perfumada sobre a mesa.
+- **O vinho com neve:** guardada num poço fundo, com palha, desde o inverno.
+- **A parede riscada:** atrás de uma coluna, a altura de André e de Ishtar, ano a ano. A marca de Ishtar é mais alta que a dele até os treze anos dele. A última é deste ano.
+
 ## 6. Os vizinhos
 - **A oeste, a casa dos Cao.** Cao Ang e André pulavam aquele muro quando crianças.
 - **A leste, a casa dos Yuan.** Eles ouvem tudo o que acontece do outro lado.
@@ -139,7 +181,7 @@ Avoid: museum labels, glass display cases, modern lighting, red lanterns, fantas
 ```
 Photorealistic photograph of the inner courtyard of a Roman house, at dusk, autumn of the year 189. Deep blue sky, warm light from oil lamps between the columns.
 
-SPACE: a rectangular colonnaded courtyard, 17 meters wide and 23 meters long, surrounded by plain white stone columns about 4 meters tall that hold a sloping terracotta tile roof. In the center, a round stone fountain 5 meters across with a thin jet of water. Low clipped plants around it. Walls painted in deep Pompeian red with simple landscape frescoes, flagstone floor. Doors of private rooms open onto the covered walkway, and two windows face each other across the courtyard, both lit from inside by a single lamp.
+SPACE: a rectangular colonnaded courtyard, 17 meters wide and 23 meters long, surrounded by white marble Greek columns with carved acanthus-leaf capitals, about 4 meters tall, that hold a sloping terracotta tile roof. The walls are solid cut stone and plaster. Painted marble statues with lifelike skin and eyes stand between some of the columns. In the center, a round stone fountain 5 meters across with a thin jet of water. Low clipped plants around it. Walls painted in deep Pompeian red with simple landscape frescoes, flagstone floor. Doors of private rooms open onto the covered walkway, and two windows face each other across the courtyard, both lit from inside by a single lamp.
 
 PEOPLE FOR SCALE: two servants in simple tunics, 1.8 meters tall, set a low table with bread, grapes, roast meat and a tall wine jar for four people. The columns are more than twice their height.
 
@@ -248,9 +290,9 @@ Avoid: chairs, high tables, candles, red paper lanterns, curved Ming or Qing dec
 ```
 Photorealistic night photograph of a feast that is half Roman and half Chinese, inside the Roman house of the embassy in Luoyang, late autumn of the year 189. Horizontal 3:2 format, seen from one corner of the courtyard.
 
-SPACE: a courtyard 17 meters wide and 23 meters long with white stone columns 4 meters tall on all sides and a round fountain in the middle. On the far side, tall folding doors stand wide open and join the courtyard to a Roman banquet hall 17 meters wide, with Pompeian red walls painted with garden scenes and a marble floor. Hot air rises through the floor and turns to thin mist where it meets the cold night.
+SPACE: a courtyard 17 meters wide and 23 meters long with white marble Greek columns with carved acanthus-leaf capitals, 4 meters tall, on all sides and a round fountain in the middle. Painted marble statues with lifelike skin and eyes stand among the guests. On the far side, tall folding doors stand wide open and join the courtyard to a Roman banquet hall 17 meters wide, with Pompeian red walls painted with garden scenes, a floor of green, yellow and purple marble, bronze lamps on lion feet, and tiger, bear and leopard skins thrown over the couches. Hot air rises through the floor and turns to thin mist where it meets the cold night.
 
-THE FEAST: Roman dining couches with cushions in the hall, low lacquered Chinese tables along the colonnade. Two whole roasted pigs, mountains of grapes, flat bread, steamed fish, bronze wine vessels next to Roman glass jugs. Bronze braziers glow between the columns.
+THE FEAST: Roman dining couches with cushions in the hall, low lacquered Chinese tables along the colonnade. Food from the whole known world: two whole roasted pigs, a wild boar, lamb on skewers, mountains of grapes, pomegranates and dates, olives, cheese, white bread, steamed fish, wheat buns, persimmons, bronze Chinese wine vessels next to Roman glass jugs of red wine cooled with snow. Bronze braziers glow between the columns.
 
 THE GUESTS: about sixty people. Han dynasty lords with silk robes and black caps, already red from the wine, one of them trying to lie down on a Roman couch without dignity. Off-duty legionaries laugh with a frontier general in a drinking contest. Two musicians face each other, a Chinese woman with a long seven-string zither and an old Roman with a lyre, trying to play the same song. A few couples and friends dance around the fountain.
 
@@ -326,4 +368,22 @@ DETAILS: scratches on one of the columns, a chewed bone, tufts of golden hair on
 SCALE: the lion is 2.7 meters long with the tail and 1.15 meters tall at the shoulder; people are 1.75 meters tall.
 
 Avoid: roaring pose, cage, chains, thin or sad animal, circus look, fantasy size, blood, cartoon style, text.
+```
+
+### 7.17 A casa romana depois do incêndio de Luoyang
+*Para o futuro da história. Anexar a vista aérea nova.*
+```
+Use the attached image as the exact reference for the Roman house.
+
+Photorealistic wide photograph, horizontal 3:2 format, early spring morning in Luoyang, Han dynasty China, some time after the whole city was burned. Cold grey light, thin snow mixed with ash, total silence.
+
+SUBJECT: in the middle of an endless black field of charred beams, broken grey tiles and ash, where a capital of wooden houses used to be, one single house still stands: a white stone Roman house with marble Greek columns and part of its terracotta roof. Soot runs up the walls like black flames, some columns are cracked, the fountain is dry and full of ash. The Chinese front hall of the same estate is completely gone: only its stone platform and a huge Roman floor mosaic of the known world remain, open to the sky, half covered by snow.
+
+THE PERSON: a broad-shouldered Chinese general from the south, seen from behind, in worn dark teal armor with a red headcloth, stands alone on the mosaic with his helmet in his hand. A few of his soldiers wait far behind him and do not come closer.
+
+BACKGROUND: burned city walls, the broken black outline of the imperial palace, crows, no smoke, nobody else.
+
+SCALE: the general is 1.78 meters tall, the columns are 4 meters tall.
+
+Avoid: active fire, corpses, dramatic red sky, ancient tourist ruins, green plants growing on the stone, fantasy, cartoon style, text.
 ```

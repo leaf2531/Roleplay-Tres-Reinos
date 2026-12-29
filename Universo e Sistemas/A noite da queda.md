@@ -35,6 +35,7 @@
 - Já de longe, vê os pais serem golpeados e deixados no fogo. Acredita que morreram, e não pode contar a Ishtar.
 
 ## 7. O que isso muda
+- **A casa fica de pé.** O fogo daquela noite come a madeira e poupa a pedra. É por isso que Ishtar consegue mostrar a Sextus "uma casa em obras", e é por isso que, quando Luoyang inteira queimar, a parte romana é a única que resta (decidido pelo jogador).
 - **André é um homem morto para todo mundo.** O rapaz que corrige quem erra o nome dele não pode dizer o próprio nome.
 - **Zhang Liao** passa a ser conhecido como o homem que matou o próprio irmão de armas. Guarda a verdade e a fama ao mesmo tempo.
 - **Só Ishtar e Zhang Liao** sabem que André vive. Os soldados que viram a cena morrem naquela mesma noite, na luta com a centúria.
