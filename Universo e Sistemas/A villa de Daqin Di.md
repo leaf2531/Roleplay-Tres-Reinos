@@ -85,15 +85,18 @@
 
 - O vinho de uva é raro e caríssimo entre os chineses. Em Daqin Di, serve-se em jarros.
 
-## 5e. As excentricidades [PROPOSTA]
+## 5e. A parede riscada (decidido pelo jogador)
+- Atrás de uma coluna do pátio, Titus riscou na pedra a altura de André e de Ishtar, ano a ano.
+- **[PROPOSTA]** A marca de Ishtar fica acima da dele até os treze anos de André. A última é deste ano.
+- É a coisa mais comum da casa, e a pedra a guarda. Quando Luoyang queimar, os riscos continuam lá.
+
+## 5f. As excentricidades [PROPOSTA]
 - **As máscaras de cera:** num armário aberto, junto do pátio, ficam os rostos dos antepassados de Titus, moldados em vida. As famílias romanas antigas faziam isso. Para os chineses, que guardam nomes em tábuas, são cabeças. Na noite da queda, a cera derrete.
-- **O papagaio:** verde, da Índia. Titus lhe ensinou a piada do barbeiro, e ele responde *"Tacens!"* ("Calado!") quando alguém entra. Pode sobreviver a todos.
 - ***Cave leonem*:** "cuidado com o leão", em mosaico, na soleira do pátio de treino. Em latim, para o visitante descobrir tarde.
 - **A latrina de mármore:** oito assentos lado a lado, com água corrente por baixo. Os romanos conversam ali. Nenhum nobre chinês conseguiu usá-la acompanhado, menos Cao Cao.
 - **O órgão de água:** tubos de bronze que tocam com a força da água. Ouve-se na rua, e no bairro dizem que é o leão.
 - **O teto que chove:** no auge da festa, um pano se abre e caem pétalas e água perfumada sobre a mesa.
 - **O vinho com neve:** guardada num poço fundo, com palha, desde o inverno.
-- **A parede riscada:** atrás de uma coluna, a altura de André e de Ishtar, ano a ano. A marca de Ishtar é mais alta que a dele até os treze anos dele. A última é deste ano.
 
 ## 6. Os vizinhos
 - **A oeste, a casa dos Cao.** Cao Ang e André pulavam aquele muro quando crianças.
