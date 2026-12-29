@@ -55,17 +55,20 @@
 10. **O começo da festa:** Ma Teng contra um legionário na bebida; André e Guo Jia cantando; **Sun Jian com Titus e André, Sun Jiang ao lado do pai, sem timidez, e Sun Ce,** com 14 anos (15 pela conta chinesa). As outras pretendentes ainda não apareceram.
 11. **Dong Zhuo chega,** e a parte acaba ali.
 
-**Terceira parte, à noite**
-1. **Corta para Cao Cao,** que chega à casa de Wang Yun. Os ministros choram pela dinastia, ele ri e faz piada do luto, e é expulso.
-2. Do lado de fora, um servo de Wang Yun pede que ele espere num cômodo. É lá que ele vê a **adaga das sete estrelas.**
-3. Wang Yun aparece. Cao Cao pede a adaga para matar Dong Zhuo.
-4. **Volta para a festa.** As pretendentes são apresentadas, uma a uma, com muita atmosfera:
-   - **Sun Jian,** governador de Changsha, no sul, descendente de Sun Tzu, apresenta a filha, Sun Jiang.
-   - **Gongsun Zan,** que governa o norte e a Coreia, apresenta a irmã.
-   - **Ma Teng,** que governa o oeste, além de Xiliang, apresenta a filha.
-   - **Yuan Shu** apresenta a prima, Yuan Zhen.
-   - **Dong Zhuo** apresenta a filha, Dong Xue.
-- Vieram de muito longe por uma chance de aliança com a família de Daqin, a mais rica em ouro da China.
+**Terceira parte, à noite (decidido pelo jogador)**
+1. **Cao Cao na casa de Wang Yun,** até receber a adaga das sete estrelas. **O jogador narra esta cena inteira.**
+2. **Volta para a festa.** Sun Jian pede em segredo a ajuda de Titus para a coalizão contra Dong Zhuo: ouro e as legiões de Loulan. Titus recusa. Ishtar ouve escondida.
+3. **Os cinco pais apresentam as filhas** e os dotes: terras, cidades, castelos. Sun Jian (Sun Jiang), Ma Teng (a filha), Gongsun Zan (a irmã), Yuan Shu (Yuan Zhen), Dong Zhuo (Dong Xue). **Dong Zhuo oferece mais que todos: a grande cidade de Xu Chang.**
+4. **André responde** que vai pensar em cada proposta, conversar com a família e responder em poucos dias.
+5. **O cofre.** Dong Zhuo, bêbado, pede para vê-lo. Titus deixa para mais tarde. Ele insiste e pede que Ishtar o leve. Lá embaixo, tenta forçá-la. **A cena é gráfica e tem de dar nojo:** é violência, e o leitor precisa dar toda a razão à fúria de André.
+6. **André** foi buscar mais cerveja na adega e ouve a irmã. Arranca Dong Zhuo de cima dela, bate nele com fúria, arrasta-o como um saco até o pátio, xingando, e o afoga na fonte.
+7. **Os guerreiros de Xiliang** partem para cima. André puxa a espada do próprio Dong Zhuo e mata o primeiro. Vira confusão. Os homens de Sun Jian e de Gongsun Zan ficam contra os de Xiliang.
+8. **A trombeta.** Os legionários cercam o pátio, e todos param. Li Jue continua. **O duelo dele com André** é coreografado, com mesas, vinho e um jarro quebrado na cabeça.
+9. Dong Zhuo se levanta, com a ajuda da filha e de Li Ru, e manda matar todos. A parede de escudos avança dos quatro lados. **Gao Shun ordena que baixem as armas,** e Li Ru o aconselha a parar. André desarma Li Jue.
+10. **Dong Zhuo acusa Ishtar** de ter se oferecido. **Titus o põe para fora com as próprias mãos** e diz que ele nunca mais pisa ali. Precisa segurar André, que grita que ele durma de olho aberto. Dong Zhuo jura vingança.
+11. **Cao Cao chega,** vê de longe, não se aproxima, entra em casa e vai dormir, já decidido.
+12. **Depois:** as quatro famílias saem respeitando André e reforçam o convite da coalizão. Zhang Liao pede desculpas e vai com Dong Zhuo; mais tarde, Li Ru começa a plantar nele a mentira do veneno. Ishtar chora com Helena. Titus acalma André.
+13. **Ir ou ficar.** Guo Jia parte nesta noite e aconselha a família a fazer o mesmo. Helena quer ir. Titus fica: eles são a voz do imperador de Roma, e ninguém ousaria. Ishtar convence a mãe de que o pai tem razão, mas aconselha o pai a entrar na coalizão.
 
 ## O que o texto oficial já estabeleceu
 - **André** acha que a festa é a despedida de Sextus. Falta um pedaço da barba, e todos viram menos ele.

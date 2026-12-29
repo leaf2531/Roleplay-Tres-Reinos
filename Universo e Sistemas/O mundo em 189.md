@@ -4,6 +4,13 @@
 
 ![Mapa do mundo em 189](Mapa%20do%20mundo%20-%20189.png)
 
+### O mapa da China
+![Mapa da China](Mapa%20da%20China%20-%20Tres%20Reinos.png)
+*Para os primeiros capítulos: cidades, passos, rios e batalhas do romance. Enviado pelo jogador.*
+- **Serve para** distâncias e vizinhanças dentro da China. Fora dela, vale o mapa do mundo.
+- **As divisas de Wei, Shu e Wu ainda não existem em 189.** Só a posição das cidades conta.
+- **Xu Chang** aparece no centro, a sudeste de Luoyang, em Yingchuan. Em 189, o povo a chama só de Xu.
+
 ## 1. A regra
 Este não é o mundo real. O passado foi outro, e as potências são maiores, mais antigas ou mais avançadas do que na nossa história.
 - **Dentro da China**, o *Romance dos Três Reinos* acontece como no livro, até André e Ishtar interferirem.
