@@ -40,7 +40,7 @@
 - **Com o André:** mestre e melhor amigo.
 - **Como fala:** soldado que virou avô cedo demais. Frases curtas, palavrão em latim, piada ruim repetida. Quando fica sério, todos param.
 - **Como luta, aos 63 anos:** escudo, passo curto, nada sobrando. Gasta metade do esforço dos jovens e mata o dobro. André vê nele o que ainda não sabe fazer.
-- **O peso que esconde:** o saque de Selêucia, em 165. A cidade abriu os portões aos romanos e foi destruída mesmo assim. Ele estava lá. Nunca contou ao filho.
+- **O peso que esconde:** o saque de Selêucia, em 165. A cidade abriu os portões aos romanos e foi destruída mesmo assim. Ele estava lá. Conta a Ishtar na madrugada de segunda, no Capítulo 1, e André ouve escondido (decidido pelo jogador). **[PROPOSTA]** O nome dela vem dessa cidade: numa rua de Selêucia, uma mulher chamava a filha por esse nome, e a menina não respondeu.
 - **O que teme:** viu a crueldade do André, se reconhece nela e se culpa em silêncio. Contou a Helena, nunca ao filho.
 - **Os defeitos:**
   - **Confia demais na palavra dos homens.** Vem de uma origem nobre: foi confiando na boa vontade de Roma que povos conquistados, como a família dele, chegaram a cidadãos. Para ele, a palavra dada sempre funcionou. Um tratado o fez parar em Dunhuang, e um tratado o faz ficar em Luoyang.

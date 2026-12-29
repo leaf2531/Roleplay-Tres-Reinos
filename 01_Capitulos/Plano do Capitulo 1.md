@@ -69,7 +69,12 @@
 11. **Cao Cao chega,** vê de longe, não se aproxima, entra em casa e vai dormir, já decidido.
 12. **Depois:** as quatro famílias saem respeitando André e reforçam o convite da coalizão. Zhang Liao pede desculpas e vai com Dong Zhuo; mais tarde, Li Ru começa a plantar nele a mentira do veneno. Ishtar chora com Helena. Titus acalma André.
 13. **Ir ou ficar.** Guo Jia parte nesta noite e aconselha a família a fazer o mesmo. Helena quer ir. Titus fica: eles são a voz do imperador de Roma, e ninguém ousaria. Ishtar convence a mãe de que o pai tem razão, mas aconselha o pai a entrar na coalizão.
-14. **André e Ishtar a sós, de madrugada** (pedido do jogador), depois da despedida de Guo Jia e antes de Sextus partir. Sem cena de sexo: é ela quem decide se quer ser tocada.
+14. **André e Ishtar a sós, de madrugada** (pedido do jogador), depois de Li Ru e antes de Sextus partir. No quarto dela, e é ela quem o chama.
+    - **O abraço,** sem palavras. André matou duas vezes na vida, e as duas foram por ela.
+    - **Ishtar se define aqui:** raiva e vingança, frieza, medo, e frieza de novo. Fala da superioridade de Roma e do sangue deles. O plano dela: entrar na coalizão, derrubar Dong Zhuo e, depois, governar a China como província romana, ela no trono e ele na guerra. **Só André ouve, e ri.**
+    - Um beijo longo, por escolha dela. Titus bate à porta, e André se esconde no guarda-roupa.
+    - **Titus e Ishtar:** ele pede desculpas. Ela diz que aquilo jamais aconteceria em Roma, e **ele conta sobre Selêucia pela primeira vez.** O nome dela vem de lá. Ela não muda de ideia: bárbaros se tratam com barbárie. Ele se orgulha dela, promete que ela nunca mais verá aquele homem e recusa a coalizão, com dureza. Repara nas duas taças.
+    - **André ouviu tudo.** Depois, os dois fazem amor.
 
 **Detalhes decididos pelo jogador**
 - **A cena de Wang Yun** já está escrita pelo jogador, em falas. São **treze convidados,** e cada um bebe numa taça de ouro de Ishtar. Wang Yun bebe numa taça simples, da casa dele. A décima quarta fica com Cao Cao, e o guarda a derruba: **volta para Ishtar com a borda amassada.**
