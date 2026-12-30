@@ -110,7 +110,14 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 - Negocia a própria vida com Dong Zhuo e vira conselheira dele.
 - Sabe o segredo de Cao Cao (3.7).
 
-**Rumo pretendido, a acontecer na narrativa**
+**Rumo pretendido, a acontecer na narrativa (ampliado pelo jogador, dezembro de 2026)**
+1. **Antes da queda:** guarda as cartas de lealdade da corte, descobre o segredo de Wang Yun e começa a esconder ouro.
+2. **Prisioneira:** é levada a Dong Zhuo, que quer abusar dela. **Desta vez, ela o para com palavras.** Explica por que é intocável: a situação da China, os inimigos dele, a ameaça de Roma. Conta da coalizão, e ele reforça Hulao antes do tempo.
+3. **A embaixadora:** com os pais presos, Dong Zhuo precisa de alguém que escreva a Roma e receba o ouro. É dela a ideia de **fingir a morte da família, com enterros falsos,** para explicar por que é sempre ela quem recebe Sextus.
+4. **André:** ela avisa que, perto dele, Sun Tzu não é ninguém, e que só ela pode pará-lo. Lu Bu ri. Depois volta derrotado de uma frente por ter subestimado André, e ela se prova certa.
+5. **Substitui Li Ru** aos poucos, tramando contra ele, até que o próprio Dong Zhuo o prenda ou o mate.
+6. **O plano da beleza é dela, e não de Wang Yun.** Oferece Diao Chan a Dong Zhuo, aproxima-se de Lu Bu como amiga preocupada e o vira contra ele. É no meio da guerra, depois de André e Lu Bu já terem duelado.
+7. **Prepara o depois:** compra generais com o ouro de Daqin, para que Wang Yun não morra e a cidade não se perca, como no romance.
 - Ishtar é uma das causas principais da queda de Dong Zhuo. O plano que o romance atribui a Wang Yun nasce dela: ela o leva até Wang Yun, que usa a própria filha, Diao Chan, e é ela quem convence Lu Bu a matar Dong Zhuo.
 - Depois da morte dele, mantém a ordem, assume Chang'an e fica com a custódia do imperador.
 - **A caçada a Lu Bu:** Ishtar sabe que ele não é confiável, porque já matou dois homens a quem devia lealdade de filho. Morto Dong Zhuo, ela tenta eliminá-lo. Ele escapa e foge de Chang'an.

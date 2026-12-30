@@ -42,7 +42,7 @@ Cerca de 200 pessoas.
 - As terras que o imperador deu a Titus.
 - **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano, com **480 soldados** (uma coorte) para proteger o ouro e os presentes. Ele também confere se está tudo bem na embaixada. Esteve em Luoyang na semana da queda e partiu na segunda-feira, quatro dias antes; conheceu a família viva. **Ishtar passa a recebê-lo e a entregar o ouro.**
   - **O que ele vê:** uma casa em obras. "Um incêndio na cozinha."
-  - **O embaixador:** está doente, diz Ishtar, e mostra uma carta com o selo dele. A letra é dela.
+  - **O embaixador (mudança do jogador):** morto, com a esposa e o filho. Ishtar faz enterros falsos e passa a responder pela embaixada. Sextus a apoia. A versão antiga, do embaixador doente, não vale mais.
   - É por isso que Dong Zhuo não pode simplesmente matar todos: precisa de uma embaixada viva para mostrar a Roma.
 
 ## 5. O anel de Alexandre
