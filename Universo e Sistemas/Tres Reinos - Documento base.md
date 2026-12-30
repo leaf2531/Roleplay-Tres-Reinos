@@ -137,7 +137,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 ### 3.7 A morte dos pais (189)
 > **Em estudo, ideia do jogador:** os pais não morrem nesta noite. André os vê de longe serem golpeados e deixados no fogo, e acredita que morreram. Na verdade, são capturados. Anos depois ele descobre que estão vivos, e então os perde de verdade.
 >
-> **Decidido pelo jogador:** Ishtar sabe, desde a noite da queda, que os pais estão vivos e presos. **O único que acredita que todos morreram, inclusive Ishtar, é André.** Como ele passa a acreditar na morte dela, depois de tê-la deixado viva, está em aberto.
+> **Decidido pelo jogador:** Ishtar sabe, desde a noite da queda, que os pais estão vivos e presos. **Só André acredita que os pais morreram.** Ele sabe que Ishtar está viva.
 
 - Dong Zhuo exige que o general o sirva. Ele recusa.
 - **O pretexto:** Dong Zhuo acusa Titus de ter envenenado o imperador Liu Hong. É mentira, e todos sabem. Quem a inventou foi **Li Ru**, o conselheiro dele.

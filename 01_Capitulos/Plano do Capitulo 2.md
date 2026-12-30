@@ -21,7 +21,14 @@
    - Dong Zhuo de pé, ferido, de armadura. O cavalo, Lu Bu sai, as ervas dão sono. A luz na lâmina, o presente, o espelho de cobre cortado ao meio, a fuga a cavalo.
 6. **Ishtar começa a esconder ouro** nesta semana.
 
+## As partes (decidido pelo jogador)
+Segunda e terça / quarta e quinta / sexta. **Abre com Sextus ao amanhecer,** curto, e corta para a corte.
+
 ## Durante a semana (decidido pelo jogador)
+- **Ishtar e Wang Yun:** quando chega a notícia do atentado, ela ri. Planta nele a ideia de usar Diao Chan. Ele a expulsa por ousar dizer aquilo e manda a filha ter cuidado com ela. Aos poucos, sem outra saída, ele vai aceitar.
+- **Quinta: Dong Zhuo manda desculpas falsas,** com presentes e palavras bonitas. Titus acredita e fica aliviado. Ishtar se prepara, porque sabe que o ataque vem a qualquer momento.
+- **André:** ensina Sun Ce no pátio, sai para caçar com arco e cruza com Lu Bu sem que um saiba quem é o outro, e procura Cao Ang, que sumiu.
+- **A comparação com Brutus e Cássio** aparece só na luta com Zhang Liao, sem semente antes.
 - **Quarta ou quinta: Lu Bu investiga a casa de Wang Yun,** atrás da origem da adaga. Ishtar está lá, **sem André,** e se esconde. Diao Chan mostra a adaga falsa e diz que é a verdadeira. Ele acredita, e fica encantado.
 - **Antes de sexta, André e Ishtar na cama:** é ali que ela lhe conta das cartas e dos apelidos.
 - **Sexta: a acusação é o veneno no imperador Liu Hong.** Serve para prender a família e matar André.

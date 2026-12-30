@@ -49,7 +49,7 @@
 - **Na quarta ou na quinta,** investiga a casa de Wang Yun e vê Diao Chan.
 
 ## IV. Com André
-- Nunca se viram antes da noite da queda.
+- **O primeiro encontro (decidido pelo jogador):** cruzam-se fora da cidade antes da sexta, quando André sai para caçar. Nenhum conhece o rosto do outro. Lu Bu percebe que o rapaz é dos Daqin, mas podia ser até um servo.
 - **Lu Bu lidera o ataque a Daqin Di.** Titus se recusa a ajoelhar, e ele não aceita ser ignorado. Enfrenta os soldados romanos e Corvus. A rivalidade com André começa ali.
 - Zhang Liao está nessa tropa, sob o comando dele.
 
