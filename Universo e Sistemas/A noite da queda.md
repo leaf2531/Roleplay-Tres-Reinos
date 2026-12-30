@@ -1,9 +1,9 @@
 # A NOITE DA QUEDA
-### O Filho de Daqin — roteiro do fim do Capítulo 1
+### O Filho de Daqin — roteiro da sexta-feira, depois do Capítulo 1
 *Decidido pelo jogador, salvo o que leva **[PROPOSTA]**. Este documento manda sobre o que as fichas diziam antes.*
 
 ## 0. O motivo e a desculpa (decidido pelo jogador)
-- **O motivo:** no domingo, na festa das famílias, Dong Zhuo, bêbado, tenta agarrar Ishtar à força. André o arranca de cima dela e lhe dá uma surra. Romanos e homens de Dong Zhuo lutam, há sangue, e Li Ru o convence a recuar. Dong Zhuo foi humilhado e quer vingança.
+- **O motivo (já narrado, no Capítulo 1):** no domingo, na festa das famílias, Dong Zhuo, bêbado, tenta agarrar Ishtar à força. André o arranca de cima dela e lhe dá uma surra. Romanos e homens de Dong Zhuo lutam, há sangue, e Li Ru o convence a recuar. Dong Zhuo foi humilhado e quer vingança.
 - **A desculpa:** na segunda, Cao Cao, vizinho e amigo de Titus, tenta matá-lo. É o que permite acusar a família.
 - **A ordem é prender, não matar. Só de André ele quer a cabeça.** Ishtar sabe disso, e é por isso que ela manda o irmão fugir.
 
@@ -52,7 +52,7 @@
 - **André é um homem morto para todo mundo.** O rapaz que corrige quem erra o nome dele não pode dizer o próprio nome.
 - **Zhang Liao** passa a ser conhecido como o homem que matou o próprio irmão de armas. Guarda a verdade e a fama ao mesmo tempo.
 - **Só Ishtar e Zhang Liao** sabem que André vive. Os soldados que viram a cena morrem naquela mesma noite, na luta com a centúria.
-- **Guo Jia** chega tarde e acredita que Zhang Liao matou André. Amava os dois e perde os dois.
+- **Guo Jia** já partiu para Ye, na madrugada de segunda. A notícia o alcança longe, e ele acredita que Zhang Liao matou André. Amava os dois e perde os dois.
 - **Cao Ang e os outros amigos** também acreditam na morte dele **[PROPOSTA]**.
 
 ## 8. A estrada

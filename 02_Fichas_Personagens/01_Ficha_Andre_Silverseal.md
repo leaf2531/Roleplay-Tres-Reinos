@@ -269,6 +269,16 @@ Abandonar os próprios homens. Já deixou alguém para trás uma vez. A outra é
 | A mãe descende de Alexandre, o Grande | Sabe, como história de família |
 | Alexandre não envelhecia | Está no primeiro códice, numa parte que ele ainda não leu |
 
+## XIII-B. Depois do Capítulo 1
+*Segunda, 3 de novembro, ao amanhecer.*
+- **Matou pela segunda vez,** e as duas foram por Ishtar. Esmagou a cabeça do soldado na pedra. Titus contou sete pancadas, e na terceira o homem já estava morto. André disse que estava com raiva e não falou mais nisso.
+- **O morto levava no cinto o pano da senhora Geng.** Só ele reparou.
+- **Ferido:** doze pontos no antebraço esquerdo, duas facadas na coxa que só Ishtar viu, a mão direita aberta. Lutar antes do dia 17 reabre o braço.
+- **Ouviu escondido a confissão de Titus sobre Selêucia** e a origem do nome da irmã. O pai não sabe que ele ouviu. Só Ishtar sabe.
+- **Sabe da coalizão** e achou bonito o plano de atacar pelos dois passos na mesma semana.
+- **Riu do plano de Ishtar** de fazer da China uma província. Achou que era delírio.
+- Na cidade, é o romano que quase afogou o chanceler. Só Li Jue sabe como ele luta de verdade.
+
 ## XIV. Para o narrador
 - Primeira pessoa, sempre. A voz é divertida, vaidosa e observadora, com ouvido para música e olho para comida, pano, cavalo e muro.
 - As justificativas dele devem soar razoáveis. O leitor só percebe depois o que aceitou.

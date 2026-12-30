@@ -68,6 +68,11 @@ Usa um grampo de ouro em forma de fênix, presente do pai. Era da imperatriz He,
 - Não é cega nem vilã. Escolheu um lado antes de chegar à mesa, por um motivo que qualquer um entenderia.
 - O destino fica para a narrativa.
 
+## VII-B. Depois do Capítulo 1
+- **Perdeu o encanto por André antes da briga:** Ishtar a convenceu de que ele bateria na esposa.
+- **Tirou o pai da fonte** e gritou que o tinham atacado. Olhou para todos, menos para Ishtar.
+- Dorme no chão, ao lado da cama dele. O grampo da imperatriz está num banco do quarto.
+
 ## VIII. Prompt de aparência
 *Versão 3: pele branca, roupa azul, penteado de corte, sem pele de carneiro. Não precisa de imagem anexada.*
 ```

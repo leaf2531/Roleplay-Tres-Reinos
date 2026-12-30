@@ -300,7 +300,7 @@ Vale o protocolo geral de narração. Só para este universo:
 
 *Ordem dos fatos: incêndio do palácio → Dong Zhuo toma Luoyang → Cao Cao tenta matá-lo e foge → a noite da queda → André encontra Cao Cao.*
 
-**Fichas do Capítulo 1:** todas prontas. O roteiro do fim do capítulo está em `A noite da queda.md`.
+**O Capítulo 1 terminou na segunda-feira, 3 de novembro, ao amanhecer.** A semana, a queda e a estrada vêm nos capítulos seguintes (`01_Capitulos/Plano do Capitulo 2.md` e `A noite da queda.md`).
 
 ---
 

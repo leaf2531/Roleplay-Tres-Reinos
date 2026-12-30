@@ -13,15 +13,15 @@ Roleplay literário baseado no *Romance dos Três Reinos*. Começa em Luoyang, n
 - **[PROPOSTA]** marca ideia do Claude ainda não confirmada. Tudo o que não tem marca foi decidido pelo jogador ou vem do romance.
 - Quando dois documentos divergirem, vale o mais específico: `A noite da queda.md` e o plano do capítulo valem sobre as fichas.
 
-## Antes de escrever o Capítulo 1
+## Antes de escrever o Capítulo 2
 Ler, nesta ordem:
-1. `01_Capitulos/Capitulo 1 - Aman.md`, o texto oficial até agora, e `01_Capitulos/Plano do Capitulo 1.md`
+1. `01_Capitulos/Capitulo 1 - Aman.md`, completo, com o registro persistente no fim, e `01_Capitulos/Plano do Capitulo 2.md`
 2. `Universo e Sistemas/A noite da queda.md`
 3. `Universo e Sistemas/Tres Reinos - Documento base.md`
 4. `Universo e Sistemas/A embaixada romana - Daqin Di.md` e `A villa de Daqin Di.md`, com a planta
 5. As fichas, todas: André, Ishtar, Titus e Helena, os amigos, Dong Zhuo e Li Ru, Cao Cao, Chen Gong, a gente da embaixada, Chloe, Lu Bu e Dong Xue
 6. `Universo e Sistemas/O mundo em 189.md`
-7. `Universo e Sistemas/Economia e Logistica.md` e `01_Capitulos/Registro 0 - Estado inicial.md`
+7. `Universo e Sistemas/Economia e Logistica.md`. O `Registro 0` só serve de histórico
 
 ## Antes dos outros capítulos
 Ler o documento base, as fichas dos personagens da cena, o registro do capítulo anterior e as tabelas de `Economia e Logistica.md` que a cena usar.
@@ -35,6 +35,7 @@ Ler o documento base, as fichas dos personagens da cena, o registro do capítulo
   - No texto final, a fala vai com travessão, sem o nome antes.
   - Variar o que preenche cada pausa. O gesto mostra quem fala e o que ele quer, e não repete o que a fala já disse.
 - Vale o protocolo geral de narração do jogador. André em primeira pessoa; terceira pessoa só nas cenas sem ele.
+- **Um documento por capítulo,** com o texto inteiro e o registro persistente no fim (decidido pelo jogador).
 - Cada capítulo sai em três entregas contínuas, sem rótulo de parte. O registro vem só no fim da terceira.
 - Cao Cao, Dong Zhuo, Li Ru e Lu Bu seguem o romance.
 - Destinos ficam para a narrativa, salvo os já decididos: Corvus, Brocchus e Gan Xu na noite da queda, e Cao Ang em 197.

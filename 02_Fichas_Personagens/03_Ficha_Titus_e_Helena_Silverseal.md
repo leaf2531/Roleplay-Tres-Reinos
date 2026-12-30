@@ -142,5 +142,14 @@ Titus deixou. Na porta, já com o rolo dentro da túnica, virou-se para dizer al
 
 Dois dias depois, os sinos tocaram. Ninguém deixou o romano entrar para recolher o tabuleiro.
 
+## V-B. Depois do Capítulo 1
+- **Titus expulsou Dong Zhuo com as próprias mãos** e disse que devia ter aberto a mão, na muralha.
+- **Selou o cavalo duas vezes** naquela noite para ir matá-lo. Não foi porque alguém precisava ficar com Ishtar.
+- **Recusou a coalizão,** o ouro e as legiões, e foi duro com a filha. O motivo é Selêucia, e só Ishtar ouviu dele. André ouviu escondido.
+- **Está certo de que o pior já passou:** ele é a boca do imperador de Roma, e ninguém ousaria.
+- **Prometeu** a Ishtar que ela nunca mais verá aquele homem, e a Helena, que partem na primavera.
+- **As duas taças:** encostou uma na outra e foi embora assobiando. Ninguém tem certeza do que ele sabe.
+- **Helena** quis partir na mesma noite e cedeu quando a filha ficou do lado do pai. Segurou Ishtar no chão da despensa enquanto ela chorava.
+
 ## VI. Destino
 Fica para a narrativa.

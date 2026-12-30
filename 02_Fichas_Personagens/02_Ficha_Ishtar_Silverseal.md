@@ -199,6 +199,17 @@ Ela molhou o pincel e escreveu na coluna das despesas: *telhas do muro leste, ci
   - relatórios e cartas dos outros, nem todos endereçados a ela.
 - **O sangue de Alexandre** é, para ela, uma história bonita da mãe. Não precisa de um antepassado para se achar superior.
 
+## XV-B. Depois do Capítulo 1
+- **O cofre:** lutou direito e não adiantou. Quebrou o nariz de Dong Zhuo. O que ela não perdoa é ter servido para nada tudo o que sabe. André chegou antes que ele conseguisse.
+- **O medo:** uma panela caiu na cozinha, e ela se agarrou ao irmão. Da vergonha saiu a frieza.
+- **O que ela acredita agora, sem disfarce:** os chineses são bárbaros e precisam ser governados. Depois de ouvir sobre Selêucia, respondeu ao pai que bárbaros só entendem barbárie.
+- **O plano:** o pai entra na coalizão, Dong Zhuo cai, e a família governa quem sobrar. Ela no governo, André na guerra. Contou só a ele.
+- **Prometeu ao pai** não escrever a carta a Loulan nem mandar o ouro.
+- **Pôs em marcha:** a lista das moças levadas ao palácio desde setembro, com pais e irmãos. Conhece seis das onze pessoas por quem passa a comida dele.
+- **A frase dos doze anos** foi dita ao pai, enfim. Ele não se lembrava. Disse que não tem preferido.
+- **Com as pretendentes:** afastou Dong Xue de André com quatro verdades e uma mentira. Com Sun Jiang não funcionou, e ela desconfiou.
+- **O corpo:** nuca inchada, marcas de dedos no rosto, lábio partido, unhas quebradas.
+
 ## XVI. Como narrar
 - Terceira pessoa, com os pensamentos dela entre parênteses, nas cenas sem André. Nas cenas com ele, só o que ele vê e ouve.
 - A ironia vem antes do aviso, e a falta dela é o aviso.

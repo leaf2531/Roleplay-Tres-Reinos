@@ -84,6 +84,11 @@ Ela gosta da casa, e talvez goste de André. Mas nunca pôde dizer não, e o med
 ## VIII. Em aberto
 - **Em aberto:** como sobrevive e se fica sabendo que André está vivo.
 
+## VIII-B. Depois do Capítulo 1
+- **Levantou a voz pela primeira vez em quatro anos,** para avisar André e Ishtar de que Titus vinha. Ninguém lhe mandou.
+- Viu e ouviu a noite inteira do lado de fora da porta.
+- Deu um passo para trás quando André passou, com os olhos no curativo.
+
 ## IX. Prompts de aparência
 *A altura de 1,65 m é **[PROPOSTA]**.*
 

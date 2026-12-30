@@ -94,6 +94,12 @@
 ## V. O fim no romance
 *Referência. Na nossa história, a narrativa decide.* Um escravo da casa o entrega amarrado, e Wang Yun manda executá-lo no mercado.
 
+# DEPOIS DO CAPÍTULO 1
+- **Dong Zhuo:** nariz e costelas quebrados, um olho fechado, uns quatro dentes a menos. De cama, **sem a armadura.** Jurou pela mãe que vai pôr a cabeça de André numa estaca e guardar o resto da família "para depois".
+- **Li Ru:** calmo. Entrou na fonte de seda branca e não se importou com a mancha. Junta frases verdadeiras sobre Titus, o vinho e a morte de Liu Hong. Guarda a theriaca.
+- **Li Jue:** cabeça aberta e cotovelo torcido. Viu como André luta e não conta. Não soube dizer o nome do soldado morto.
+- **Gao Shun:** lutou com o lado cego da lâmina e foi o primeiro a baixar as armas.
+
 # PARTE 3. PROMPTS DE APARÊNCIA
 
 ## Dong Zhuo

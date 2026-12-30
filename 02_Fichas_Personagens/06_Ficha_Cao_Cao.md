@@ -87,6 +87,12 @@ Cada traço vem de cenas do romance ou de anedotas antigas. Servem para o narrad
    - **O teste:** no meio de uma piada, pergunta a André o que ele faria com um amigo que o traiu. Pergunta já sabendo que é esse amigo. A resposta é do jogador.
    - **[PROPOSTA] O lampejo do lobo** aparece nas cenas dele em paralelo, e só o leitor vê.
 
+## VIII-B. Depois do Capítulo 1
+- **Tem a adaga das sete estrelas.** Prometeu três dias e decidiu ir na segunda: Dong Zhuo está ferido, de cama e sem a armadura.
+- **Viu a briga do fim,** da sombra do muro dos Yuan, e não se aproximou. Não contou a ninguém.
+- **O nome "Aman"** é o que os ministros usam para desprezá-lo.
+- **O presente de Titus,** o *Sun Tzu* sem o capítulo dos espiões, continua na mesa dele.
+
 ## IX. Regras para o narrador
 - Ele nunca é só vilão nem só herói. O choro e a crueldade são verdadeiros, e às vezes acontecem na mesma cena.
 - O leitor precisa gostar dele. É divertido, rápido e generoso, e é por isso que assusta.

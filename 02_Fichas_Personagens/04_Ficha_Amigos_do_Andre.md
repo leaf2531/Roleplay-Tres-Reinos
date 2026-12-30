@@ -212,3 +212,8 @@ SETTING: the stable yard of an aristocratic Chinese house, packed earth, straw, 
 
 Avoid: beard, mustache, armor, sword, stirrups, sad expression, luxurious gold robes, childish proportions, oversized eyes, red paper lanterns, Japanese clothes, text.
 ```
+
+# Depois do Capítulo 1
+- **Guo Jia** partiu na madrugada de segunda, pelo portão do leste. Passa em casa, em Yingchuan, e vai a Ye, para Yuan Shao. Não achou erro no raciocínio de Titus nem no de Ishtar, e foi isso que o fez ir. **Deixou de contar uma coisa a André,** sobre alguém que responderia a verdade se ele perguntasse. Brocchus "cobra na volta".
+- **Zhang Liao** ficou na porta do salão, de mãos vazias, protegendo as mulheres. Pediu desculpas, levou os cinco mortos de Xiliang e voltou para o palácio. Ainda vai atrás da lista em que está Geng Ping. **Contou a Li Ru, sem perceber, que Titus dava vinho com mel e ervas ao imperador morto,** até dois dias antes do fim.
+- **Cao Ang** costurou o braço de André e errou o primeiro ponto. Viu o que ele fez e não conseguiu olhar. Continua fiel.

@@ -70,7 +70,7 @@ Cerca de 200 pessoas.
 O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita que a imunidade ainda vale. Helena discorda, e está certa.
 
 ## 9. A noite das famílias e a queda
-- A invasão é na noite de uma **sexta-feira.** A história começa no domingo, cinco dias antes (ver `01_Capitulos/Plano do Capitulo 1.md`).
+- A invasão é na noite de uma **sexta-feira.** A história começa no domingo, cinco dias antes (ver `01_Capitulos/Plano do Capitulo 2.md`).
 - **No domingo à noite,** cinco dias antes, famílias de governadores importantes, entre elas a de Sun Jian, vêm propor casamento a André.
 - **De quem foi a ideia** de receber todas no mesmo dia fica para a narrativa.
 - **Ishtar** recebe cada uma com perfeição e acha o defeito de todas.
@@ -80,9 +80,9 @@ O posto é a paz. Se o embaixador foge, o tratado morre com ele. Titus acredita 
   - **O que o pai quer:** o ouro romano. Tem exército e falta dinheiro para alimentá-lo.
   - Sun Jian tem 38 anos aqui, em vez dos 34 das fontes, para ter uma filha dessa idade.
 - **As outras famílias,** com moças inventadas, todas adultas:
-  - **Ma Teng,** da fronteira oeste: uma filha que cavalga melhor que os guardas. O pai conhece Dong Zhuo e avisa Titus em voz baixa.
+  - **Ma Teng,** da fronteira oeste: **Ma Shuang,** 19 anos, uma filha que cavalga melhor que os guardas. O pai conhece Dong Zhuo e avisa Titus em voz baixa.
   - **Yuan Shu,** que odeia André: vem por interesse, com uma prima e um sorriso falso. É a parte cômica.
-  - **Gongsun Zan,** do nordeste e da Coreia: uma irmã e presentes que ninguém viu na capital.
+  - **Gongsun Zan,** do nordeste e da Coreia: a irmã, **Gongsun Lin,** 22 anos, que cuidou da despensa num cerco de duzentos dias e ainda guarda pão na manga, e presentes que ninguém viu na capital.
 - **Idade das pretendentes:** todas têm 18 anos ou mais.
 - **Dong Zhuo** também vai, e bebe à mesa de Titus. Na mesma hora, Cao Cao está no banquete de Wang Yun. Ele tenta matar Dong Zhuo no dia seguinte e foge.
 

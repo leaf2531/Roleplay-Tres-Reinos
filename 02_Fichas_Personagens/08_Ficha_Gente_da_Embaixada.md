@@ -98,3 +98,10 @@ Avoid: wizard look, long flowing sleeves of fantasy, sad expression, armor, Japa
 ```
 
 *Chloe, a criada de Ishtar, tem ficha própria: `12_Ficha_Chloe.md`.*
+
+# Depois do Capítulo 1
+- **Corvus** comandou a parede de escudos. Um passo só bastou.
+- **Brocchus** culpa-se por ter subido para buscar o vinho. Foi ele quem fez soar a trombeta. Passou a noite de guarda, com um cinto da legião que não lhe fecha.
+- **Gan Xu** conduziu as apresentações.
+- **Luo Shun,** o espião das lamparinas, está trancado no celeiro, com comida.
+- **Quintus Naevius** também recebe dinheiro de Ishtar.

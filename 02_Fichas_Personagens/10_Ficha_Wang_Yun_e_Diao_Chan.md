@@ -56,6 +56,11 @@
 ## III. No Capítulo 1
 - O banquete de Wang Yun, em que Cao Cao ri e recebe a espada, acontece na casa dela.
 
+# DEPOIS DO CAPÍTULO 1
+- **Wang Yun** entregou a adaga a Cao Cao. Diante dos treze ministros, chamou os Daqin de inimigos à porta. Teme Roma tanto quanto Dong Zhuo.
+- **As catorze taças de ouro** ainda estão com ele. A de Cao Cao ficou com a borda amassada.
+- Na sala de leitura havia uma adaga falsa num pedestal. A verdadeira ficava numa caixa, no cômodo ao lado.
+
 # PARTE 3. PROMPTS DE APARÊNCIA
 *Não precisam de imagem anexada.*
 

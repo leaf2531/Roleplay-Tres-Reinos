@@ -30,3 +30,9 @@
 - É o mais honesto dos quatro pais: diz isso a Titus na cara.
 - **Com André:** fala dele com Titus como se ele não estivesse na sala. André o desafia, ali mesmo. Sun Jian vê que o rapaz tem culhões e aceita.
 - *O que o romance conta depois de 189 é referência. O destino aqui fica para a narrativa.*
+
+## IV. Depois do Capítulo 1
+- **Pediu a Titus o ouro e as legiões** e ouviu dois "nãos". Vai pedir de novo.
+- **Lutou por Daqin Di** sem armadura, com uma costela de porco na mão. Perdeu dois homens e um pedaço da orelha.
+- **Sun Jiang** viu André matar e não se assustou. Refaz a conta: "Um barco assim não se deixa amarrado." Diz o nome dele certo.
+- **Sun Ce** viu a primeira batalha e vomitou. Ainda quer a aula de segunda, ao meio-dia.
