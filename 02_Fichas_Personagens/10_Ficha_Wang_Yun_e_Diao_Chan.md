@@ -57,7 +57,7 @@
 - **Ela gosta de André,** e Ishtar descobre na segunda-feira, 3 de novembro. **Nesta versão, não se apaixona por Lu Bu.**
 - **Titus quer pedi-la em casamento para André,** para não escolher nenhuma das famílias da coalizão.
 - Quando Ishtar a usa no plano contra Dong Zhuo, é também castigo por ela ter gostado de André.
-- **Lu Bu a vê pela primeira vez** ao revistar a casa atrás da adaga, e fica encantado. Ela mostra a adaga falsa do pedestal, diz que é a verdadeira, e ele acredita. Ishtar, escondida, vê o rosto dele e começa a planejar.
+- **Lu Bu a vê pela primeira vez na quarta ou na quinta,** ao investigar a casa atrás da adaga, e fica encantado. Ela mostra a adaga falsa do pedestal, diz que é a verdadeira, e ele acredita. Ishtar, escondida, vê o rosto dele e começa a planejar.
 
 ## III. No Capítulo 1
 - O banquete de Wang Yun, em que Cao Cao ri e recebe a espada, acontece na casa dela.

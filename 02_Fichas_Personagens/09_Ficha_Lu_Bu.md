@@ -46,7 +46,7 @@
 - **Volta a Luoyang** e não sai do lado de Dong Zhuo, que não deixa mais ninguém chegar perto, nem a família.
 - Ouve Dong Zhuo pedir a cabeça de André e quer desafiá-lo para um duelo. Dong Zhuo o chama de idiota: o rapaz pode não aceitar, e primeiro é preciso incriminá-lo.
 - Sai para buscar o cavalo de Cao Cao, e é aí que o atentado quase acontece.
-- Revista a casa de Wang Yun e vê Diao Chan.
+- **Na quarta ou na quinta,** investiga a casa de Wang Yun e vê Diao Chan.
 
 ## IV. Com André
 - Nunca se viram antes da noite da queda.

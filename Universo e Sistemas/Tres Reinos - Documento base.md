@@ -114,7 +114,8 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 1. **Antes da queda:** guarda as cartas de lealdade da corte, descobre o segredo de Wang Yun e começa a esconder ouro.
 2. **Prisioneira:** é levada a Dong Zhuo, que quer abusar dela. **Desta vez, ela o para com palavras.** Explica por que é intocável: a situação da China, os inimigos dele, a ameaça de Roma. Conta da coalizão, e ele reforça Hulao antes do tempo.
 3. **A embaixadora:** com os pais presos, Dong Zhuo precisa de alguém que escreva a Roma e receba o ouro. É dela a ideia de **fingir a morte da família, com enterros falsos,** para explicar por que é sempre ela quem recebe Sextus.
-4. **André:** ela avisa que, perto dele, Sun Tzu não é ninguém, e que só ela pode pará-lo. Lu Bu ri. Depois volta derrotado de uma frente por ter subestimado André, e ela se prova certa.
+4. **André aparece vivo e derrota Lu Bu** numa frente da guerra. Dong Zhuo fica com muito medo, e Ishtar já é a pessoa em quem ele mais confia. **Só então** ela diz que, perto dele, Sun Tzu não é ninguém, e que só ela pode pará-lo.
+   - Quando contou da coalizão, ela não sabia que André estaria nela. Acreditava que ele voltaria a Roma.
 5. **Substitui Li Ru** aos poucos, tramando contra ele, até que o próprio Dong Zhuo o prenda ou o mate.
 6. **O plano da beleza é dela, e não de Wang Yun.** Oferece Diao Chan a Dong Zhuo, aproxima-se de Lu Bu como amiga preocupada e o vira contra ele. É no meio da guerra, depois de André e Lu Bu já terem duelado.
 7. **Prepara o depois:** compra generais com o ouro de Daqin, para que Wang Yun não morra e a cidade não se perca, como no romance.
@@ -136,7 +137,7 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
 ### 3.7 A morte dos pais (189)
 > **Em estudo, ideia do jogador:** os pais não morrem nesta noite. André os vê de longe serem golpeados e deixados no fogo, e acredita que morreram. Na verdade, são capturados. Anos depois ele descobre que estão vivos, e então os perde de verdade.
 >
-> Se Ishtar sabe disso ou não, a narrativa decide.
+> **Decidido pelo jogador:** Ishtar sabe, desde a noite da queda, que os pais estão vivos e presos. **O único que acredita que todos morreram, inclusive Ishtar, é André.** Como ele passa a acreditar na morte dela, depois de tê-la deixado viva, está em aberto.
 
 - Dong Zhuo exige que o general o sirva. Ele recusa.
 - **O pretexto:** Dong Zhuo acusa Titus de ter envenenado o imperador Liu Hong. É mentira, e todos sabem. Quem a inventou foi **Li Ru**, o conselheiro dele.

@@ -2,7 +2,9 @@
 ### O Filho de Daqin
 *Começa na segunda-feira, 3 de novembro de 189. **[PROPOSTA]** marca o que é ideia do Claude.*
 
-**Título:** a definir pelo jogador. **O estado exato de tudo** (feridas, dinheiro, segredos, prazos) está no registro persistente, no fim do `Capitulo 1 - Aman.md`, e vale sobre este plano.
+**Título, dado pelo jogador: *Brutus e Cássio*.** O capítulo inteiro gira em torno da tentativa de matar Dong Zhuo, **e vai até a noite da queda, na sexta.** Na luta, Zhang Liao, que conhece as histórias romanas por André, faz a comparação. Fora dali, o narrador não explica o título.
+
+ **O estado exato de tudo** (feridas, dinheiro, segredos, prazos) está no registro persistente, no fim do `Capitulo 1 - Aman.md`, e vale sobre este plano.
 
 ## Primeira parte: segunda-feira, 3 de novembro (decidido pelo jogador)
 *O capítulo é mais de Ishtar do que de André.*
@@ -17,8 +19,12 @@
    - Antes: Dong Zhuo e Lu Bu, a cabeça de André, a necessidade de incriminá-lo primeiro.
    - **Zhang Liao está de guarda no portão e deixa Cao Cao entrar.**
    - Dong Zhuo de pé, ferido, de armadura. O cavalo, Lu Bu sai, as ervas dão sono. A luz na lâmina, o presente, o espelho de cobre cortado ao meio, a fuga a cavalo.
-6. **Lu Bu revista a casa de Wang Yun.** Ishtar se esconde. Diao Chan mostra a adaga falsa. Ele acredita, e fica encantado.
-7. **Ishtar começa a esconder ouro** nesta semana.
+6. **Ishtar começa a esconder ouro** nesta semana.
+
+## Durante a semana (decidido pelo jogador)
+- **Quarta ou quinta: Lu Bu investiga a casa de Wang Yun,** atrás da origem da adaga. Ishtar está lá, **sem André,** e se esconde. Diao Chan mostra a adaga falsa e diz que é a verdadeira. Ele acredita, e fica encantado.
+- **Antes de sexta, André e Ishtar na cama:** é ali que ela lhe conta das cartas e dos apelidos.
+- **Sexta: a acusação é o veneno no imperador Liu Hong.** Serve para prender a família e matar André.
 
 ## O que ficou por narrar do domingo
 - **Sextus e Titus (decidido pelo jogador, ainda não escrito):** Sextus vê o sangue na pedra ao amanhecer. Titus pede que ele não relate nada a Roma. Ele obedece e parte com os 480. O Capítulo 1 acaba com a corneta dele, então a cena pode abrir o Capítulo 2 **[PROPOSTA]**.

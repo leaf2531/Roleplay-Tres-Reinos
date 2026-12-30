@@ -8,7 +8,7 @@
 - **A ordem é prender, não matar. Só de André ele quer a cabeça.** Ishtar sabe disso, e é por isso que ela manda o irmão fugir.
 
 **[PROPOSTA] do Claude:**
-- **As duas acusações se completam.** O atentado abre o portão. O veneno no imperador Liu Hong serve para anular o tratado, que protege a embaixada de um chanceler, mas não de um regicídio.
+- **A acusação pública é o veneno (decidido pelo jogador).** O atentado deixa Dong Zhuo com medo e pressa. O veneno no imperador Liu Hong serve para anular o tratado, que protege a embaixada de um chanceler, mas não de um regicídio.
 - **A prova contra Titus** aparece na casa de Cao Cao: o *Sun Tzu* copiado para ele, com dedicatória, sem o capítulo dos espiões.
 - **A prova de que André morreu** é o elmo dele, com a crista mastigada pelo leão. A corte inteira o viu, e o imperador o cheirou.
 - **Por que só na sexta:** Dong Zhuo está de cama e acredita na mentira dos 480 soldados por perto. Lu Bu também precisa voltar.
