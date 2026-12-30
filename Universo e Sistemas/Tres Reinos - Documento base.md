@@ -149,6 +149,20 @@ Cao Cao, Yuan Shao, Sun Jian e boa parte da nobreza conheciam o casal, ao menos 
   - Na fogueira, ouvindo a história de André, Cao Cao entende que foi a própria fuga que matou aqueles pais. Não conta a André, e semanas depois o adota. Ishtar também sabe, e guarda.
   - A adoção passa a ter culpa e cálculo ao mesmo tempo. Chen Gong estava lá e não vê culpa nenhuma em Cao Cao: para ele, o culpado é o tirano.
 
+### 3.8 Os dois, entre as versões de outros roleplays
+*Só para o narrador. Nenhum personagem sabe que existem outras versões, e isto nunca aparece num capítulo.*
+
+**Decidido pelo jogador (30/12/2026):**
+- **Ishtar** é a mais manipuladora das cinco Ishtars.
+- Todos os Andrés e todas as Ishtars têm juventude quase eterna, e todo André terá uma Katarina (ver 5.5).
+- Os Andrés diferem em crueldade, raiva e pragmatismo.
+
+**Leitura do laboratório, para ajudar a escrever (não é regra):**
+- **André** é o de mais raiva e o menos pragmático: age primeiro e depois chama de necessidade. A crueldade dele não tem álibi, porque teve pai, mãe, irmã e uma casa cheia de amor. O tirano nasce de boas lições.
+- **Ishtar** foi formada pela frase dos doze anos, que Titus nem lembrava. A mãe completou, ensinando a mandar sem parecer que manda.
+- **A mesma mesa de areia fez os dois:** nela André aprendeu a guerra, e Ishtar aprendeu que podia vencê-la e mesmo assim não ser escolhida.
+- **O amor dos dois** se sustenta porque cada um sabe o pior do outro.
+
 ---
 
 ## 4. André Silverseal (resumo; a ficha completa está em `02_Fichas_Personagens`)
