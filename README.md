@@ -29,6 +29,14 @@ Ler o documento base, as fichas dos personagens da cena, o registro do capítulo
 ## Regras fixas
 - Usar as skills `rtk-narrativa-e-universo` e `rtk-economia-e-registro`, se estiverem instaladas.
 - **Línguas nas falas:** tudo em português brasileiro. Latim, grego ou chinês de verdade só numa palavra solta, ou quando alguém fala para que outro presente não entenda; aí, com a tradução embaixo.
+- **Como os chineses falam (decidido pelo jogador).** O modelo é a cena de Wang Yun e Cao Cao, no Capítulo 1.
+  - Fala de corte, cerimoniosa e direta ao mesmo tempo. O título ou o nome de cortesia volta dentro da frase: "Lorde Wang", "irmão Mengde", "General Cao".
+  - Quem afirma uma coisa séria diz o próprio nome: "Eu, Cao Cao". A cortesia se repete: "Por favor! Por favor!"
+  - Declaram o que sentem e o que pretendem. Falam de honra, vergonha, Céus, dinastia, mérito. Usam perguntas retóricas e sentenças.
+  - Uma fala longa de um só, e depois o coro dos outros, que concorda, se escandaliza ou muda de lado.
+  - O insulto vem com educação, e a ameaça, com uma reverência.
+  - Cada um continua com a própria voz: Lu Bu não fala como Cai Yong, nem Sun Ce como Wang Yun.
+  - **Os romanos continuam como sempre:** rápidos, irônicos, cheios de subentendido. Quando falam chinês, ficam mais corteses, sem deixar de ser eles.
 - **Falas escritas pelo jogador** (decidido por ele). Ele manda assim: `Wang Yun: "primeira fala" "segunda fala" "terceira fala"`.
   - **O espaço entre duas aspas é uma pausa, e quem a preenche é o narrador:** um gesto, uma ação, um silêncio, um olhar, a reação de quem ouve, algo que acontece na sala.
   - A ordem e o conteúdo das falas são dele. Corrigir só ortografia, concordância e pontuação. Não cortar, não resumir e não acrescentar ideias à fala.
