@@ -25,9 +25,12 @@
 Segunda e terça / quarta e quinta / sexta. **Abre com Sextus ao amanhecer,** curto, e corta para a corte.
 
 ## Durante a semana (decidido pelo jogador)
-- **Ishtar e Wang Yun:** quando chega a notícia do atentado, ela ri. Planta nele a ideia de usar Diao Chan. Ele a expulsa por ousar dizer aquilo e manda a filha ter cuidado com ela. Aos poucos, sem outra saída, ele vai aceitar.
+- **Segunda, ao amanhecer:** André acompanha Sextus por algumas milhas, volta sozinho caçando e **encontra Lu Bu** (ver a ficha dele).
+- **Segunda, Ishtar e Wang Yun:** quando chega a notícia do atentado, ela ri e oferece aliança.
+- **Quarta ou quinta, depois que Lu Bu sai:** a ideia nasce do rosto dele. Ela propõe usar Diao Chan, e Wang Yun a expulsa. **Ela sai rindo, e lembra a ele Cao Cao, em quem ele já confiou uma vez.** Manda a filha ter cuidado com ela. Aos poucos, sem outra saída, vai aceitar.
+- **O casamento com Diao Chan:** Titus conta a André. Ele aceita por dever, mas deixa claro que, depois daquela noite, não quer se casar com chinesa nenhuma e só o faz por respeito ao pai. **Ishtar se sente obrigada a destruir essa opção,** e é por isso que usa Diao Chan com tanta crueldade.
 - **Quinta: Dong Zhuo manda desculpas falsas,** com presentes e palavras bonitas. Titus acredita e fica aliviado. Ishtar se prepara, porque sabe que o ataque vem a qualquer momento.
-- **André:** ensina Sun Ce no pátio, sai para caçar com arco e cruza com Lu Bu sem que um saiba quem é o outro, e procura Cao Ang, que sumiu.
+- **André:** ensina Sun Ce no pátio, sai para caçar com arco e cruza com Lu Bu sem que um saiba quem é o outro, e procura Cao Ang, que sumiu. **Encontra um recado que só ele entenderia:** a família está bem. Mais tarde, na estrada, conta isso a Cao Cao. Termina um dos códices.
 - **A comparação com Brutus e Cássio** aparece só na luta com Zhang Liao, sem semente antes.
 - **Quarta ou quinta: Lu Bu investiga a casa de Wang Yun,** atrás da origem da adaga. Ishtar está lá, **sem André,** e se esconde. Diao Chan mostra a adaga falsa e diz que é a verdadeira. Ele acredita, e fica encantado.
 - **Antes de sexta, André e Ishtar na cama:** é ali que ela lhe conta das cartas e dos apelidos.

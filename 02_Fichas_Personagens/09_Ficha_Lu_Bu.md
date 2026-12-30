@@ -49,7 +49,9 @@
 - **Na quarta ou na quinta,** investiga a casa de Wang Yun e vê Diao Chan.
 
 ## IV. Com André
-- **O primeiro encontro (decidido pelo jogador):** cruzam-se fora da cidade antes da sexta, quando André sai para caçar. Nenhum conhece o rosto do outro. Lu Bu percebe que o rapaz é dos Daqin, mas podia ser até um servo.
+- **O primeiro encontro (decidido pelo jogador):** segunda, 3 de novembro, ao amanhecer, na estrada, fora da cidade. Lu Bu volta sozinho. André caça e erra o cervo, e Lu Bu o derruba com um tiro impossível.
+  - **Gostam um do outro.** Falam de cavalo, de arco, de solidão. Lu Bu vê que ele é dos Daqin, mas podia ser até um servo.
+  - **Nenhum pergunta o nome.** Horas depois, Lu Bu ouve a lenda de Zhan Long e não liga os dois. Reconhecem-se na sexta.
 - **Lu Bu lidera o ataque a Daqin Di.** Titus se recusa a ajoelhar, e ele não aceita ser ignorado. Enfrenta os soldados romanos e Corvus. A rivalidade com André começa ali.
 - Zhang Liao está nessa tropa, sob o comando dele.
 

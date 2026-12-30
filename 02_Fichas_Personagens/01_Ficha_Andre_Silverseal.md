@@ -208,7 +208,7 @@ Só sabe quem já testou. Ele lê um trecho, fecha o livro e só continua depois
 | **Logística, economia e administração** | Ótimo, quando o recurso é de um exército ou de uma cidade |
 
 ### Em que é ruim
-- **Arco e flecha:** acha arma de covarde e nunca treinou direito.
+- **Arco e flecha:** achava arma de covarde e nunca treinou direito. **Começa a treinar em novembro de 189,** com o braço ferido, e erra (decidido pelo jogador).
 - **Etiqueta confuciana:** conhece os ritos e não os leva a sério. Ofende letrados sem se importar.
 - **O próprio dinheiro:** é um desastre. Calcula o grão de um exército até o último saco e não sabe quanto tem no bolso. Gasta, gosta de luxo e chega a ser arrogante nisso.
 - **Espiritualidade:** praticamente ateu. Não entende o peso que ritos, presságios e antepassados têm para quem está em volta dele, e isso pode custar caro.
