@@ -12,6 +12,7 @@
 - **Aparência:** cabelo preto muito longo, em rabo de cavalo alto com fita roxa; olhos castanho-escuros; 1,74 m. Veste seda chinesa roxa com bordado de ouro. Tem 23 anos e aparenta 20.
 
 ## II. Mente
+- **O traço que a define entre as Ishtars dos cinco universos:** é a mais manipuladora de todas (decidido pelo jogador). As outras têm magia, biologia ou poder próprio; esta só tem a cabeça e as pessoas.
 - **O que quer em 189:** mandar sem precisar de permissão. É a mais capaz da sala, e só lhe oferecem maridos.
 - **O maior medo:** perder André. É a única coisa que ela não consegue calcular.
 - **Com raiva:** fria e direta. Diz exatamente o que vai fazer, e faz. É o contrário do irmão, que sorri, se cala e explode.
