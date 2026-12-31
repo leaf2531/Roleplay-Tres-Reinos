@@ -42,7 +42,7 @@ Este não é o mundo real. O passado foi outro, e as potências são maiores, ma
 - **A fronteira chinesa:** Roma tem toda a bacia do Tarim. O posto principal é Loulan; do outro lado fica Dunhuang, a última cidade chinesa.
 - **Na Índia**, controla diretamente o Indo, as costas, o sul, o delta do Ganges e a ilha do Ceilão.
 - **Por dentro, em 189:** rica, enorme e mal governada. Cômodo se diverte na arena, e os generais das fronteiras viram reis sem coroa. A guerra civil já está no ar.
-- **As legiões de Loulan** são comandadas por um velho oficial que serviu com Titus em 163. Ele quer acreditar que o amigo está vivo, e Dong Zhuo usa isso. *Nome a definir.*
+- **As legiões de Loulan** são comandadas por **Sextus Cornelius**, velho oficial que serviu com Titus em 163 e é o braço direito dele. É ele quem traz pessoalmente o ouro e os presentes a Luoyang, com uma coorte de 480 soldados, porque Titus só confia nele para conferir a família com os próprios olhos. Se Titus escrever uma palavra, Sextus marcha sem questionar. Ele quer acreditar que o amigo está vivo, e Dong Zhuo usa isso.
 - Não consegue tirar legiões de uma fronteira sem abrir outra. É por isso, e pela guerra civil, que não invade a China quando a embaixada cai.
 - **Por que Roma espera a partir de 189:** Dong Zhuo segura Roma com reféns. Enquanto disser que o embaixador vive, um ataque romano o mata. Quando a guerra civil começa, Roma passa a acreditar com mais facilidade nas mentiras dele, porque precisa acreditar.
 - **As colônias do mar do sul:** portos romanos e gregos entre a Índia e Jiaozhi. Kattigara, Takola e Sabara são nomes que os geógrafos gregos já usavam.
@@ -166,4 +166,4 @@ Quando Dong Zhuo toma a corte, cai a cabeça de um dos dois blocos. Yamatai, os 
 ## 7. Em aberto
 1. Aprovar ou mudar o que ainda está marcado como **[PROPOSTA]**.
 2. A ficha da embaixada romana.
-3. Nomes: o comandante de Loulan, o rei da Índia, o rei de guerra da Germânia, os governantes de Rus, Aksum, nórdicos, siberianos e Zhangzhung. Só quando entrarem na história.
+3. Nomes: o rei da Índia, o rei de guerra da Germânia, os governantes de Rus, Aksum, nórdicos, siberianos e Zhangzhung. Só quando entrarem na história.

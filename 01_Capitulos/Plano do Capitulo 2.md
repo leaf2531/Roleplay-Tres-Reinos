@@ -82,7 +82,7 @@ Segunda e terça / quarta e quinta / sexta. **Abre com Sextus ao amanhecer,** cu
 - **A nota do assobio,** torta há trinta anos: o verso de Guo Jia cabe na pausa.
 
 ## Sextus Cornelius
-- Traz os presentes do imperador e o carregamento de ouro. Chega antes do domingo e **parte na segunda, com os 480 soldados.**
+- **Comandante das legiões de Loulan** e braço direito de Titus desde 163. Traz pessoalmente os presentes do imperador e o carregamento de ouro, com uma coorte de 480 soldados, porque Titus só confia nele para conferir a família com os próprios olhos. Chega antes do domingo e **parte na segunda, com os 480 soldados.** Se Titus escrever uma palavra, Sextus marcha com as legiões sem questionar.
 - Na sexta à noite, está a quatro dias de marcha, uns 100 km a oeste.
 - **Por que André não corre até ele [PROPOSTA]:** a estrada do oeste e os passos são de Dong Zhuo, e a notícia de um ataque romano mataria quem ficou refém.
 - Volta em seis meses, e é aí que Ishtar o recebe com a história do incêndio na cozinha. Ele conheceu a família inteira viva, e por isso é mais difícil de enganar.

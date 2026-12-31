@@ -40,7 +40,7 @@ Cerca de 200 pessoas.
 - **É a família mais rica em ouro da China.** Os governadores vêm de longe atrás de uma aliança.
 - **Roma paga todas as despesas da embaixada.** Carregamentos de ouro chegam de Loulan a cada seis meses, **50 mil áureos por vez** (uns 360 kg), junto com presentes para o imperador. As contas estão em `Economia e Logistica.md`, parte 13.
 - As terras que o imperador deu a Titus.
-- **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano, com **480 soldados** (uma coorte) para proteger o ouro e os presentes. Ele também confere se está tudo bem na embaixada. Esteve em Luoyang na semana da queda e partiu na segunda-feira, quatro dias antes; conheceu a família viva. **Ishtar passa a recebê-lo e a entregar o ouro.**
+- **Depois da queda, o ouro continua chegando.** Quem traz é **Sextus Cornelius,** veterano romano e **comandante das legiões de Loulan**, braço direito de Titus desde 163. Ele vem pessoalmente, com **480 soldados** (uma coorte) para proteger o ouro e os presentes, e confere se está tudo bem na embaixada. Se Titus escrever uma palavra, Sextus marcha com as legiões sem questionar. Esteve em Luoyang na semana da queda e partiu na segunda-feira, quatro dias antes; conheceu a família viva. **Ishtar passa a recebê-lo e a entregar o ouro.**
   - **O que ele vê:** uma casa em obras. "Um incêndio na cozinha."
   - **O embaixador (mudança do jogador):** morto, com a esposa e o filho. Ishtar faz enterros falsos e passa a responder pela embaixada. Sextus a apoia. A versão antiga, do embaixador doente, não vale mais.
   - É por isso que Dong Zhuo não pode simplesmente matar todos: precisa de uma embaixada viva para mostrar a Roma.
