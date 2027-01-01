@@ -54,4 +54,4 @@
 4. **Ishtar sabe que André está vivo desde Hulao Gate** e não avisa que os pais também estão. Remendo: ela avisa, e Cao Cao intercepta e esconde, porque precisa dele em Xu.
 5. **Ma Teng é leal aos Han** e não deixaria passar o imperador roubado. Remendo: ela diz que o está salvando de Li Jue. Ele escolta, e descobre depois.
 6. **Por que levar o imperador a Roma** se o sonho dela é governar a China? Precisa ser derrota: perde a cidade e leva a coroa.
-7. **A morte de André, contada aos pais (em discussão).** Na noite da queda, há guardas por perto, e Ishtar precisa que o luto seja verdadeiro. Depois, sozinha com eles, poderia contar e não conta: usa a dor para tentar fazer Titus chamar as legiões. Helena desconfia, porque a filha não chora como quem perdeu André. A mentira cai em Hulao Gate. Prova da morte: um corpo queimado com o gládio de André.
+7. **A morte de André, contada aos pais (decidido pelo jogador).** Os dois acreditam, e Ishtar finge até para a mãe. O fogo que ela mesma põe na casa cobre a fuga. **[PROPOSTA]:** sozinha com eles, ela usa a dor para tentar fazer Titus chamar as legiões, e ele continua dizendo não; a mentira cai em Hulao Gate.

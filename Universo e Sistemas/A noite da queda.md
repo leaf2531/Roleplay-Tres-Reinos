@@ -14,6 +14,10 @@
 9. André não consegue sair da cidade. No dia seguinte, vê a villa queimada, as colunas de pé, o que restou de Catulus e dois escravos que toma pelos pais. Depois consegue sair.
 10. **Ele não viu o rosto de Lu Bu.** Os dois só se reconhecem em Hulao Gate.
 
+11. **O mundo acha que André morreu** (decidido em 1º/01). **Quem põe fogo na casa é Ishtar,** já com tudo em mente. Ninguém procura um corpo num incêndio, e há soldados e servos mortos que ficam irreconhecíveis. Não é preciso elmo nem prova.
+12. **Zhang Liao volta ferido,** para mostrar que a luta foi de vida ou morte.
+13. **Titus e Helena acreditam na morte do filho.** Ishtar finge até para a mãe.
+
 *O que vem depois está em `Rumo da cronica.md`.*
 
 ## 0. O motivo e a desculpa (decidido pelo jogador)
@@ -24,7 +28,6 @@
 **[PROPOSTA] do Claude:**
 - **A acusação pública é o veneno (decidido pelo jogador).** O atentado deixa Dong Zhuo com medo e pressa. O veneno no imperador Liu Hong serve para anular o tratado, que protege a embaixada de um chanceler, mas não de um regicídio.
 - **A prova contra Titus** aparece na casa de Cao Cao: o *Sun Tzu* copiado para ele, com dedicatória, sem o capítulo dos espiões.
-- **A prova de que André morreu** é o elmo dele, com a crista mastigada pelo leão. A corte inteira o viu, e o imperador o cheirou.
 - **Por que só na sexta:** Dong Zhuo está de cama e acredita na mentira dos 480 soldados por perto. Lu Bu também precisa voltar.
 - **A culpa trocada:** na fogueira, André acha que foi a surra que matou os pais. Cao Cao sabe que foi o atentado, e se cala.
 
