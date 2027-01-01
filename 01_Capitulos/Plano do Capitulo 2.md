@@ -13,7 +13,7 @@
    - Os boatos aumentam tudo: André venceu os de Xiliang sozinho, derrotou Li Jue e Gao Shun, e um dragão rugia. Era o leão.
    - Medo: Roma tem motivo para invadir. Decidem escrever a Titus.
 2. **As cartas.** Umas pedem desculpas. Outras juram lealdade, às claras ou nas entrelinhas. Chamam André de **Zhan Long** (戰龍, o Dragão de Guerra) e Ishtar de **Lie Huang** (烈凰, a Fênix Indomável). **Ela mostra ao pai as de desculpas e esconde as de lealdade,** que servem para ameaçar quem assinou.
-3. **Titus e Ishtar.** Ela quer visitar Diao Chan. Ele quer mandar dez soldados, ela o convence com o argumento dele, e ele aceita, desde que André vá junto. **Titus já decidiu recusar as quatro famílias e vai pedir Diao Chan para André.** Ela quase se entrega. Ele lê aquilo como amor de irmã, abraça-a e brinca que ela pode até se casar com um plebeu, em Roma. Ela o acha fraco.
+3. **Titus e Ishtar.** Ela quer visitar Diao Chan. Ele quer mandar dez soldados, ela o convence com o argumento dele, e ele aceita, desde que André vá junto. O pretexto dela são as catorze taças. **Titus já decidiu recusar as famílias, para não entrar na guerra civil que elas tramam (ela fica feliz), e vai pedir Diao Chan para André (ela fica furiosa).** Diz que a filha não vai perder o irmão: Diao Chan mora ao lado, e irá com eles quando voltarem. Ela quase se entrega. Ele lê aquilo como amor de irmã, abraça-a e brinca que ela pode até se casar com um plebeu, em Roma. Ela o acha fraco.
 4. **A casa de Wang Yun.** Diao Chan confessa que gosta de André. Depois, a conversa longa com Wang Yun. Ishtar quer um aliado, uma porta para a corte, e medir quanto ele vale. **Usa o casamento como isca:** ele ficaria tão intocável quanto os Daqin.
 5. **O atentado, ao mesmo tempo. O jogador narra a cena inteira,** até a fuga.
    - Antes: Dong Zhuo e Lu Bu, a cabeça de André, a necessidade de incriminá-lo primeiro.
@@ -25,7 +25,7 @@
 Segunda e terça / quarta e quinta / sexta. **Abre com Sextus ao amanhecer,** curto, e corta para a corte.
 
 ## Durante a semana (decidido pelo jogador)
-- **Segunda, ao amanhecer:** André acompanha Sextus por algumas milhas, volta sozinho caçando e **encontra Lu Bu** (ver a ficha dele).
+- **Segunda, ao amanhecer:** André acompanha Sextus por algumas milhas, volta sozinho caçando e **encontra Lu Bu** (ver a ficha dele). Lu Bu o toma por um servo dos Daqin mandado caçar. André o toma por um bandido que roubou o cavalo que monta. Comem a carne juntos, ficam quase amigos, e só longe um do outro percebem que ninguém perguntou o nome.
 - **Segunda, Ishtar e Wang Yun:** quando chega a notícia do atentado, ela ri e oferece aliança.
 - **Quarta ou quinta, depois que Lu Bu sai:** a ideia nasce do rosto dele. Ela propõe usar Diao Chan, e Wang Yun a expulsa. **Ela sai rindo, e lembra a ele Cao Cao, em quem ele já confiou uma vez.** Manda a filha ter cuidado com ela. Aos poucos, sem outra saída, vai aceitar.
 - **O casamento com Diao Chan:** Titus conta a André. Ele aceita por dever, mas deixa claro que, depois daquela noite, não quer se casar com chinesa nenhuma e só o faz por respeito ao pai. **Ishtar se sente obrigada a destruir essa opção,** e é por isso que usa Diao Chan com tanta crueldade.
