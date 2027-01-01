@@ -36,6 +36,12 @@ Segunda e terça / quarta e quinta / sexta. **Abre com Sextus ao amanhecer,** cu
 - **Antes de sexta, André e Ishtar na cama:** é ali que ela lhe conta das cartas e dos apelidos.
 - **Sexta: a acusação é o veneno no imperador Liu Hong.** Serve para prender a família e matar André.
 
+## Decisões de 31/12 (jogador)
+- **O braço de André** (12 pontos) pesa na noite do massacre. A raiva o domina a ponto de ele ignorar a ferida, e o corpo cobra nos dias seguintes. Ele sofre muito na fuga, e isso é mostrado, mas continua movido pela raiva pura contra Dong Zhuo e Lu Bu.
+- **O plano de Ishtar** cresce aos poucos e só se realiza depois da batalha de **Hulao Gate** (é este o nome usado na crônica).
+- **Por que Titus recusa as famílias:** num casamento ele daria o dote em ouro, e para ele isso era diferente de pagar uma guerra civil. No dia seguinte, deixa de ver diferença, e recusa as pretendentes.
+- **A ameaça de mandá-la embora:** o casamento com um senador velho em Roma fica subentendido, como leitura de Ishtar. Titus só falou em Loulan.
+
 ## O que ficou por narrar do domingo
 - **Sextus e Titus (decidido pelo jogador, ainda não escrito):** Sextus vê o sangue na pedra ao amanhecer. Titus pede que ele não relate nada a Roma. Ele obedece e parte com os 480. O Capítulo 1 acaba com a corneta dele, então a cena pode abrir o Capítulo 2 **[PROPOSTA]**.
 - **A senhora Geng:** o soldado que André matou levava o pano dela.
