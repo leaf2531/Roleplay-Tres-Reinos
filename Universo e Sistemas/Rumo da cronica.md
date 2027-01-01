@@ -21,6 +21,7 @@
 - **Ishtar** foge com os pais e o imperador para Roma, pelas terras de Ma Teng, até Loulan. Na marcha, a general é ela. As legiões não obedecem a uma mulher sem cargo, que nem nasceu em Roma, e é aí que Titus entra. **Daqui em diante, o cânone deixa de existir.**
 - **André** quer marchar para Chang'an assim que sabe da morte de Dong Zhuo. Cao Cao lhe pede um último favor: Tao Qian. Ele aceita por respeito.
 - Duelo com Liu Bei, Guan Yu e Zhang Fei. Empate. André recua porque Lu Bu atacou pela retaguarda.
+- **Lu Bu** tenta tomar Xu Chang. A cidade é muito bem protegida, ele falha e vai para Chen Liu (decidido pelo jogador).
 - Lu Bu perde, pede abrigo a Liu Bei, e o arco termina na morte dele, mais marcante que no romance. André e Zhang Liao fazem as pazes. Cao Cao fica com a província.
 - **O escândalo:** a China descobre que o imperador foi levado. André passa de herói a vilão, e nem Cao Cao pode defendê-lo.
 
@@ -53,3 +54,4 @@
 4. **Ishtar sabe que André está vivo desde Hulao Gate** e não avisa que os pais também estão. Remendo: ela avisa, e Cao Cao intercepta e esconde, porque precisa dele em Xu.
 5. **Ma Teng é leal aos Han** e não deixaria passar o imperador roubado. Remendo: ela diz que o está salvando de Li Jue. Ele escolta, e descobre depois.
 6. **Por que levar o imperador a Roma** se o sonho dela é governar a China? Precisa ser derrota: perde a cidade e leva a coroa.
+7. **A morte de André, contada aos pais (em discussão).** Na noite da queda, há guardas por perto, e Ishtar precisa que o luto seja verdadeiro. Depois, sozinha com eles, poderia contar e não conta: usa a dor para tentar fazer Titus chamar as legiões. Helena desconfia, porque a filha não chora como quem perdeu André. A mentira cai em Hulao Gate. Prova da morte: um corpo queimado com o gládio de André.
