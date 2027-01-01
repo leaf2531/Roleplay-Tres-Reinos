@@ -2,6 +2,20 @@
 ### O Filho de Daqin — roteiro da sexta-feira, depois do Capítulo 1
 *Decidido pelo jogador, salvo o que leva **[PROPOSTA]**. Este documento manda sobre o que as fichas diziam antes.*
 
+## Versão de 31/12 (jogador). Manda sobre o que vem abaixo
+1. **2.000 soldados de Xiliang,** com Lu Bu, vêm prender a família e levar a cabeça de André.
+2. André e Ishtar estão com o leão quando ouvem o barulho. Catulus corre para o pátio. Ishtar segura o irmão: ele precisa da armadura.
+3. No prédio principal, ele pega a *spatha* do pai e veste a armadura romana com a ajuda dela. **Ela põe numa bolsa os quatro códices e um saco de ouro** (antes, ele saía sem nada).
+4. Ela fica entre ele e a porta: se matarem os pais, ainda precisam de alguém para manter a embaixada, mas a ele matam. Ele recusa.
+5. Do lado de fora, os legionários caem um a um. Titus luta com Lu Bu e é ferido. **Lu Bu enfrenta o leão e o mata.**
+6. Lu Bu manda Zhang Liao atrás de André, com dez soldados. **André mata os dez** e luta com Zhang Liao até Ishtar se pôr entre os dois. Ela explica que ele foi manipulado, e ele se arrepende.
+7. Zhang Liao acha que Titus já morreu. Ishtar, fria, manda que ele a prenda. André deve ir a Loulan e juntar as legiões, e ela acaba com Dong Zhuo por dentro. Ele se recusa, e **ela o beija na frente de Zhang Liao** e o manda obedecer uma vez na vida.
+8. **Sobrevivem Titus, Helena, Ishtar e Chloe.** Todos os outros morrem.
+9. André não consegue sair da cidade. No dia seguinte, vê a villa queimada, as colunas de pé, o que restou de Catulus e dois escravos que toma pelos pais. Depois consegue sair.
+10. **Ele não viu o rosto de Lu Bu.** Os dois só se reconhecem em Hulao Gate.
+
+*O que vem depois está em `Rumo da cronica.md`.*
+
 ## 0. O motivo e a desculpa (decidido pelo jogador)
 - **O motivo (já narrado, no Capítulo 1):** no domingo, na festa das famílias, Dong Zhuo, bêbado, tenta agarrar Ishtar à força. André o arranca de cima dela e lhe dá uma surra. Romanos e homens de Dong Zhuo lutam, há sangue, e Li Ru o convence a recuar. Dong Zhuo foi humilhado e quer vingança.
 - **A desculpa:** na segunda, Cao Cao, vizinho e amigo de Titus, tenta matá-lo. É o que permite acusar a família.

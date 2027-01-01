@@ -18,7 +18,7 @@
 - **Armadura romana:** escamas de ferro prateado, ombros chineses, capa carmesim. ([imagem](Imagens/Andre%20-%20armadura%20romana.png); [a pé, com o elmo de oficial](Imagens/Andre%20-%20a%20pe%20com%20elmo.png))
 - **Armadura chinesa:** lamelar preta com cordões carmesim, dois discos de ferro no peito, fivela de tigre. É a que usa a cavalo, com a lança. ([imagem](Imagens/Andre%20-%20armadura%20chinesa.png))
 - **Cavalo:** Ignatius, cinza malhado, de crina preta.
-- Tudo isso fica para trás na noite da fuga.
+- Na noite da fuga, ele leva só a armadura romana e o elmo. O resto fica para trás.
 - **Presença:** quando ele entra, a sala fica mais alegre. Por isso assusta tanto o dia em que ela fica muda.
 
 | Cicatriz | Onde | De quem |
@@ -32,7 +32,7 @@
 ## III. Como luta
 - **Em duelo:** coreografado e épico. Lê o adversário e conduz a troca de golpes.
 - **Em batalha:** extremamente violento e brutal.
-- **Armas:** a lança, em que Tong Yuan o treinou, a pé e a cavalo, e a espada. Monta e luta com lança desde muito antes de 189, e tem armadura romana e armadura chinesa. **Na noite da fuga,** escapa só com a *spatha* do pai; o resto fica para trás, e ele arranja outra lança depois.
+- **Armas:** a lança, em que Tong Yuan o treinou, a pé e a cavalo, e a espada. Monta e luta com lança desde muito antes de 189, e tem armadura romana e armadura chinesa. **Na noite da fuga,** escapa só com a *spatha* do pai; fica para trás o resto, menos a armadura romana, e ele arranja outra lança depois.
 - **Quem ele já matou antes da fuga:** um homem, em 189, o pretendente de Ishtar, num duelo aceito pelos costumes (VII).
 - **A fuga é outra coisa:** a primeira vez que mata sem regra, sem plateia e mais de um. Descobre no meio do horror que é muito bom nisso, e que gostou.
 - **Diante de Lu Bu, em 189:** igual em técnica, inferior em força, fôlego e guerra vivida.
@@ -160,7 +160,8 @@ Pela história, Zhang Liao só chega à capital perto de 189. Na nossa versão, 
 
 ### O que leva na fuga
 - A espada do pai.
-- **Nem uma moeda** (decisão do jogador). Para comer, depende de Cao Cao ou do que tomar.
+- **Armadura romana e elmo,** vestidos com a ajuda de Ishtar.
+- **Um saco de ouro,** que ela pôs na bolsa (mudado pelo jogador em 31/12; antes, saía sem uma moeda).
 - **Quatro códices romanos encadernados.** Ele não terminou de ler nenhum.
 
 | Códice | Conteúdo |

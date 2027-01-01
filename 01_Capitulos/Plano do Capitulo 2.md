@@ -21,6 +21,14 @@
    - Dong Zhuo de pé, ferido, de armadura. O cavalo, Lu Bu sai, as ervas dão sono. A luz na lâmina, o presente, o espelho de cobre cortado ao meio, a fuga a cavalo.
 6. **Ishtar começa a esconder ouro** nesta semana.
 
+## A semana, versão de 31/12 (jogador). Manda sobre o resto deste plano
+- **Segunda, o atentado, enquanto Ishtar visita Diao Chan.** Dong Zhuo fala de André com Lu Bu, que pede para ir atrás dele. Li Ru diz que seria suicídio tocar nos Daqin. Os dois discutem, Dong Zhuo os cala e manda Li Ru cuidar da corte. Cao Cao cruza com ele na entrada, desculpa-se pelo atraso com a falta de um cavalo, e Lu Bu sai para buscar um de Xiliang. Dong Zhuo fica com sono, Cao Cao o abana até ele dormir, puxa a adaga, e o outro acorda. Vira presente. Cao Cao foge a cavalo.
+- **Lu Bu reconhece a adaga** como herança de Wang Yun, e Dong Zhuo entende. Li Ru volta com o plano de incriminar os Daqin pelo veneno no imperador. Dong Zhuo aceita, mas aos poucos. **Horas depois, Cao Cao já saiu da cidade.**
+- **Terça:** soldados vão à casa de Cao Cao. A família está escondida no porão, e os servos são mortos. **Titus vê. André não:** está bêbado em algum lugar da cidade. É um recado. Ishtar e Helena imploram para ir embora.
+- **Quarta, de manhã:** Titus vai sozinho, sem escolta, cobrar explicações no palácio. Dizem que foi castigo pelo atentado. Ele os chama de bárbaros em latim e dá as costas a Dong Zhuo e Lu Bu.
+- **Quarta, à tarde:** Lu Bu investiga a casa de Wang Yun, e Dong Zhuo pensa em matar os aliados dos Daqin. **Ishtar se recusa a se esconder.** Enfrenta Lu Bu na sala de leitura e o insulta em latim, que ele não entende. Ela vê que ele gostou de Diao Chan, que aponta a adaga falsa. Ele acredita, e Ishtar começa a planejar.
+- **Sexta:** 2.000 soldados de Xiliang e Lu Bu. Ver `A noite da queda.md`.
+
 ## As partes (decidido pelo jogador)
 Segunda e terça / quarta e quinta / sexta. **Abre com Sextus ao amanhecer,** curto, e corta para a corte.
 

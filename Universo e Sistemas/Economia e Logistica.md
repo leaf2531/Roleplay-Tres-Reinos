@@ -501,7 +501,7 @@ Em 196, Cao Cao dá terra abandonada a refugiados e cobra de 40 a 60% da colheit
 | Despesa por ano, no preço de 189 | Uns 8 mil |
 
 ### 13.3 André depois da fuga [JOGADOR]
-**Nada.** A *spatha* do pai, os quatro códices e a roupa do corpo. Nem uma moeda. Para comer, depende de Cao Cao ou do que tomar.
+A *spatha* do pai, os quatro códices, a armadura romana, o elmo e **um saco de ouro** posto por Ishtar, de valor a definir. Comida nenhuma.
 
 ### 13.4 Correções deste documento
 | O que mudou | Antes | Agora |
